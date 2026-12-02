@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Prykhozhij"
+    given-names: "Sergey"
+    orcid: "https://orcid.org/0000-0002-2801-6122"
+title: "single-cell Tissue Expression Values Aggregator in zebrafish - scTEVAz"
+version: 1.0.0
+doi: 10.5281/zenodo.24755476
+date-released: 2026-12-02
+url: "https://github.com/SergeyPry/scTEVAz"
