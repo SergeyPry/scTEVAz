@@ -5,7 +5,9 @@ Multiple single-cell RNA sequencing (scRNAseq) atlases have been published for z
 Given these current limitations, we used three zebrafish scRNAseq datasets in a project to allow visualizing normalized expression values for all detectable genes in each dataset or gene-positive cell numbers across the tissues or cell types identified in that dataset. This allows cross-referencing information from different stages of development and adulthood across multiple datasets to obtain highly informative and reliable insights into tissue/lineage or expression patterns of genes, for which little experimental expression pattern evidence exists. However, these expression pattern plots should not be understood as the ultimate truth due to potential limitations of scRNAseq but rather as the guiding light for further experimental work.
 
 ## Description
-The website that was developed in this project is available online: [scTEVAz](https://singlecellfish.shinyapps.io/scTEVAz/).
+The website that was developed in this project is available online: [scTEVAz](https://singlecellfish.shinyapps.io/scTEVAz/). The app has also been deposited on Zenodo: 
+
+<a href="https://doi.org/10.5281/zenodo.24755475"><img src="https://zenodo.org/badge/github/1140289340.svg" alt="DOI"></a>
 
 ### Principle, structure and usage of single-cell Tissue Expression Value Aggregator for zebrafish (scTEVAz)
 In developing scTEVAz, the main motivation was to use existing scRNA-seq datasets to visualize expression of multiple unstudied genes we were working on. The existing tools from the respective atlases were somewhat helpful but were not customizable and inconsistent between different atlases. This limitation led us to develop this tool to provide an easy access to valuable aggregated expression data derived from all available zebrafish scRNA-seq datasets. Integrating these datasets creates a more comprehensive overview since Daniocell, ZCL and Zebrahub provide different stages, cell types and levels of data aggregation.
