@@ -1,86 +1,80 @@
 "stage","tissue","counts_sum","Total_sum"
-"21 dpf","Hepatocyte",38.82,2254.23
-"22 mpf","Hepatocyte",1368.28,2254.23
-"3 mpf","Hepatocyte",844.99,2254.23
-"72 hpf","Hepatocyte",2.14,2254.23
-"21 dpf","Intestinal bulb cell",145.9,523.42
-"22 mpf","Intestinal bulb cell",216.48,523.42
-"3 mpf","Intestinal bulb cell",159.97,523.42
-"72 hpf","Intestinal bulb cell",1.07,523.42
-"21 dpf","Epithelial cell",13.39,67.3
-"22 mpf","Epithelial cell",27.88,67.3
-"3 mpf","Epithelial cell",24.96,67.3
-"72 hpf","Epithelial cell",1.07,67.3
-"21 dpf","Pancreatic cell",14.72,33.44
-"22 mpf","Pancreatic cell",1.64,33.44
-"3 mpf","Pancreatic cell",12.8,33.44
-"72 hpf","Pancreatic cell",4.28,33.44
-"21 dpf","Mesenchymal cell",14.72,33.18
-"22 mpf","Mesenchymal cell",8.75,33.18
-"3 mpf","Mesenchymal cell",8.64,33.18
-"72 hpf","Mesenchymal cell",1.07,33.18
-"21 dpf","Neurosecretory cell",9.37,25.9
-"22 mpf","Neurosecretory cell",8.2,25.9
-"3 mpf","Neurosecretory cell",5.12,25.9
-"72 hpf","Neurosecretory cell",3.21,25.9
-"22 mpf","Ionocyte",1.09,21.41
-"3 mpf","Ionocyte",3.2,21.41
-"72 hpf","Ionocyte",17.12,21.41
-"21 dpf","Enterocyte",13.39,20.42
-"22 mpf","Enterocyte",3.83,20.42
-"3 mpf","Enterocyte",3.2,20.42
-"21 dpf","Muscle cell",1.34,17.74
-"22 mpf","Muscle cell",7.65,17.74
-"3 mpf","Muscle cell",7.68,17.74
-"72 hpf","Muscle cell",1.07,17.74
-"21 dpf","Nephron cell",4.02,16.18
-"3 mpf","Nephron cell",12.16,16.18
-"21 dpf","Neural cell",9.37,15.91
-"22 mpf","Neural cell",0.55,15.91
-"3 mpf","Neural cell",0.64,15.91
-"72 hpf","Neural cell",5.35,15.91
-"21 dpf","Keratinocyte",5.35,13.71
-"22 mpf","Keratinocyte",1.64,13.71
-"3 mpf","Keratinocyte",6.72,13.71
-"21 dpf","Macrophage",4.02,13.66
-"22 mpf","Macrophage",6.01,13.66
-"3 mpf","Macrophage",2.56,13.66
-"72 hpf","Macrophage",1.07,13.66
-"22 mpf","Goblet cell",6.56,12
-"3 mpf","Goblet cell",5.44,12
-"22 mpf","Granulocyte",7.11,11.59
-"3 mpf","Granulocyte",4.48,11.59
-"22 mpf","Immune cell",1.64,9.32
-"3 mpf","Immune cell",7.68,9.32
-"22 mpf","Erythrocyte (Liver)",6.01,9.21
-"3 mpf","Erythrocyte (Liver)",3.2,9.21
-"21 dpf","T cell",1.34,8.37
-"22 mpf","T cell",3.83,8.37
-"3 mpf","T cell",3.2,8.37
-"22 mpf","Primordial germ cell",1.64,7.72
-"3 mpf","Primordial germ cell",6.08,7.72
-"21 dpf","Neural progenitor cell",4.02,7.23
-"72 hpf","Neural progenitor cell",3.21,7.23
-"21 dpf","Erythrocyte",4.02,5.09
-"72 hpf","Erythrocyte",1.07,5.09
-"3 mpf","Spermatocyte",4.16,4.16
-"22 mpf","Endothelial cell",3.83,4.15
-"3 mpf","Endothelial cell",0.32,4.15
-"21 dpf","Retinal cone cell",4.02,4.02
-"22 mpf","Smooth muscle cell",0.55,3.75
-"3 mpf","Smooth muscle cell",3.2,3.75
-"21 dpf","Immune progenitor cell",1.34,3.53
-"22 mpf","Immune progenitor cell",2.19,3.53
-"21 dpf","Radial glia",2.68,3.23
-"22 mpf","Radial glia",0.55,3.23
-"21 dpf","Granulosa cell",1.34,2.98
-"22 mpf","Granulosa cell",1.64,2.98
-"21 dpf","Osteoblast",1.34,2.96
-"22 mpf","Osteoblast",0.55,2.96
-"72 hpf","Osteoblast",1.07,2.96
-"22 mpf","Oligodendrocyte",1.09,2.37
-"3 mpf","Oligodendrocyte",1.28,2.37
-"22 mpf","Oocyte",2.19,2.19
-"22 mpf","Erythroid progenitor cell",0.55,0.55
-"3 mpf","Cardiomyocyte",0.32,0.32
-"3 mpf","Retinal cell",0.32,0.32
+"21 dpf","Osteoblast",174.01,364.23
+"22 mpf","Osteoblast",12.03,364.23
+"24 hpf","Osteoblast",24.52,364.23
+"3 mpf","Osteoblast",18.88,364.23
+"72 hpf","Osteoblast",134.79,364.23
+"21 dpf","Mesenchymal cell",76.3,303.98
+"22 mpf","Mesenchymal cell",48.65,303.98
+"24 hpf","Mesenchymal cell",85.81,303.98
+"3 mpf","Mesenchymal cell",54.71,303.98
+"72 hpf","Mesenchymal cell",38.51,303.98
+"21 dpf","Neural progenitor cell",22.76,288.55
+"24 hpf","Neural progenitor cell",216.58,288.55
+"72 hpf","Neural progenitor cell",49.21,288.55
+"21 dpf","Radial glia",17.4,68.37
+"22 mpf","Radial glia",2.19,68.37
+"3 mpf","Radial glia",0.64,68.37
+"72 hpf","Radial glia",48.14,68.37
+"21 dpf","Cardiomyocyte",36.14,58.19
+"22 mpf","Cardiomyocyte",0.55,58.19
+"24 hpf","Cardiomyocyte",20.43,58.19
+"72 hpf","Cardiomyocyte",1.07,58.19
+"21 dpf","Epithelial cell",10.71,53.08
+"22 mpf","Epithelial cell",10.93,53.08
+"24 hpf","Epithelial cell",8.17,53.08
+"3 mpf","Epithelial cell",17.92,53.08
+"72 hpf","Epithelial cell",5.35,53.08
+"21 dpf","Neural cell",8.03,42.76
+"24 hpf","Neural cell",12.26,42.76
+"72 hpf","Neural cell",22.47,42.76
+"22 mpf","Hepatocyte",26.79,31.59
+"3 mpf","Hepatocyte",4.8,31.59
+"21 dpf","Keratinocyte",2.68,31.35
+"22 mpf","Keratinocyte",0.55,31.35
+"24 hpf","Keratinocyte",20.43,31.35
+"3 mpf","Keratinocyte",4.48,31.35
+"72 hpf","Keratinocyte",3.21,31.35
+"21 dpf","Muscle cell",4.02,17.99
+"22 mpf","Muscle cell",4.37,17.99
+"3 mpf","Muscle cell",9.6,17.99
+"21 dpf","Retinal pigment epithelial cell",1.34,11.12
+"22 mpf","Retinal pigment epithelial cell",1.09,11.12
+"24 hpf","Retinal pigment epithelial cell",4.09,11.12
+"3 mpf","Retinal pigment epithelial cell",0.32,11.12
+"72 hpf","Retinal pigment epithelial cell",4.28,11.12
+"21 dpf","Ionocyte",2.68,8.69
+"24 hpf","Ionocyte",4.09,8.69
+"3 mpf","Ionocyte",1.92,8.69
+"21 dpf","Oligodendrocyte",5.35,7.51
+"22 mpf","Oligodendrocyte",1.09,7.51
+"72 hpf","Oligodendrocyte",1.07,7.51
+"21 dpf","Erythrocyte",4.02,6.16
+"72 hpf","Erythrocyte",2.14,6.16
+"21 dpf","Pancreatic cell",5.35,5.99
+"3 mpf","Pancreatic cell",0.64,5.99
+"21 dpf","Macrophage",2.68,5.26
+"22 mpf","Macrophage",0.55,5.26
+"3 mpf","Macrophage",0.96,5.26
+"72 hpf","Macrophage",1.07,5.26
+"21 dpf","Intestinal bulb cell",1.34,4.45
+"22 mpf","Intestinal bulb cell",0.55,4.45
+"3 mpf","Intestinal bulb cell",2.56,4.45
+"22 mpf","Granulosa cell",3.83,4.15
+"3 mpf","Granulosa cell",0.32,4.15
+"21 dpf","Granulocyte",1.34,4.03
+"22 mpf","Granulocyte",1.09,4.03
+"3 mpf","Granulocyte",1.6,4.03
+"21 dpf","Retinal cone cell",2.68,2.68
+"22 mpf","Goblet cell",1.09,2.37
+"3 mpf","Goblet cell",1.28,2.37
+"22 mpf","Immune progenitor cell",1.09,2.16
+"72 hpf","Immune progenitor cell",1.07,2.16
+"21 dpf","Epithelial cell (Brain)",1.34,1.89
+"22 mpf","Epithelial cell (Brain)",0.55,1.89
+"21 dpf","Immune cell",1.34,1.89
+"22 mpf","Immune cell",0.55,1.89
+"22 mpf","Neurosecretory cell",0.55,1.51
+"3 mpf","Neurosecretory cell",0.96,1.51
+"3 mpf","Nephron cell",1.28,1.28
+"3 mpf","Primordial germ cell",0.64,0.64

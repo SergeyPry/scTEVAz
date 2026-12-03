@@ -5,7 +5,7 @@ account: singlecellfish
 server: shinyapps.io
 hostUrl: https://api.shinyapps.io/v1
 appId: 17214961
-bundleId: 11982783
+bundleId: 12402046
 url: https://singlecellfish.shinyapps.io/scTEVAz/
 version: 1
 asMultiple: FALSE

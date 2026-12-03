@@ -3,14 +3,11 @@
 
 #remotes::install_version("SeuratObject", "4.1.4", repos = c("https://satijalab.r-universe.dev", getOption("repos")))
 #remotes::install_version("Seurat", "4.4.0", repos = c("https://satijalab.r-universe.dev", getOption("repos")))
+#remotes::install_github("mojaveazure/seurat-disk", force = TRUE)
 
-#setwd("c:/Bioinformatics/00_Daniocell_data")
 
 library(dplyr)
 library(tidyverse)
-
-#remotes::install_github("mojaveazure/seurat-disk", force = TRUE)
-
 library(SeuratDisk)
 
 # run the line below only once

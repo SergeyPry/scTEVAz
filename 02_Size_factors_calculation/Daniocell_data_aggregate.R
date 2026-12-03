@@ -4,14 +4,12 @@
 #remotes::install_version("SeuratObject", "4.1.4", repos = c("https://satijalab.r-universe.dev", getOption("repos")))
 #remotes::install_version("Seurat", "4.4.0", repos = c("https://satijalab.r-universe.dev", getOption("repos")))
 
-#setwd("c:/Bioinformatics/00_Daniocell_data")
-
 library(dplyr)
 library(tidyverse)
 library(stringr)
 
 
-# UPDATE THESE PATHS TO REFLECT WHERE YOU HAVE PUT THE FILES:
+# Data files URLs
 path.to.seurat.object <- "Daniocell2023_SeuratV4.rds"
 path.to.annotations <- "cluster_annotations.csv"
 

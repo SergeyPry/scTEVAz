@@ -19,7 +19,7 @@ library(ggiraph)
 
 ################################## CONSTANT VARIABLES #####################
 
-FACET_SIZE = 2
+FACET_SIZE = 2.1
 
 
 # define relevant data frames
@@ -1508,6 +1508,9 @@ server <- function(input, output, session) {
         # change the output based on the grouping
         if(input$daniocell_grouping == "tissue"){
           
+          # modify the y_label
+          y_label <- paste0(y_label, ", sqrt scale")
+          
           p_ggiraph <- ggplot(data, aes(x = stage, y = .data[[y_value]], fill = stage)) +
             geom_col_interactive(  aes(tooltip = paste0("Stage: ", stage, 
                                                         "<br>", y_label, ": ", round(.data[[y_value]], 2),
@@ -1523,8 +1526,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 12, face = "bold"),
-                  axis.title.x = element_text(size = 12, face = "bold"),
+                  axis.title.y = element_text(size = 9.5, face = "bold"),
+                  axis.title.x = element_text(size = 10, face = "bold"),
                   axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 7.5, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
                   legend.text = element_text(size = 8, face = "plain"),
@@ -1533,6 +1536,9 @@ server <- function(input, output, session) {
           
         # stage grouping 
         } else {
+          
+          # modify the y_label
+          y_label <- paste0(y_label, ", sqrt scale")
           
           p_ggiraph <- ggplot(data, aes(x = tissue, y = .data[[y_value]], fill = tissue)) +
             geom_col_interactive(width = 0.75,  aes(tooltip = paste0("Stage: ", stage, 
@@ -1549,8 +1555,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 12, face = "bold"),
-                  axis.title.x = element_text(size = 12, face = "bold"),
+                  axis.title.y = element_text(size = 9.5, face = "bold"),
+                  axis.title.x = element_text(size = 10, face = "bold"),
                   axis.text.x = element_text(angle = 45, vjust=1, hjust = 1, colour="grey20", 
                                              size= 8, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
@@ -1596,7 +1602,7 @@ server <- function(input, output, session) {
       
       if(n_facets < 5){
         calc_width <-  n_facets * FACET_SIZE + 0.5
-        calc_height <-  FACET_SIZE + 0.5
+        calc_height <-  FACET_SIZE + 0.75
       } else{
         # do the final calculation
         calc_width <-  5 * FACET_SIZE
@@ -1647,7 +1653,7 @@ server <- function(input, output, session) {
         
         if(n_facets < 5){
           calc_width <-  n_facets * FACET_SIZE + 0.5
-          calc_height <-  FACET_SIZE + 0.5
+          calc_height <-  FACET_SIZE + 0.75
         } else{
           # do the final calculation
           calc_width <-  5 * FACET_SIZE
@@ -1694,7 +1700,7 @@ server <- function(input, output, session) {
         
         if(n_facets < 5){
           calc_width <-  n_facets * FACET_SIZE + 0.5
-          calc_height <-  FACET_SIZE + 0.5
+          calc_height <-  FACET_SIZE + 0.75
         } else{
           # do the final calculation
           calc_width <-  5 * FACET_SIZE
@@ -2041,8 +2047,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 12, face = "bold"),
-                  axis.title.x = element_text(size = 12, face = "bold"),
+                  axis.title.y = element_text(size = 10, face = "bold"),
+                  axis.title.x = element_text(size = 10, face = "bold"),
                   axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 7.5, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
                   legend.text = element_text(size = 8, face = "plain"),
@@ -2067,8 +2073,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 12, face = "bold"),
-                  axis.title.x = element_text(size = 12, face = "bold"),
+                  axis.title.y = element_text(size = 10, face = "bold"),
+                  axis.title.x = element_text(size = 10, face = "bold"),
                   axis.text.x = element_text(angle = 45, vjust=1, hjust = 1, colour="grey20", 
                                              size= 8, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
@@ -2086,6 +2092,9 @@ server <- function(input, output, session) {
         # change the output based on the grouping
         if(input$zcl_grouping == "tissue"){
           
+          # modify the y_label
+          y_label <- paste0(y_label, ", sqrt scale")
+          
           p_ggiraph <- ggplot(data, aes(x = stage, y = .data[[y_value]], fill = stage)) +
             geom_col_interactive(  aes(tooltip = paste0("Stage: ", stage, 
                                                         "<br>", y_label, ": ", round(.data[[y_value]], 2),
@@ -2101,8 +2110,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 12, face = "bold"),
-                  axis.title.x = element_text(size = 12, face = "bold"),
+                  axis.title.y = element_text(size = 9.5, face = "bold"),
+                  axis.title.x = element_text(size = 10, face = "bold"),
                   axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 7.5, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
                   legend.text = element_text(size = 8, face = "plain"),
@@ -2111,6 +2120,9 @@ server <- function(input, output, session) {
           
           # stage grouping 
         } else {
+          
+          # modify the y_label
+          y_label <- paste0(y_label, ", sqrt scale")
           
           p_ggiraph <- ggplot(data, aes(x = tissue, y = .data[[y_value]], fill = tissue)) +
             geom_col_interactive(width = 0.75,  aes(tooltip = paste0("Stage: ", stage, 
@@ -2127,8 +2139,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 12, face = "bold"),
-                  axis.title.x = element_text(size = 12, face = "bold"),
+                  axis.title.y = element_text(size = 9.5, face = "bold"),
+                  axis.title.x = element_text(size = 10, face = "bold"),
                   axis.text.x = element_text(angle = 45, vjust=1, hjust = 1, colour="grey20", 
                                              size= 8, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
@@ -2367,8 +2379,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 12, face = "bold"),
-                  axis.title.x = element_text(size = 12, face = "bold"),
+                  axis.title.y = element_text(size = 10, face = "bold"),
+                  axis.title.x = element_text(size = 10, face = "bold"),
                   axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 7.5, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
                   legend.text = element_text(size = 8, face = "plain"),
@@ -2393,8 +2405,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 12, face = "bold"),
-                  axis.title.x = element_text(size = 12, face = "bold"),
+                  axis.title.y = element_text(size = 10, face = "bold"),
+                  axis.title.x = element_text(size = 10, face = "bold"),
                   axis.text.x = element_text(angle = 45, vjust=1, hjust = 1, colour="grey20", 
                                              size= 8, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
@@ -2415,6 +2427,9 @@ server <- function(input, output, session) {
         # change the output based on the grouping
         if(input$zcl_grouping == "tissue"){
           
+          # modify the y_label
+          y_label <- paste0(y_label, ", sqrt scale")
+          
           p_ggiraph <- ggplot(data, aes(x = stage, y = .data[[y_value]], fill = stage)) +
             geom_col_interactive(  aes(tooltip = paste0("Stage: ", stage, 
                                                         "<br>", y_label, ": ", round(.data[[y_value]], 2),
@@ -2430,8 +2445,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 12, face = "bold"),
-                  axis.title.x = element_text(size = 12, face = "bold"),
+                  axis.title.y = element_text(size = 9.5, face = "bold"),
+                  axis.title.x = element_text(size = 10, face = "bold"),
                   axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 7.5, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
                   legend.text = element_text(size = 8, face = "plain"),
@@ -2440,6 +2455,9 @@ server <- function(input, output, session) {
           
           # stage grouping 
         } else {
+          
+          # modify the y_label
+          y_label <- paste0(y_label, ", sqrt scale")
           
           p_ggiraph <- ggplot(data, aes(x = tissue, y = .data[[y_value]], fill = tissue)) +
             geom_col_interactive(width = 0.75,  aes(tooltip = paste0("Stage: ", stage, 
@@ -2456,8 +2474,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 12, face = "bold"),
-                  axis.title.x = element_text(size = 12, face = "bold"),
+                  axis.title.y = element_text(size = 9.5, face = "bold"),
+                  axis.title.x = element_text(size = 10, face = "bold"),
                   axis.text.x = element_text(angle = 45, vjust=1, hjust = 1, colour="grey20", 
                                              size= 8, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
@@ -2503,7 +2521,7 @@ server <- function(input, output, session) {
         
         if(n_facets < 5){
           calc_width <-  n_facets * FACET_SIZE + 0.5
-          calc_height <-  FACET_SIZE + 0.5
+          calc_height <-  FACET_SIZE + 0.75
         } else{
           # do the final calculation
           calc_width <-  5 * FACET_SIZE
@@ -2547,7 +2565,7 @@ server <- function(input, output, session) {
         
         if(n_facets < 5){
           calc_width <-  n_facets * FACET_SIZE + 0.5
-          calc_height <-  FACET_SIZE + 0.5
+          calc_height <-  FACET_SIZE + 0.75
         } else{
           # do the final calculation
           calc_width <-  5 * FACET_SIZE
@@ -2612,7 +2630,7 @@ server <- function(input, output, session) {
         
         if(n_facets < 5){
           calc_width <-  n_facets * FACET_SIZE + 0.5
-          calc_height <-  FACET_SIZE + 0.5
+          calc_height <-  FACET_SIZE + 0.75
         } else{
           # do the final calculation
           calc_width <-  5 * FACET_SIZE
@@ -2676,7 +2694,7 @@ server <- function(input, output, session) {
         
         if(n_facets < 5){
           calc_width <-  n_facets * FACET_SIZE + 0.5
-          calc_height <-  FACET_SIZE + 0.5
+          calc_height <-  FACET_SIZE + 0.75
         } else{
           # do the final calculation
           calc_width <-  5 * FACET_SIZE
@@ -3103,8 +3121,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 12, face = "bold"),
-                  axis.title.x = element_text(size = 12, face = "bold"),
+                  axis.title.y = element_text(size = 10, face = "bold"),
+                  axis.title.x = element_text(size = 10, face = "bold"),
                   axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 7.5, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
                   legend.text = element_text(size = 8, face = "plain"),
@@ -3129,8 +3147,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 12, face = "bold"),
-                  axis.title.x = element_text(size = 12, face = "bold"),
+                  axis.title.y = element_text(size = 10, face = "bold"),
+                  axis.title.x = element_text(size = 10, face = "bold"),
                   axis.text.x = element_text(angle = 45, vjust=1, hjust = 1, colour="grey20", 
                                              size= 8, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
@@ -3150,6 +3168,9 @@ server <- function(input, output, session) {
         # change the output based on the grouping
         if(input$zhub_grouping == "tissue"){
           
+          # modify the y_label
+          y_label <- paste0(y_label, ", sqrt scale")
+          
           p_ggiraph <- ggplot(data, aes(x = stage, y = .data[[y_value]], fill = stage)) +
             geom_col_interactive(  aes(tooltip = paste0("Stage: ", stage, 
                                                         "<br>", y_label, ": ", round(.data[[y_value]], 2),
@@ -3165,8 +3186,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 12, face = "bold"),
-                  axis.title.x = element_text(size = 12, face = "bold"),
+                  axis.title.y = element_text(size = 9.5, face = "bold"),
+                  axis.title.x = element_text(size = 10, face = "bold"),
                   axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 7.5, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
                   legend.text = element_text(size = 8, face = "plain"),
@@ -3175,6 +3196,9 @@ server <- function(input, output, session) {
           
           # stage grouping 
         } else {
+          
+          # modify the y_label
+          y_label <- paste0(y_label, ", sqrt scale")
           
           p_ggiraph <- ggplot(data, aes(x = tissue, y = .data[[y_value]], fill = tissue)) +
             geom_col_interactive(width = 0.75,  aes(tooltip = paste0("Stage: ", stage, 
@@ -3191,8 +3215,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 12, face = "bold"),
-                  axis.title.x = element_text(size = 12, face = "bold"),
+                  axis.title.y = element_text(size = 9.5, face = "bold"),
+                  axis.title.x = element_text(size = 10, face = "bold"),
                   axis.text.x = element_text(angle = 45, vjust=1, hjust = 1, colour="grey20", 
                                              size= 8, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
@@ -3236,7 +3260,7 @@ server <- function(input, output, session) {
       
       if(n_facets < 5){
         calc_width <-  n_facets * FACET_SIZE + 0.5
-        calc_height <-  FACET_SIZE + 0.5
+        calc_height <-  FACET_SIZE + 0.75
       } else{
         # do the final calculation
         calc_width <-  5 * FACET_SIZE
@@ -3300,7 +3324,7 @@ server <- function(input, output, session) {
         
         if(n_facets < 5){
           calc_width <-  n_facets * FACET_SIZE + 0.5
-          calc_height <-  FACET_SIZE + 0.5
+          calc_height <-  FACET_SIZE + 0.75
         } else{
           # do the final calculation
           calc_width <-  5 * FACET_SIZE
@@ -3347,7 +3371,7 @@ server <- function(input, output, session) {
         
         if(n_facets < 5){
           calc_width <-  n_facets * FACET_SIZE + 0.5
-          calc_height <-  FACET_SIZE + 0.5
+          calc_height <-  FACET_SIZE + 0.75
         } else{
           # do the final calculation
           calc_width <-  5 * FACET_SIZE

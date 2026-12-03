@@ -15,7 +15,7 @@ This step generates a data frame containing sums of counts for each dataset. We 
 2. [ZCL_data_aggregate.R](https://github.com/SergeyPry/scTEVAz/tree/main/02_Size_factors_calculation/ZCL_data_aggregate.R).
 3. [Zebrahub_data_aggregate.R](https://github.com/SergeyPry/scTEVAz/tree/main/02_Size_factors_calculation/Zebrahub_data_aggregate.R).
 
-This first set of scripts is very time-consuming to run and requires that you load the data as described in the[Data loading section](https://github.com/SergeyPry/scTEVAz/tree/main/01_Loading_raw_data_and_sources/).
+This first set of scripts is very time-consuming to run and requires that you load the data as described in the [Data loading section](https://github.com/SergeyPry/scTEVAz/tree/main/01_Loading_raw_data_and_sources/).
 
 ### 2. Calculate size factors using DESeq2.
 This step takes the output of the previous step and calculates the size factors for each dataset. The required files are included in the same folder as the scripts.

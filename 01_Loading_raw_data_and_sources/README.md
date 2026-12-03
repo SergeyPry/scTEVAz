@@ -36,12 +36,11 @@ library(ggplot2)
 library(ggsci)
 library(paletteer)
 
-
-# UPDATE THESE PATHS TO REFLECT WHERE YOU HAVE PUT THE FILES:
+# Paths to the files
 path.to.seurat.object <- "Daniocell2023_SeuratV4.rds"
 path.to.annotations <- "cluster_annotations.csv"
 
-# Load the Daniocell Seurat object and the latest annotatio]ns
+# Load the Seurat object and the latest annotatio]ns
 daniocell <- readRDS(path.to.seurat.object)
 daniocell.annot <- read.csv(path.to.annotations)
 
@@ -74,11 +73,11 @@ library(ggplot2)
 library(ggsci)
 library(paletteer)
 
-# UPDATE THESE PATHS TO REFLECT WHERE YOU HAVE PUT THE FILES:
+# Paths to the files
 path.to.seurat.object <- "ZCDL.rdata"
 path.to.annotations <- "ZCDL_cellinfo.csv"
 
-# Load the Daniocell Seurat object and the latest annotations
+# Load the Seurat object and the latest annotations
 load(path.to.seurat.object)
 
 ZCL_metadata <- read.csv(path.to.annotations)
@@ -107,10 +106,10 @@ library(ggplot2)
 library(ggsci)
 library(SeuratDisk)
 
-# run the line below only once
+# uncomment and run the line below only once
 #Convert("zf_atlas_full_v4_release.h5ad", dest="h5seurat", overwrite=TRUE)
 
-#STEP2:loading the h5Seurat file
+#loading the h5Seurat file
 zhub_seurat <- LoadH5Seurat("zf_atlas_full_v4_release.h5seurat",assays = "RNA")
 
 # store meta data in a separate object

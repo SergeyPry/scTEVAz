@@ -1,7 +1,6 @@
 # Load DESeq2 package
 library(DESeq2)
 
-#setwd("c:/Users/User/Documents/GitHub/scTEVAz/02_Size_factors_calculation")
 
 readCountData <- function(filename, sampTab){
   count_data <- read.csv(filename, sep = "\t", header = TRUE)
