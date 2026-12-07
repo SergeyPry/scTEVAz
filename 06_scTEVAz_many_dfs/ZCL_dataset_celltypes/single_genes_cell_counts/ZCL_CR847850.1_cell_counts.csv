@@ -1,4 +1,4 @@
 stage,Epithelial_cell,Erythrocyte,Neural_cell,Neural_progenitor_cell,Retinal_cone_cell
-24hpf,0,0,0,1,0
-72hpf,0,0,0.56,0,0
-21Day,0.37,0.74,0,0,0.37
+24hpf,0,0,0,0.28,0
+72hpf,0,0,0.16,0,0
+21Day,0.1,0.21,0,0,0.1

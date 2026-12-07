@@ -1,4 +1,4 @@
 stage,Keratinocyte,Neural_progenitor_cell,Pancreatic_cell
-24hpf,0,1,0
-72hpf,0.56,0,0
-21Day,0,0,0.37
+24hpf,0,0.28,0
+72hpf,0.16,0,0
+21Day,0,0,0.1

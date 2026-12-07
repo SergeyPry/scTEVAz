@@ -1,4 +1,4 @@
 stage,Endothelial_cell,Enterocyte,Erythrocyte,Hepatocyte,Neural_progenitor_cell
-24hpf,0,0,0,0,2
-72hpf,0.28,0,0.28,0,0
-22Month,0,0.14,0,0.55,0
+24hpf,0,0,0,0,0.56
+72hpf,0.08,0,0.08,0,0
+22Month,0,0.04,0,0.16,0

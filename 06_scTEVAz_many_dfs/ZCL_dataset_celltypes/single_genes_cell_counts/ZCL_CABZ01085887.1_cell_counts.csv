@@ -1,4 +1,4 @@
 stage,Muscle_cell,Neural_cell,Neural_progenitor_cell,Retinal_pigment_epithelial_cell
-24hpf,0,0,1,0
-72hpf,0,9.86,0.28,0.28
-21Day,0.37,7.4,0,0
+24hpf,0,0,0.28,0
+72hpf,0,2.78,0.08,0.08
+21Day,0.1,2.09,0,0

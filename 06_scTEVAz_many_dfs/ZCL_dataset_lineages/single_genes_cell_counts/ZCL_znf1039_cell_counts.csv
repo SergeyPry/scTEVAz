@@ -1,4 +1,4 @@
 stage,Epithelial,Muscle,Neuron,Stromal
-24hpf,0,1,4,1
-72hpf,0,0,0.28,0
-21Day,0.37,0,0,0
+24hpf,0,0.28,1.13,0.28
+72hpf,0,0,0.08,0
+21Day,0.1,0,0,0

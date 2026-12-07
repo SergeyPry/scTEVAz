@@ -1,4 +1,4 @@
 stage,Epithelial_cell,Erythrocyte,Goblet_cell,Hepatocyte,Immune_progenitor_cell,Intestinal_bulb_cell,Ionocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Muscle_cell,Nephron_cell,Primordial_germ_cell,Smooth_muscle_cell
-21Day,0,0.37,0,0,0,0,0,1.11,0,0,0,0,0,0
-3Month,0.94,0,0.42,0.83,0.1,0.21,0.1,0,0.31,0.1,0.1,5.51,0.42,0.21
-22Month,0,0,0,0.41,0,0,0,0,0.27,0,0,0,0,0
+21Day,0,0.1,0,0,0,0,0,0.31,0,0,0,0,0,0
+3Month,0.27,0,0.12,0.23,0.03,0.06,0.03,0,0.09,0.03,0.03,1.55,0.12,0.06
+22Month,0,0,0,0.12,0,0,0,0,0.08,0,0,0,0,0

@@ -1,4 +1,4 @@
 stage,Hepatocyte,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell
-24hpf,0,0,0,0,1
-72hpf,0,0,0,1.13,0
-22Month,0.55,0.14,0.14,0,0
+24hpf,0,0,0,0,0.28
+72hpf,0,0,0,0.32,0
+22Month,0.16,0.04,0.04,0,0

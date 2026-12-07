@@ -1,6 +1,6 @@
 stage,Hepatocyte,Immune_progenitor_cell,Intestinal_bulb_cell,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Primordial_germ_cell,Retinal_cell,Spermatocyte
-24hpf,0,0,0,0,0,0,1,0,0,0,0
-72hpf,0,0,0,0,0.28,0.56,0,0,0,0,0
-21Day,0,0,0,0,0.37,0,0,0.37,0.37,0.37,0
-3Month,0.1,0.1,0.1,0.1,0,0,0,0,1.87,0,1.14
-22Month,0.41,0,0,0,0,0,0,0,0.14,0,0
+24hpf,0,0,0,0,0,0,0.28,0,0,0,0
+72hpf,0,0,0,0,0.08,0.16,0,0,0,0,0
+21Day,0,0,0,0,0.1,0,0,0.1,0.1,0.1,0
+3Month,0.03,0.03,0.03,0.03,0,0,0,0,0.53,0,0.32
+22Month,0.12,0,0,0,0,0,0,0,0.04,0,0

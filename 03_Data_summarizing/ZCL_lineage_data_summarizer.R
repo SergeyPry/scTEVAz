@@ -163,8 +163,8 @@ stage_cell_nums
 # 44771  158848  121007  430420  327634 
 
 
-# normalize by the 24 hpf
-stage_cell_factors <- as.vector(stage_cell_nums/44771)
+# normalize by the 72hpf cell number since it is the median of all cell numbers
+stage_cell_factors <- as.vector(stage_cell_nums/158848)
 
 stage_cell_factors_df <- data.frame(stage = c("24hpf", "72hpf", "21Day", "3Month", "22Month"),
                                     size_factors = stage_cell_factors)

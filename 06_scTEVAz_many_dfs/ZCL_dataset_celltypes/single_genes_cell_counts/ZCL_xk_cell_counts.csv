@@ -1,4 +1,4 @@
 stage,Epithelial_cell,Ionocyte,Neural_cell
-24hpf,0,1,0
-72hpf,0,0,0.28
-3Month,0.21,0,0.1
+24hpf,0,0.28,0
+72hpf,0,0,0.08
+3Month,0.06,0,0.03

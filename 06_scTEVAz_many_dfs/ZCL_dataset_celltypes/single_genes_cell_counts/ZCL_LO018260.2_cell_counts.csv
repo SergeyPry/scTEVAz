@@ -1,4 +1,4 @@
 stage,Epithelial_cell,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Macrophage,Neural_progenitor_cell,T_cell
-24hpf,0,0,0,0,1,2,0
-21Day,0.37,0,0,0,0,0,0
-3Month,0.31,0.21,0.1,0.1,0.21,0,0.1
+24hpf,0,0,0,0,0.28,0.56,0
+21Day,0.1,0,0,0,0,0,0
+3Month,0.09,0.06,0.03,0.03,0.06,0,0.03

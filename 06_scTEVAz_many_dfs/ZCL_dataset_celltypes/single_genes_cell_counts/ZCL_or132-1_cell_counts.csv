@@ -1,5 +1,5 @@
 stage,Epithelial_cell,Erythrocyte__Liver_,Hepatocyte,Immune_cell,Immune_progenitor_cell,Intestinal_bulb_cell,Keratinocyte,Neural_cell,Neural_progenitor_cell
-24hpf,0,0,0,0,0,0,0,0,1
-72hpf,0,0,0,0,0,0,0,0.28,0
-3Month,0.1,0,0.1,0.1,0,0.1,0.1,0.21,0
-22Month,0,0.14,0.41,0,0.14,0,0.14,0,0
+24hpf,0,0,0,0,0,0,0,0,0.28
+72hpf,0,0,0,0,0,0,0,0.08,0
+3Month,0.03,0,0.03,0.03,0,0.03,0.03,0.06,0
+22Month,0,0.04,0.12,0,0.04,0,0.04,0,0

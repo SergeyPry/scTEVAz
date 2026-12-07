@@ -1,4 +1,4 @@
 stage,Epithelial_cell,Granulocyte,Hepatocyte,Immune_cell,Neurosecretory_cell,Spermatocyte,T_cell
-21Day,0,0,0,0,0,0,0.74
-3Month,0.1,0.21,0.21,0,0.1,0.1,1.04
-22Month,0.14,0,0.55,0.14,0,0,0.55
+21Day,0,0,0,0,0,0,0.21
+3Month,0.03,0.06,0.06,0,0.03,0.03,0.29
+22Month,0.04,0,0.16,0.04,0,0,0.16

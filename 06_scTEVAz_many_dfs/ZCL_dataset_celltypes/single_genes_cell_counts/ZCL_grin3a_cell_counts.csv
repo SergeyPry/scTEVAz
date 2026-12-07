@@ -1,5 +1,5 @@
 stage,Endothelial_cell,Epithelial_cell,Granulosa_cell,Hepatocyte,Immune_cell,Immune_progenitor_cell,Intestinal_bulb_cell,Keratinocyte,Mesenchymal_cell,Mesenchymal_cell__caudal_fin_,Nephron_cell,Neural_cell,Primordial_germ_cell,Retinal_cell,T_cell
-72hpf,0,0,0,0,0,0,0,0,0,0,0,4.23,0,0.28,0
-21Day,0,0,0,0,0,0.37,0,0,0,0,0,1.11,0,0,0
-3Month,0,0.21,0,0.42,0,0,0.31,0.31,1.14,0.21,0.31,0,0.1,0,0
-22Month,0.14,0.27,0.55,1.5,0.27,0,0,0,0.55,0,0,0,0.14,0,0.14
+72hpf,0,0,0,0,0,0,0,0,0,0,0,1.19,0,0.08,0
+21Day,0,0,0,0,0,0.1,0,0,0,0,0,0.31,0,0,0
+3Month,0,0.06,0,0.12,0,0,0.09,0.09,0.32,0.06,0.09,0,0.03,0,0
+22Month,0.04,0.08,0.16,0.42,0.08,0,0,0,0.16,0,0,0,0.04,0,0.04

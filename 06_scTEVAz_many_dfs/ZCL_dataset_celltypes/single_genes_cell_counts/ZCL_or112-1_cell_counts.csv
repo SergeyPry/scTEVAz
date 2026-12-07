@@ -1,4 +1,4 @@
 stage,Endothelial_cell,Granulocyte,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Mesenchymal_cell,Muscle_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Primordial_germ_cell,T_cell
-72hpf,0,0,0,0,0,0,0,0.56,0.28,0.28,0,0
-3Month,0,0.1,0,0.1,0,0.1,0,0.83,0,0.1,0.42,0.1
-22Month,0.14,0.14,2.46,0.14,0.14,0,0.14,0,0,0,0,0
+72hpf,0,0,0,0,0,0,0,0.16,0.08,0.08,0,0
+3Month,0,0.03,0,0.03,0,0.03,0,0.23,0,0.03,0.12,0.03
+22Month,0.04,0.04,0.69,0.04,0.04,0,0.04,0,0,0,0,0

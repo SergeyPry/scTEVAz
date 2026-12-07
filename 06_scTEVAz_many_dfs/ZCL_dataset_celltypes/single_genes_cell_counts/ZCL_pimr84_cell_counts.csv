@@ -1,4 +1,4 @@
 stage,Keratinocyte,Neural_cell,Spermatocyte
-24hpf,1,0,0
-72hpf,0,0.28,0
-3Month,0,0,0.31
+24hpf,0.28,0,0
+72hpf,0,0.08,0
+3Month,0,0,0.09

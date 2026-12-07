@@ -1,4 +1,4 @@
 stage,Endothelial_cell,Epithelial_cell,Goblet_cell,Granulocyte,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Ionocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Muscle_cell,Nephron_cell,Neurosecretory_cell,Oligodendrocyte,Pancreatic_cell,Primordial_germ_cell,Radial_glia,Smooth_muscle_cell,Spermatocyte,T_cell
-21Day,0,1.11,0,0,0,0,0,0,0,0.37,0,0.37,0,0,0,0,0,0,0,0,0
-3Month,0.1,9.05,0.1,0.1,0.31,0.1,0.21,0.83,0.52,0.42,0.42,12.38,0.42,0.1,0,0.1,0.42,0.1,0.1,0.1,0.21
-22Month,0,2.87,0,0,0.55,0,0.14,0.27,0,0.27,0.14,6.15,0,0,0.14,0,0,0,0,0,0
+21Day,0,0.31,0,0,0,0,0,0,0,0.1,0,0.1,0,0,0,0,0,0,0,0,0
+3Month,0.03,2.55,0.03,0.03,0.09,0.03,0.06,0.23,0.15,0.12,0.12,3.49,0.12,0.03,0,0.03,0.12,0.03,0.03,0.03,0.06
+22Month,0,0.81,0,0,0.16,0,0.04,0.08,0,0.08,0.04,1.73,0,0,0.04,0,0,0,0,0,0

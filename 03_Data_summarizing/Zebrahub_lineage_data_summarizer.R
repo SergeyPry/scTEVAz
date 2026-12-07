@@ -12,7 +12,7 @@ library(SeuratDisk)
 # run the line below only once
 #Convert("zf_atlas_full_v4_release.h5ad", dest="h5seurat", overwrite=TRUE)
 
-#STEP2:loading the h5Seurat file
+#loading the h5Seurat file
 zhub_seurat <- LoadH5Seurat("zf_atlas_full_v4_release.h5seurat",assays = "RNA")
 
 # store meta data in a separate object
@@ -160,8 +160,13 @@ for(gene in gene_names){
 # between stages
 stage_cell_nums <- table(zebrahub_meta$timepoint)
 
+# 10hpf 12hpf 14hpf 16hpf 19hpf 24hpf  2dpf  3dpf  5dpf 10dpf 
+# 1251  6699  3862  6297  5899 12914 15483 22473 24987 20579 
 
+# divide by the median of cell numbers to obtain cell count size factors
 stage_cell_factors <- as.vector(stage_cell_nums/12914)
+stage_cell_factors
+# [1] 0.09687161 0.51873935 0.29905529 0.48761035 0.45679108 1.00000000 1.19893139 1.74020443 1.93487688 1.59354189
 
 stage_cell_factors_df <- data.frame(stage = c("10hpf", "12hpf", "14hpf", "16hpf", "19hpf", "24hpf", "2dpf", "3dpf", "5dpf", "10dpf"),
                                     size_factors = stage_cell_factors)

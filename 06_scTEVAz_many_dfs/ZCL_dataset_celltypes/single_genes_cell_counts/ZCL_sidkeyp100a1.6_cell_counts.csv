@@ -1,4 +1,4 @@
 stage,Epithelial_cell,Hatching_gland,Ionocyte,Keratinocyte,Muscle_cell,Neural_progenitor_cell
-24hpf,0,1,1,2,0,2
-72hpf,0,0,0,1.13,0,0
-21Day,1.11,0,0,1.11,0.74,0
+24hpf,0,0.28,0.28,0.56,0,0.56
+72hpf,0,0,0,0.32,0,0
+21Day,0.31,0,0,0.31,0.21,0

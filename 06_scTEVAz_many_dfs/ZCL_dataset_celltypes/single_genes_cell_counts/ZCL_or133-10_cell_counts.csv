@@ -1,4 +1,4 @@
 stage,Cardiomyocyte,Goblet_cell,Hepatocyte,Keratinocyte,Macrophage,Neural_progenitor_cell,Oligodendrocyte,Radial_glia
-24hpf,1,0,0,1,1,2,0,0
-72hpf,0,0,0,0,0,0.28,0,0.28
-22Month,0,0.14,0.14,0,0,0,0.14,0
+24hpf,0.28,0,0,0.28,0.28,0.56,0,0
+72hpf,0,0,0,0,0,0.08,0,0.08
+22Month,0,0.04,0.04,0,0,0,0.04,0

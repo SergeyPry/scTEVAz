@@ -1,4 +1,4 @@
 stage,Endothelial_cell,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Neural_cell,Neurosecretory_cell,Retinal_pigment_epithelial_cell,T_cell
-21Day,0,0,0,0,0,0,0.37,0
-3Month,0.1,0.1,0,0.1,0.1,0.1,0,0.1
-22Month,0,1.23,0.14,0,0.14,0,0,0
+21Day,0,0,0,0,0,0,0.1,0
+3Month,0.03,0.03,0,0.03,0.03,0.03,0,0.03
+22Month,0,0.35,0.04,0,0.04,0,0,0

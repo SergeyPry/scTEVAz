@@ -1,4 +1,4 @@
 stage,Epithelial_cell,Goblet_cell,Granulocyte,Hepatocyte,Immune_cell,Mesenchymal_cell,Muscle_cell,Neural_progenitor_cell,Primordial_germ_cell,Radial_glia,Retinal_pigment_epithelial_cell,Spermatocyte
-24hpf,0,0,0,0,0,0,1,2,0,0,0,0
-21Day,0,0,0,0,0,0,0,0.37,0,0,0,0
-3Month,0.1,0.21,0.1,0.21,0.1,0.1,0.1,0,3.74,0.1,0.1,2.5
+24hpf,0,0,0,0,0,0,0.28,0.56,0,0,0,0
+21Day,0,0,0,0,0,0,0,0.1,0,0,0,0
+3Month,0.03,0.06,0.03,0.06,0.03,0.03,0.03,0,1.05,0.03,0.03,0.7

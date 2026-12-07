@@ -1,4 +1,4 @@
 stage,Endothelial_cell,Epithelial_cell,Erythrocyte__Liver_,Goblet_cell,Granulocyte,Hepatocyte,Immune_progenitor_cell,Intestinal_bulb_cell,Ionocyte,Macrophage,Mesenchymal_cell,Mt_rich_cell,Muscle_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Primordial_germ_cell,Spermatocyte,T_cell
-21Day,0,0.74,0,0,0,0,1.11,0,0,0,0,0,0,0,0.37,0,0,0,0
-3Month,0,0,0,0,0,0.1,0,0,0,0.31,0,0,0,0,0,0,0.21,0.1,0
-22Month,0.41,0,0.14,0.14,0.55,1.78,1.09,0.14,0.14,9.29,0.41,0.27,0.14,0.14,0,0.14,0,0,1.64
+21Day,0,0.21,0,0,0,0,0.31,0,0,0,0,0,0,0,0.1,0,0,0,0
+3Month,0,0,0,0,0,0.03,0,0,0,0.09,0,0,0,0,0,0,0.06,0.03,0
+22Month,0.12,0,0.04,0.04,0.16,0.5,0.31,0.04,0.04,2.62,0.12,0.08,0.04,0.04,0,0.04,0,0,0.46

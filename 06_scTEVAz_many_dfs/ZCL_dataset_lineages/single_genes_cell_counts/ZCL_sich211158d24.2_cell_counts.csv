@@ -1,6 +1,6 @@
 stage,Epithelial,Neuron,Stromal
-24hpf,1,2,0
-72hpf,0,9.3,0.28
-21Day,0,4.44,0
-3Month,0.42,0,0
-22Month,0.27,0,0
+24hpf,0.28,0.56,0
+72hpf,0,2.62,0.08
+21Day,0,1.25,0
+3Month,0.12,0,0
+22Month,0.08,0,0

@@ -1,4 +1,4 @@
 stage,Epithelial_cell,Erythrocyte,Nephron_cell,Neural_progenitor_cell,Neurosecretory_cell,Primordial_germ_cell
-24hpf,0,0,0,1,0,0
-21Day,0,0.37,0,0,0.74,0
-3Month,0.21,0,0.31,0,0,0.1
+24hpf,0,0,0,0.28,0,0
+21Day,0,0.1,0,0,0.21,0
+3Month,0.06,0,0.09,0,0,0.03

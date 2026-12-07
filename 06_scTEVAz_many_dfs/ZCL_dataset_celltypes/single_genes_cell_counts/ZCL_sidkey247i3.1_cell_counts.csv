@@ -1,4 +1,4 @@
 stage,Cardiomyocyte,Epithelial_cell,Granulocyte,Intestinal_bulb_cell,Neural_progenitor_cell,Primordial_germ_cell
-24hpf,0,0,0,0,2,0
-72hpf,0.28,0.28,0,0,0.28,0
-22Month,0,0,0.14,0.41,0,0.41
+24hpf,0,0,0,0,0.56,0
+72hpf,0.08,0.08,0,0,0.08,0
+22Month,0,0,0.04,0.12,0,0.12

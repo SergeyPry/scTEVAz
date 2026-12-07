@@ -1,4 +1,4 @@
 stage,Hepatocyte,Nephron_cell,Neural_cell,Neural_progenitor_cell
-24hpf,0,1,0,4
-72hpf,0,0,0.28,0
-3Month,0.21,0,0,0
+24hpf,0,0.28,0,1.13
+72hpf,0,0,0.08,0
+3Month,0.06,0,0,0

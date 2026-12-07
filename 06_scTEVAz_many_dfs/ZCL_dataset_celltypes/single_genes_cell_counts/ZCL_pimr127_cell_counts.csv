@@ -1,4 +1,4 @@
 stage,Epithelial_cell,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Macrophage,Mesenchymal_cell,Neural_progenitor_cell,Osteoblast,Primordial_germ_cell,Retinal_pigment_epithelial_cell,Spermatocyte
-24hpf,1,0,0,0,0,2,1,2,0,1,0
-21Day,0,0,0,0,0.37,0,0,0,0,0,0
-3Month,0.31,0.1,0.21,0.1,0,0,0,0,1.14,0,0.21
+24hpf,0.28,0,0,0,0,0.56,0.28,0.56,0,0.28,0
+21Day,0,0,0,0,0.1,0,0,0,0,0,0
+3Month,0.09,0.03,0.06,0.03,0,0,0,0,0.32,0,0.06

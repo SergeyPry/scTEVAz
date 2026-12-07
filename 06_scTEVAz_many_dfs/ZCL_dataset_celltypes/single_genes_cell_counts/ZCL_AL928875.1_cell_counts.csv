@@ -1,4 +1,4 @@
 stage,Epithelial_cell,Primordial_germ_cell
-24hpf,1,0
-21Day,0,0.37
-3Month,0.1,0.21
+24hpf,0.28,0
+21Day,0,0.1
+3Month,0.03,0.06

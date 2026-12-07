@@ -25,7 +25,15 @@ FACET_SIZE = 2.1
 # define relevant data frames
 
 #################################### Daniocell files #######################
+
+# selected genes
 Daniocell_genes <- read.csv("daniocell_map_df.csv", header = TRUE)
+
+# all genes - pseudo-bulk summary file
+Daniocell_all_genes <- read.csv("Daniocell_all_genes.csv", header = TRUE)
+
+# filtered out genes - not part of the final dataset 
+Daniocell_filtered <- read.csv("Daniocell_filtered.csv", header = TRUE)
 
 # Daniocell tissues
 Daniocell_tissues <- read.csv("Daniocell_tissues.txt", header = TRUE )
@@ -37,6 +45,12 @@ Daniocell_stages <- read.csv("Daniocell_stages.txt", header = TRUE )
 #################################### ZCL files ############################
 zcl_genes <- read.csv("ZCL_map_df.csv", header = TRUE)
 
+# all genes - pseudo-bulk summary file
+ZCL_all_genes <- read.csv("ZCL_all_genes.csv", header = TRUE)
+
+# filtered out genes - not part of the final dataset 
+ZCL_filtered <- read.csv("ZCL_filtered.csv", header = TRUE)
+
 zcl_tissues <- read.csv("zcl_cell-lineages.txt", header = TRUE )
 
 zcl_cell_types <- read.csv("zcl_cell-types.txt", header = TRUE )
@@ -46,6 +60,13 @@ zcl_stages <- read.csv("zcl_stages.txt", header = TRUE )
 
 #################################### zebrahub files ############################
 zhub_genes <- read.csv("zhub_map_df.csv", header = TRUE)
+
+# all genes - pseudo-bulk summary file
+zhub_all_genes <- read.csv("zhub_all_genes.csv", header = TRUE)
+
+# filtered out genes - not part of the final dataset 
+zhub_filtered <- read.csv("zhub_filtered.csv", header = TRUE)
+
 
 zhub_tissues <- read.csv("zhub_cell-lineages.txt", header = TRUE )
 
@@ -57,6 +78,14 @@ ui <- fluidPage(
   useShinyjs(), # Must include this line in the UI
   
   HTML('<div class="row"><div style="background: #152437; margin-left: 15px; margin-right: 15 px; height: 100px; text-indent: 10px; line-height: 80px; font-size: 35px; text-align: center; color: white; text-transform: none;"><img src="logo.png" style="float:left; padding: 10px 10px 10px 10px"; height= "100px", width="148px"> scTEVAz - single-cell Tissue Expression Value Aggregator for zebrafish</div></div>'),
+  
+  tags$style(HTML("
+    .shiny-output-error-validation {
+      color: #b45309;
+      font-weight: 600;
+      font-size: 25px;
+    }
+  ")),
   
   navbarPage(
     
@@ -165,7 +194,12 @@ ui <- fluidPage(
                             choices = NULL, 
                             selected = NULL,
                             multiple = FALSE,
-                            width = '200px'
+                            width = '200px',
+                            options = list(
+                              create = TRUE,        # Allows user to keep typed input not in 'choices'
+                              persist = FALSE       # Optional: prevents newly created items from staying in the dropdown list if removed
+                            )
+                            
                           ),
                     ),
                    column(width = 7,
@@ -445,7 +479,11 @@ ui <- fluidPage(
                             choices = NULL, 
                             selected = NULL,
                             multiple = FALSE,
-                            width = '200px'
+                            width = '200px',
+                            options = list(
+                              create = TRUE,        # Allows user to keep typed input not in 'choices'
+                              persist = FALSE       # Optional: prevents newly created items from staying in the dropdown list if removed
+                            )
                           ),
           ),
           column(width = 7,
@@ -788,7 +826,11 @@ ui <- fluidPage(
                             choices = NULL, 
                             selected = NULL,
                             multiple = FALSE,
-                            width = '200px'
+                            width = '200px',
+                            options = list(
+                              create = TRUE,        # Allows user to keep typed input not in 'choices'
+                              persist = FALSE       # Optional: prevents newly created items from staying in the dropdown list if removed
+                            )
                           ),
                         ),
           column(width = 7,
@@ -1268,20 +1310,32 @@ server <- function(input, output, session) {
   daniocell_data <- eventReactive(input$Daniocell_update_plot, {
     
     # validate the inputs
-    
     # 1. Ensure the 'Generate Plot' button has been clicked at least once
     #req(input$Daniocell_update_plot)
     
     # 2. Combined validation checks with user-friendly messages
+        
     validate(
-      need(input$daniocell_gene_id != "", "Please select or type a gene symbol to begin."),
+      need(input$daniocell_gene_id != "", "Please select or type a gene symbol to begin and press ENTER."),
       #Daniocell_genes
-      need(input$daniocell_gene_id %in% Daniocell_genes$orig_gene, "Your input gene needs to be present in the dataset."),
-      need(c(input$cell_types_1, input$cell_types_2, input$cell_types_3, input$cell_types_4), 
-        "Please select at least one tissue." ),
-      need(c(input$stages_1, input$stages_2, input$stages_3), 
-        "Please select at least one developmental stage." )
+      need(input$daniocell_gene_id %in% Daniocell_genes$orig_gene, "Your input gene is not in the current dataset."),
+      
+      # if the gene is not in the list of all genes, there is a message that it was never part of the dataset
+      need(input$daniocell_gene_id %in% Daniocell_all_genes$gene, "Your input gene was not part of the original dataset."),
+
+      # if the gene is in the set of filtered genes, the condition is FALSE and the message gets printed
+      need( !(input$daniocell_gene_id %in% Daniocell_filtered$gene), "Your input gene was filtered out during data preparation." )
+      
     )
+    
+    validate(
+      need(c(input$cell_types_1, input$cell_types_2, input$cell_types_3, input$cell_types_4), 
+           "Please select at least one tissue." ),
+      need(c(input$stages_1, input$stages_2, input$stages_3), 
+           "Please select at least one developmental stage." )
+      
+    )
+    
     
     # 3. Store the input items in variables
     
@@ -1509,7 +1563,7 @@ server <- function(input, output, session) {
         if(input$daniocell_grouping == "tissue"){
           
           # modify the y_label
-          y_label <- paste0(y_label, ", sqrt scale")
+          y_label <- paste0(y_label, ",\nsqrt scale")
           
           p_ggiraph <- ggplot(data, aes(x = stage, y = .data[[y_value]], fill = stage)) +
             geom_col_interactive(  aes(tooltip = paste0("Stage: ", stage, 
@@ -1526,8 +1580,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 9.5, face = "bold"),
-                  axis.title.x = element_text(size = 10, face = "bold"),
+                  axis.title.y = element_text(size = 12, face = "bold"),
+                  axis.title.x = element_text(size = 12, face = "bold"),
                   axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 7.5, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
                   legend.text = element_text(size = 8, face = "plain"),
@@ -1538,7 +1592,7 @@ server <- function(input, output, session) {
         } else {
           
           # modify the y_label
-          y_label <- paste0(y_label, ", sqrt scale")
+          y_label <- paste0(y_label, ",\nsqrt scale")
           
           p_ggiraph <- ggplot(data, aes(x = tissue, y = .data[[y_value]], fill = tissue)) +
             geom_col_interactive(width = 0.75,  aes(tooltip = paste0("Stage: ", stage, 
@@ -1555,8 +1609,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 9.5, face = "bold"),
-                  axis.title.x = element_text(size = 10, face = "bold"),
+                  axis.title.y = element_text(size = 12, face = "bold"),
+                  axis.title.x = element_text(size = 12, face = "bold"),
                   axis.text.x = element_text(angle = 45, vjust=1, hjust = 1, colour="grey20", 
                                              size= 8, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
@@ -1871,11 +1925,19 @@ server <- function(input, output, session) {
     
     # 2. Combined validation checks with user-friendly messages
     validate(
-      need(input$zcl_gene_id != "", "Please select or type a gene symbol to begin."),
+      need(input$zcl_gene_id != "", "Please select or type a gene symbol to begin and press ENTER."),
       
       #zcl_genes
-      need(input$zcl_gene_id %in% zcl_genes$orig_gene, "Your input gene needs to be present in the dataset."),
+      need(input$zcl_gene_id %in% zcl_genes$orig_gene, "Your input gene is not in the current dataset."),
       
+      # if the gene is not in the list of all genes, there is a message that it was never part of the dataset
+      need(input$zcl_gene_id %in% ZCL_all_genes$gene, "Your input gene was not part of the original dataset."),
+      
+      # if the gene is in the set of filtered genes, the condition is FALSE and the message gets printed
+      need( !(input$zcl_gene_id %in% ZCL_filtered$gene), "Your input gene was filtered out during data preparation." )
+    )
+    
+    validate(
       need(c(input$zcl_lineages_1, input$zcl_lineages_2), "Please select at least one lineage." ),
       
       need(c(input$lineage_zcl_stages), "Please select at least one developmental stage." )
@@ -2047,8 +2109,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 10, face = "bold"),
-                  axis.title.x = element_text(size = 10, face = "bold"),
+                  axis.title.y = element_text(size = 12, face = "bold"),
+                  axis.title.x = element_text(size = 12, face = "bold"),
                   axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 7.5, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
                   legend.text = element_text(size = 8, face = "plain"),
@@ -2073,15 +2135,13 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 10, face = "bold"),
-                  axis.title.x = element_text(size = 10, face = "bold"),
-                  axis.text.x = element_text(angle = 45, vjust=1, hjust = 1, colour="grey20", 
-                                             size= 8, face="plain"),
+                  axis.title.y = element_text(size = 12, face = "bold"),
+                  axis.title.x = element_text(size = 12, face = "bold"),
+                  axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 7.5, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
                   legend.text = element_text(size = 8, face = "plain"),
                   legend.key.size = unit(0.15, "cm"),
-                  legend.direction = "vertical",
-                  panel.spacing = unit(0.1, "lines")) 
+                  panel.spacing = unit(0.1, "lines"))
           
         } # end of grouping else-branch
         
@@ -2093,7 +2153,7 @@ server <- function(input, output, session) {
         if(input$zcl_grouping == "tissue"){
           
           # modify the y_label
-          y_label <- paste0(y_label, ", sqrt scale")
+          y_label <- paste0(y_label, ",\nsqrt scale")
           
           p_ggiraph <- ggplot(data, aes(x = stage, y = .data[[y_value]], fill = stage)) +
             geom_col_interactive(  aes(tooltip = paste0("Stage: ", stage, 
@@ -2110,8 +2170,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 9.5, face = "bold"),
-                  axis.title.x = element_text(size = 10, face = "bold"),
+                  axis.title.y = element_text(size = 12, face = "bold"),
+                  axis.title.x = element_text(size = 12, face = "bold"),
                   axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 7.5, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
                   legend.text = element_text(size = 8, face = "plain"),
@@ -2122,7 +2182,7 @@ server <- function(input, output, session) {
         } else {
           
           # modify the y_label
-          y_label <- paste0(y_label, ", sqrt scale")
+          y_label <- paste0(y_label, ",\nsqrt scale")
           
           p_ggiraph <- ggplot(data, aes(x = tissue, y = .data[[y_value]], fill = tissue)) +
             geom_col_interactive(width = 0.75,  aes(tooltip = paste0("Stage: ", stage, 
@@ -2139,14 +2199,12 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 9.5, face = "bold"),
-                  axis.title.x = element_text(size = 10, face = "bold"),
-                  axis.text.x = element_text(angle = 45, vjust=1, hjust = 1, colour="grey20", 
-                                             size= 8, face="plain"),
+                  axis.title.y = element_text(size = 12, face = "bold"),
+                  axis.title.x = element_text(size = 12, face = "bold"),
+                  axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 7.5, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
                   legend.text = element_text(size = 8, face = "plain"),
                   legend.key.size = unit(0.15, "cm"),
-                  legend.direction = "vertical",
                   panel.spacing = unit(0.1, "lines"))
           
         } # end of grouping else-branch
@@ -2172,11 +2230,21 @@ server <- function(input, output, session) {
     
     # 2. Combined validation checks with user-friendly messages
     validate(
-      need(input$zcl_gene_id != "", "Please select or type a gene symbol to begin."),
-      
+      need(input$zcl_gene_id != "", "Please select or type a gene symbol to begin and press ENTER."),
+
       #zcl_genes
-      need(input$zcl_gene_id %in% zcl_genes$orig_gene, "Your input gene needs to be present in the dataset."),
-      
+      need(input$zcl_gene_id %in% zcl_genes$orig_gene, "Your input gene is not in the current dataset."),
+
+      # if the gene is not in the list of all genes, there is a message that it was never part of the dataset
+      need(input$zcl_gene_id %in% ZCL_all_genes$gene, "Your input gene was not part of the original dataset."),
+            
+      # if the gene is in the set of filtered genes, the condition is FALSE and the message gets printed
+      need( !(input$zcl_gene_id %in% ZCL_filtered$gene), "Your input gene was filtered out during data preparation." )
+    
+    )
+    
+    validate(
+    
       need(c(input$zcl_cell_types_1, input$zcl_cell_types_2, input$zcl_cell_types_3, input$zcl_cell_types_4), "Please select at least one cell type." ),
       
       need(c(input$celltypes_zcl_stages), "Please select at least one developmental stage." )
@@ -2379,13 +2447,13 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 10, face = "bold"),
-                  axis.title.x = element_text(size = 10, face = "bold"),
+                  axis.title.y = element_text(size = 12, face = "bold"),
+                  axis.title.x = element_text(size = 12, face = "bold"),
                   axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 7.5, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
                   legend.text = element_text(size = 8, face = "plain"),
                   legend.key.size = unit(0.15, "cm"),
-                  panel.spacing = unit(0.1, "lines"))   
+                  panel.spacing = unit(0.1, "lines"))
           
           # stage grouping  
         } else {
@@ -2405,8 +2473,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 10, face = "bold"),
-                  axis.title.x = element_text(size = 10, face = "bold"),
+                  axis.title.y = element_text(size = 12, face = "bold"),
+                  axis.title.x = element_text(size = 12, face = "bold"),
                   axis.text.x = element_text(angle = 45, vjust=1, hjust = 1, colour="grey20", 
                                              size= 8, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
@@ -2428,7 +2496,7 @@ server <- function(input, output, session) {
         if(input$zcl_grouping == "tissue"){
           
           # modify the y_label
-          y_label <- paste0(y_label, ", sqrt scale")
+          y_label <- paste0(y_label, ",\nsqrt scale")
           
           p_ggiraph <- ggplot(data, aes(x = stage, y = .data[[y_value]], fill = stage)) +
             geom_col_interactive(  aes(tooltip = paste0("Stage: ", stage, 
@@ -2445,19 +2513,20 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 9.5, face = "bold"),
-                  axis.title.x = element_text(size = 10, face = "bold"),
+                  axis.title.y = element_text(size = 12, face = "bold"),
+                  axis.title.x = element_text(size = 12, face = "bold"),
                   axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 7.5, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
                   legend.text = element_text(size = 8, face = "plain"),
                   legend.key.size = unit(0.15, "cm"),
-                  panel.spacing = unit(0.1, "lines"))     
+                  panel.spacing = unit(0.1, "lines"))   
+          
           
           # stage grouping 
         } else {
           
           # modify the y_label
-          y_label <- paste0(y_label, ", sqrt scale")
+          y_label <- paste0(y_label, ",\nsqrt scale")
           
           p_ggiraph <- ggplot(data, aes(x = tissue, y = .data[[y_value]], fill = tissue)) +
             geom_col_interactive(width = 0.75,  aes(tooltip = paste0("Stage: ", stage, 
@@ -2474,8 +2543,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 9.5, face = "bold"),
-                  axis.title.x = element_text(size = 10, face = "bold"),
+                  axis.title.y = element_text(size = 12, face = "bold"),
+                  axis.title.x = element_text(size = 12, face = "bold"),
                   axis.text.x = element_text(angle = 45, vjust=1, hjust = 1, colour="grey20", 
                                              size= 8, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
@@ -2933,13 +3002,26 @@ server <- function(input, output, session) {
     
     # 2. Combined validation checks with user-friendly messages
     validate(
-      need(input$zhub_gene_id != "", "Please select or type a gene symbol to begin."),
+      need(input$zhub_gene_id != "", "Please select or type a gene symbol to begin and press ENTER."),
       #zhub_genes
-      need(input$zhub_gene_id %in% zhub_genes$orig_gene, "Your input gene needs to be present in the dataset."),
+      need(input$zhub_gene_id %in% zhub_genes$orig_gene, "Your input gene is not in the current dataset."),
+
+      # if the gene is not in the list of all genes, there is a message that it was never part of the dataset
+      need(input$zhub_gene_id %in% zhub_all_genes$gene, "Your input gene was not part of the original dataset."),
+            
+      # if the gene is in the set of filtered genes, the condition is FALSE and the message gets printed
+      need( !(input$zhub_gene_id %in% zhub_filtered$gene), "Your input gene was filtered out during data preparation." )
+  
+    )
+    
+    validate(
       
       need(c(input$zhub_cell_types_1, input$zhub_cell_types_2), "Please select at least one cell type." ),
       need(c(input$zhub_stages_1, input$zhub_stages_2), "Please select at least one developmental stage." )
+      
     )
+    
+    
 
     # 3. Store the input items in variables
     
@@ -3121,8 +3203,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 10, face = "bold"),
-                  axis.title.x = element_text(size = 10, face = "bold"),
+                  axis.title.y = element_text(size = 12, face = "bold"),
+                  axis.title.x = element_text(size = 12, face = "bold"),
                   axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 7.5, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
                   legend.text = element_text(size = 8, face = "plain"),
@@ -3147,8 +3229,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 10, face = "bold"),
-                  axis.title.x = element_text(size = 10, face = "bold"),
+                  axis.title.y = element_text(size = 12, face = "bold"),
+                  axis.title.x = element_text(size = 12, face = "bold"),
                   axis.text.x = element_text(angle = 45, vjust=1, hjust = 1, colour="grey20", 
                                              size= 8, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
@@ -3156,7 +3238,7 @@ server <- function(input, output, session) {
                   legend.key.size = unit(0.15, "cm"),
                   legend.position = "top", 
                   legend.direction = "vertical",
-                  panel.spacing = unit(0.1, "lines")) +
+                  panel.spacing = unit(0.1, "lines"))  +
             guides(fill=guide_legend(nrow = 2))
           
         } # end of grouping else-branch
@@ -3169,7 +3251,7 @@ server <- function(input, output, session) {
         if(input$zhub_grouping == "tissue"){
           
           # modify the y_label
-          y_label <- paste0(y_label, ", sqrt scale")
+          y_label <- paste0(y_label, ",\nsqrt scale")
           
           p_ggiraph <- ggplot(data, aes(x = stage, y = .data[[y_value]], fill = stage)) +
             geom_col_interactive(  aes(tooltip = paste0("Stage: ", stage, 
@@ -3186,19 +3268,20 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 9.5, face = "bold"),
-                  axis.title.x = element_text(size = 10, face = "bold"),
+                  axis.title.y = element_text(size = 12, face = "bold"),
+                  axis.title.x = element_text(size = 12, face = "bold"),
                   axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 7.5, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),
                   legend.text = element_text(size = 8, face = "plain"),
                   legend.key.size = unit(0.15, "cm"),
-                  panel.spacing = unit(0.1, "lines"))     
+                  panel.spacing = unit(0.1, "lines"))   
+          
           
           # stage grouping 
         } else {
           
           # modify the y_label
-          y_label <- paste0(y_label, ", sqrt scale")
+          y_label <- paste0(y_label, ",\nsqrt scale")
           
           p_ggiraph <- ggplot(data, aes(x = tissue, y = .data[[y_value]], fill = tissue)) +
             geom_col_interactive(width = 0.75,  aes(tooltip = paste0("Stage: ", stage, 
@@ -3215,8 +3298,8 @@ server <- function(input, output, session) {
             theme(plot.title = element_text(size = 12, face = "bold"),
                   strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
                   axis.text.y = element_text(size = 8),
-                  axis.title.y = element_text(size = 9.5, face = "bold"),
-                  axis.title.x = element_text(size = 10, face = "bold"),
+                  axis.title.y = element_text(size = 12, face = "bold"),
+                  axis.title.x = element_text(size = 12, face = "bold"),
                   axis.text.x = element_text(angle = 45, vjust=1, hjust = 1, colour="grey20", 
                                              size= 8, face="plain"),
                   legend.title = element_text(size = 8, face = "bold"),

@@ -1,4 +1,4 @@
 stage,Cardiomyocyte,Neural_progenitor_cell,Radial_glia
-24hpf,1,1,0
-72hpf,0,0.28,0
-21Day,0,0,0.37
+24hpf,0.28,0.28,0
+72hpf,0,0.08,0
+21Day,0,0,0.1

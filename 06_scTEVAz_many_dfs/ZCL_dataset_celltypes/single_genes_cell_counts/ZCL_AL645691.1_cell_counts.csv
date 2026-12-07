@@ -1,3 +1,3 @@
 stage,Cardiomyocyte,Erythrocyte,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell
-24hpf,1,0,0,3,1,5
-72hpf,0,0.28,0.28,0,0,0.28
+24hpf,0.28,0,0,0.85,0.28,1.41
+72hpf,0,0.08,0.08,0,0,0.08

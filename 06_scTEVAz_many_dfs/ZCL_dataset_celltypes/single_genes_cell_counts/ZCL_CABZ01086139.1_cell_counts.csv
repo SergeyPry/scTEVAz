@@ -1,4 +1,4 @@
 stage,Cardiomyocyte,Endothelial_cell,Epithelial_cell,Erythrocyte,Hepatocyte,Ionocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Oligodendrocyte,Osteoblast,Radial_glia,Smooth_muscle_cell
-72hpf,0,0,0.56,0,0,0,0.56,1.97,0,0.28,0.28,0.28,0
-21Day,1.11,0,0.37,0.74,0,0.37,0.74,1.48,0.37,0,1.85,0,0
-22Month,0,0.41,0,0,0.27,0,0,0,0,0,0,0.14,0.14
+72hpf,0,0,0.16,0,0,0,0.16,0.56,0,0.08,0.08,0.08,0
+21Day,0.31,0,0.1,0.21,0,0.1,0.21,0.42,0.1,0,0.52,0,0
+22Month,0,0.12,0,0,0.08,0,0,0,0,0,0,0.04,0.04

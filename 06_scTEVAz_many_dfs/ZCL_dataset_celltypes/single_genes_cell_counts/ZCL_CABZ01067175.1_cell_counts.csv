@@ -1,5 +1,5 @@
 stage,Epithelial_cell,Goblet_cell,Hepatocyte,Intestinal_bulb_cell,Mesenchymal_cell,Neural_cell
-72hpf,0,0,0,0,0,0.85
-21Day,0,0,0,0,0.37,1.48
-3Month,0.1,0.1,0,0.1,0,0
-22Month,0,0,0.82,0,0,0
+72hpf,0,0,0,0,0,0.24
+21Day,0,0,0,0,0.1,0.42
+3Month,0.03,0.03,0,0.03,0,0
+22Month,0,0,0.23,0,0,0

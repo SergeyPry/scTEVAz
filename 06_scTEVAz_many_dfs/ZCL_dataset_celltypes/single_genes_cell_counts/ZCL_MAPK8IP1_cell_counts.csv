@@ -1,5 +1,5 @@
 stage,Cardiomyocyte,Endothelial_cell,Epithelial_cell__Brain_,Hepatocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Oligodendrocyte,Osteoblast,Pancreatic_cell,Radial_glia
-24hpf,0,0,0,0,0,0,0,2,5,0,0,0,0
-72hpf,0,0,0,0,0.56,0.28,0.56,18.88,0.56,0.28,0.56,0,0.85
-21Day,0.37,0,0.37,0,0,0,0.74,8.88,0.37,0,0,0.37,0.37
-22Month,0,0.14,0,0.82,0,0,0,0,0,0,0,0,0
+24hpf,0,0,0,0,0,0,0,0.56,1.41,0,0,0,0
+72hpf,0,0,0,0,0.16,0.08,0.16,5.32,0.16,0.08,0.16,0,0.24
+21Day,0.1,0,0.1,0,0,0,0.21,2.5,0.1,0,0,0.1,0.1
+22Month,0,0.04,0,0.23,0,0,0,0,0,0,0,0,0

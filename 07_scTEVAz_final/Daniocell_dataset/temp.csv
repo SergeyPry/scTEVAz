@@ -1,99 +1,81 @@
 "stage","tissue","counts_sum","Total_sum"
-" 14-21 hpf","mesenchyme",761.94,36370.93
-" 24-34 hpf","mesenchyme",1588.64,36370.93
-" 36-46 hpf","mesenchyme",1773.79,36370.93
-" 48-58 hpf","mesenchyme",3606.02,36370.93
-" 60-70 hpf","mesenchyme",4838.78,36370.93
-" 72-82 hpf","mesenchyme",6412.01,36370.93
-" 84-94 hpf","mesenchyme",5739.91,36370.93
-" 96-106 hpf","mesenchyme",3523.95,36370.93
-"108-118 hpf","mesenchyme",3510.19,36370.93
-"120 hpf","mesenchyme",4615.7,36370.93
-" 10-12 hpf","neural",2267.45,20412.97
-" 14-21 hpf","neural",1391.47,20412.97
-" 24-34 hpf","neural",4147.27,20412.97
-" 36-46 hpf","neural",4720.36,20412.97
-" 48-58 hpf","neural",2933.36,20412.97
-" 60-70 hpf","neural",1377.15,20412.97
-" 72-82 hpf","neural",976.88,20412.97
-" 84-94 hpf","neural",603.14,20412.97
-" 96-106 hpf","neural",416.94,20412.97
-"108-118 hpf","neural",637.04,20412.97
-"120 hpf","neural",941.91,20412.97
-" 14-21 hpf","glial",47.35,15305.05
-" 24-34 hpf","glial",293.27,15305.05
-" 36-46 hpf","glial",1118.4,15305.05
-" 48-58 hpf","glial",1979.01,15305.05
-" 60-70 hpf","glial",1823.63,15305.05
-" 72-82 hpf","glial",2113.46,15305.05
-" 84-94 hpf","glial",1481.45,15305.05
-" 96-106 hpf","glial",1558.11,15305.05
-"108-118 hpf","glial",1633.63,15305.05
-"120 hpf","glial",3256.74,15305.05
-" 14-21 hpf","spinal cord",342.03,4486.23
-" 24-34 hpf","spinal cord",875.04,4486.23
-" 36-46 hpf","spinal cord",1344.07,4486.23
-" 48-58 hpf","spinal cord",1182.78,4486.23
-" 60-70 hpf","spinal cord",354.91,4486.23
-" 72-82 hpf","spinal cord",128.93,4486.23
-" 84-94 hpf","spinal cord",119.08,4486.23
-" 96-106 hpf","spinal cord",37.19,4486.23
-"108-118 hpf","spinal cord",43.63,4486.23
-"120 hpf","spinal cord",58.57,4486.23
-" 10-12 hpf","notochord",74.97,3386.51
-" 14-21 hpf","notochord",768.18,3386.51
-" 24-34 hpf","notochord",791.45,3386.51
-" 36-46 hpf","notochord",672.68,3386.51
-" 48-58 hpf","notochord",415.21,3386.51
-" 60-70 hpf","notochord",184.99,3386.51
-" 72-82 hpf","notochord",69.16,3386.51
-" 84-94 hpf","notochord",75.51,3386.51
-" 96-106 hpf","notochord",64.47,3386.51
-"108-118 hpf","notochord",85.14,3386.51
-"120 hpf","notochord",184.75,3386.51
-" 14-21 hpf","muscle",601.7,3282.43
-" 24-34 hpf","muscle",570.11,3282.43
-" 36-46 hpf","muscle",467.57,3282.43
-" 48-58 hpf","muscle",324.71,3282.43
-" 60-70 hpf","muscle",172.01,3282.43
-" 72-82 hpf","muscle",209.47,3282.43
-" 84-94 hpf","muscle",212.13,3282.43
-" 96-106 hpf","muscle",189.16,3282.43
-"108-118 hpf","muscle",239.53,3282.43
-"120 hpf","muscle",296.04,3282.43
-" 10-12 hpf","eye",42.78,2852.67
-" 14-21 hpf","eye",99.98,2852.67
-" 24-34 hpf","eye",128.49,2852.67
-" 36-46 hpf","eye",125.54,2852.67
-" 48-58 hpf","eye",377.92,2852.67
-" 60-70 hpf","eye",259.19,2852.67
-" 72-82 hpf","eye",330.89,2852.67
-" 84-94 hpf","eye",492.1,2852.67
-" 96-106 hpf","eye",286.41,2852.67
-"108-118 hpf","eye",280.2,2852.67
-"120 hpf","eye",429.17,2852.67
-" 10-12 hpf","somites",23.42,2318.13
-" 14-21 hpf","somites",2060.52,2318.13
-" 24-34 hpf","somites",233.03,2318.13
-" 36-46 hpf","somites",0.61,2318.13
-" 48-58 hpf","somites",0.55,2318.13
-" 14-21 hpf","epidermis",281.2,965.52
-" 24-34 hpf","epidermis",54.05,965.52
-" 36-46 hpf","epidermis",26.9,965.52
-" 48-58 hpf","epidermis",43.18,965.52
-" 60-70 hpf","epidermis",49.38,965.52
-" 72-82 hpf","epidermis",58.17,965.52
-" 84-94 hpf","epidermis",53.81,965.52
-" 96-106 hpf","epidermis",105.28,965.52
-"108-118 hpf","epidermis",102.06,965.52
-"120 hpf","epidermis",191.49,965.52
-" 14-21 hpf","otic",254.91,870.36
-" 24-34 hpf","otic",110.21,870.36
-" 36-46 hpf","otic",30.71,870.36
-" 48-58 hpf","otic",37.2,870.36
-" 60-70 hpf","otic",39.87,870.36
-" 72-82 hpf","otic",40.88,870.36
-" 84-94 hpf","otic",62,870.36
-" 96-106 hpf","otic",64.16,870.36
-"108-118 hpf","otic",83.88,870.36
-"120 hpf","otic",146.54,870.36
+" 24-34 hpf","mesenchyme",1.36,39.8
+" 48-58 hpf","mesenchyme",4.53,39.8
+" 60-70 hpf","mesenchyme",1.46,39.8
+" 72-82 hpf","mesenchyme",0.97,39.8
+" 84-94 hpf","mesenchyme",1.44,39.8
+" 96-106 hpf","mesenchyme",1.88,39.8
+"108-118 hpf","mesenchyme",6.34,39.8
+"120 hpf","mesenchyme",21.82,39.8
+" 24-34 hpf","periderm",2.5,36.89
+" 48-58 hpf","periderm",3.56,36.89
+" 60-70 hpf","periderm",8.47,36.89
+" 84-94 hpf","periderm",3.51,36.89
+" 96-106 hpf","periderm",0.95,36.89
+"108-118 hpf","periderm",5.94,36.89
+"120 hpf","periderm",11.96,36.89
+" 24-34 hpf","eye",3.44,28.37
+" 36-46 hpf","eye",1.61,28.37
+" 48-58 hpf","eye",0.46,28.37
+" 60-70 hpf","eye",10.34,28.37
+" 84-94 hpf","eye",1.94,28.37
+"108-118 hpf","eye",7.36,28.37
+"120 hpf","eye",3.22,28.37
+" 10-12 hpf","neural",4.53,26.69
+" 14-21 hpf","neural",4.92,26.69
+" 24-34 hpf","neural",3.72,26.69
+" 36-46 hpf","neural",0.57,26.69
+" 48-58 hpf","neural",8.38,26.69
+" 72-82 hpf","neural",2.15,26.69
+" 84-94 hpf","neural",0.63,26.69
+"120 hpf","neural",1.79,26.69
+" 14-21 hpf","epidermis",0.83,12.2
+" 24-34 hpf","epidermis",1.68,12.2
+" 48-58 hpf","epidermis",4.14,12.2
+" 72-82 hpf","epidermis",1.23,12.2
+" 96-106 hpf","epidermis",2.18,12.2
+"108-118 hpf","epidermis",2.14,12.2
+"120 hpf","mural cell",10.49,10.49
+" 72-82 hpf","erythrocytes",2.7,9.55
+" 84-94 hpf","erythrocytes",0.59,9.55
+" 96-106 hpf","erythrocytes",4.2,9.55
+"108-118 hpf","erythrocytes",2.06,9.55
+" 48-58 hpf","liver",6.72,9.19
+" 84-94 hpf","liver",0.58,9.19
+"108-118 hpf","liver",1.89,9.19
+"108-118 hpf","taste",7.75,7.75
+"120 hpf","endocrine pancreas",7.45,7.45
+" 60-70 hpf","gut",2.28,6.69
+" 96-106 hpf","gut",0.79,6.69
+"108-118 hpf","gut",0.62,6.69
+"120 hpf","gut",3,6.69
+" 24-34 hpf","ionocyte",0.81,5.84
+" 60-70 hpf","ionocyte",0.58,5.84
+" 84-94 hpf","ionocyte",4.45,5.84
+"120 hpf","muscle",5.17,5.17
+" 24-34 hpf","olfactory",1.26,5.12
+" 36-46 hpf","olfactory",1.65,5.12
+" 96-106 hpf","olfactory",0.61,5.12
+"108-118 hpf","olfactory",1.6,5.12
+" 84-94 hpf","mucous",1.27,5.08
+" 96-106 hpf","mucous",3.81,5.08
+" 48-58 hpf","xanthophores",4.79,4.79
+" 36-46 hpf","spinal cord",2.71,4.4
+" 48-58 hpf","spinal cord",1.69,4.4
+"120 hpf","otic",3.65,3.65
+" 60-70 hpf","glial",1.32,2.54
+" 72-82 hpf","glial",0.63,2.54
+" 96-106 hpf","glial",0.59,2.54
+" 24-34 hpf","fin epithelia",1.06,2.42
+" 48-58 hpf","fin epithelia",0.8,2.42
+" 96-106 hpf","fin epithelia",0.56,2.42
+" 60-70 hpf","melanocytes",2.33,2.33
+"120 hpf","notochord",2,2
+" 84-94 hpf","immune",1.55,1.55
+" 84-94 hpf","pronephros",0.81,1.26
+"108-118 hpf","pronephros",0.45,1.26
+" 84-94 hpf","vasculature",1.18,1.18
+" 60-70 hpf","fin mesenchyme",0.84,0.84
+" 24-34 hpf","iridophores",0.64,0.64
+" 84-94 hpf","axial",0.62,0.62
+" 96-106 hpf","lateral line",0.58,0.58

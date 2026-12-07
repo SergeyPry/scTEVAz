@@ -1,4 +1,4 @@
 stage,Cardiomyocyte,Mesenchymal_cell,Neural_cell
-24hpf,0,1,0
-72hpf,0.28,0,1.97
-21Day,0.37,0,1.48
+24hpf,0,0.28,0
+72hpf,0.08,0,0.56
+21Day,0.1,0,0.42

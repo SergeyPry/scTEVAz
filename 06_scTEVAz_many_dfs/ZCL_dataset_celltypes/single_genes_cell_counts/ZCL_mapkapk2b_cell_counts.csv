@@ -1,5 +1,5 @@
 stage,Cardiomyocyte,Epithelial_cell,Epithelial_cell__Brain_,Erythrocyte,Hepatocyte,Immune_cell,Immune_progenitor_cell,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Primordial_germ_cell,Retinal_cell,Retinal_cone_cell,Spermatocyte,T_cell
-72hpf,0,0.28,0,0.28,0,0,0,0.56,0,11.84,0.28,0.28,0,5.64,5.64,0,0
-21Day,0.37,0.37,0.37,0.37,0,0,0,0,1.85,0.74,0.37,0.74,0,15.17,21.09,0,0
-3Month,0,0.1,0,0,0,0.1,0.1,0,0.42,0,0,0,0.21,0,0,0.21,0.1
-22Month,0.27,0,0,0,1.23,0,0,0,0.41,0,0.14,0,0.14,0,0,0,0
+72hpf,0,0.08,0,0.08,0,0,0,0.16,0,3.34,0.08,0.08,0,1.59,1.59,0,0
+21Day,0.1,0.1,0.1,0.1,0,0,0,0,0.52,0.21,0.1,0.21,0,4.28,5.95,0,0
+3Month,0,0.03,0,0,0,0.03,0.03,0,0.12,0,0,0,0.06,0,0,0.06,0.03
+22Month,0.08,0,0,0,0.35,0,0,0,0.12,0,0.04,0,0.04,0,0,0,0

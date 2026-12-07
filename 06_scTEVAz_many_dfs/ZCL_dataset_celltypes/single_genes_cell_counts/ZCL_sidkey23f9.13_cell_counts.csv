@@ -1,4 +1,4 @@
 stage,Epithelial_cell,Hepatocyte,Keratinocyte,Neural_cell,Neural_progenitor_cell,Osteoblast,Primordial_germ_cell,Spermatocyte
-24hpf,0,0,0,0,1,0,0,0
-72hpf,0,0,0,0.28,0.56,0.28,0,0
-3Month,0.1,0.1,0.1,0,0.21,0,2.6,8.01
+24hpf,0,0,0,0,0.28,0,0,0
+72hpf,0,0,0,0.08,0.16,0.08,0,0
+3Month,0.03,0.03,0.03,0,0.06,0,0.73,2.26

@@ -1,4 +1,4 @@
 stage,Cardiomyocyte,Immune_progenitor_cell,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Osteoblast
-24hpf,1,0,2,0,6,0
-72hpf,0,0,0.85,1.13,0,0.28
-21Day,0,0.37,0.37,0.37,0.74,0
+24hpf,0.28,0,0.56,0,1.69,0
+72hpf,0,0,0.24,0.32,0,0.08
+21Day,0,0.1,0.1,0.1,0.21,0

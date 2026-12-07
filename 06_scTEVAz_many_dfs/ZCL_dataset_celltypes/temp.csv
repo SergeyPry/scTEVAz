@@ -1,41 +1,80 @@
-"stage","tissue","counts_sum","Total_sum"
-"21Day","Neural progenitor cell",26.77,543.51
-"22Month","Neural progenitor cell",0.55,543.51
-"24hpf","Neural progenitor cell",416.81,543.51
-"3Month","Neural progenitor cell",0.96,543.51
-"72hpf","Neural progenitor cell",98.42,543.51
-"22Month","Spermatocyte",1.09,249.37
-"3Month","Spermatocyte",248.28,249.37
-"21Day","Neural cell",32.12,198.86
-"22Month","Neural cell",1.09,198.86
-"24hpf","Neural cell",12.26,198.86
-"3Month","Neural cell",5.76,198.86
-"72hpf","Neural cell",147.63,198.86
-"21Day","Hepatocyte",1.34,73.47
-"22Month","Hepatocyte",53.57,73.47
-"3Month","Hepatocyte",18.56,73.47
-"21Day","Epithelial cell",5.35,62.16
-"22Month","Epithelial cell",8.75,62.16
-"24hpf","Epithelial cell",8.17,62.16
-"3Month","Epithelial cell",37.75,62.16
-"72hpf","Epithelial cell",2.14,62.16
-"21Day","Mesenchymal cell",9.37,58.98
-"22Month","Mesenchymal cell",4.37,58.98
-"24hpf","Mesenchymal cell",20.43,58.98
-"3Month","Mesenchymal cell",4.48,58.98
-"72hpf","Mesenchymal cell",20.33,58.98
-"22Month","Primordial germ cell",6.56,35.04
-"3Month","Primordial germ cell",28.48,35.04
-"21Day","Retinal cone cell",26.77,34.26
-"72hpf","Retinal cone cell",7.49,34.26
-"21Day","Retinal cell",16.06,33.09
-"22Month","Retinal cell",6.01,33.09
-"3Month","Retinal cell",0.32,33.09
-"72hpf","Retinal cell",10.7,33.09
-"21Day","Keratinocyte",2.68,30.95
-"24hpf","Keratinocyte",8.17,30.95
-"3Month","Keratinocyte",5.12,30.95
-"72hpf","Keratinocyte",14.98,30.95
-"21Day","Radial glia",5.35,29.21
-"3Month","Radial glia",0.32,29.21
-"72hpf","Radial glia",23.54,29.21
+"stage","tissue","cell_counts","Total_sum"
+"21 dpf","Osteoblast",11.06,23.53
+"22 mpf","Osteoblast",0.73,23.53
+"24 hpf","Osteoblast",1.41,23.53
+"3 mpf","Osteoblast",1.67,23.53
+"72 hpf","Osteoblast",8.66,23.53
+"21 dpf","Mesenchymal cell",5.11,21.84
+"22 mpf","Mesenchymal cell",3.43,21.84
+"24 hpf","Mesenchymal cell",5.92,21.84
+"3 mpf","Mesenchymal cell",4.84,21.84
+"72 hpf","Mesenchymal cell",2.54,21.84
+"21 dpf","Neural progenitor cell",1.77,19.93
+"24 hpf","Neural progenitor cell",14.66,19.93
+"72 hpf","Neural progenitor cell",3.5,19.93
+"21 dpf","Radial glia",1.36,4.76
+"22 mpf","Radial glia",0.16,4.76
+"3 mpf","Radial glia",0.06,4.76
+"72 hpf","Radial glia",3.18,4.76
+"21 dpf","Epithelial cell",0.73,4.07
+"22 mpf","Epithelial cell",0.77,4.07
+"24 hpf","Epithelial cell",0.56,4.07
+"3 mpf","Epithelial cell",1.61,4.07
+"72 hpf","Epithelial cell",0.4,4.07
+"21 dpf","Cardiomyocyte",2.4,3.93
+"22 mpf","Cardiomyocyte",0.04,3.93
+"24 hpf","Cardiomyocyte",1.41,3.93
+"72 hpf","Cardiomyocyte",0.08,3.93
+"21 dpf","Neural cell",0.63,2.91
+"24 hpf","Neural cell",0.85,2.91
+"72 hpf","Neural cell",1.43,2.91
+"22 mpf","Hepatocyte",1.89,2.33
+"3 mpf","Hepatocyte",0.44,2.33
+"21 dpf","Keratinocyte",0.1,2.17
+"22 mpf","Keratinocyte",0.04,2.17
+"24 hpf","Keratinocyte",1.41,2.17
+"3 mpf","Keratinocyte",0.38,2.17
+"72 hpf","Keratinocyte",0.24,2.17
+"21 dpf","Muscle cell",0.31,1.5
+"22 mpf","Muscle cell",0.31,1.5
+"3 mpf","Muscle cell",0.88,1.5
+"21 dpf","Retinal pigment epithelial cell",0.1,0.77
+"22 mpf","Retinal pigment epithelial cell",0.04,0.77
+"24 hpf","Retinal pigment epithelial cell",0.28,0.77
+"3 mpf","Retinal pigment epithelial cell",0.03,0.77
+"72 hpf","Retinal pigment epithelial cell",0.32,0.77
+"21 dpf","Ionocyte",0.21,0.66
+"24 hpf","Ionocyte",0.28,0.66
+"3 mpf","Ionocyte",0.17,0.66
+"21 dpf","Erythrocyte",0.31,0.47
+"72 hpf","Erythrocyte",0.16,0.47
+"21 dpf","Oligodendrocyte",0.31,0.47
+"22 mpf","Oligodendrocyte",0.08,0.47
+"72 hpf","Oligodendrocyte",0.08,0.47
+"21 dpf","Macrophage",0.21,0.42
+"22 mpf","Macrophage",0.04,0.42
+"3 mpf","Macrophage",0.09,0.42
+"72 hpf","Macrophage",0.08,0.42
+"21 dpf","Intestinal bulb cell",0.1,0.37
+"22 mpf","Intestinal bulb cell",0.04,0.37
+"3 mpf","Intestinal bulb cell",0.23,0.37
+"21 dpf","Pancreatic cell",0.31,0.37
+"3 mpf","Pancreatic cell",0.06,0.37
+"21 dpf","Granulocyte",0.1,0.33
+"22 mpf","Granulocyte",0.08,0.33
+"3 mpf","Granulocyte",0.15,0.33
+"22 mpf","Granulosa cell",0.27,0.3
+"3 mpf","Granulosa cell",0.03,0.3
+"22 mpf","Goblet cell",0.04,0.16
+"3 mpf","Goblet cell",0.12,0.16
+"22 mpf","Immune progenitor cell",0.08,0.16
+"72 hpf","Immune progenitor cell",0.08,0.16
+"21 dpf","Epithelial cell (Brain)",0.1,0.14
+"22 mpf","Epithelial cell (Brain)",0.04,0.14
+"21 dpf","Immune cell",0.1,0.14
+"22 mpf","Immune cell",0.04,0.14
+"22 mpf","Neurosecretory cell",0.04,0.13
+"3 mpf","Neurosecretory cell",0.09,0.13
+"3 mpf","Nephron cell",0.12,0.12
+"21 dpf","Retinal cone cell",0.1,0.1
+"3 mpf","Primordial germ cell",0.06,0.06

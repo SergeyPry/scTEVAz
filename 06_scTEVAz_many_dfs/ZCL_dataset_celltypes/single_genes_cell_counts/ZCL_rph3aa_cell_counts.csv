@@ -1,4 +1,4 @@
 stage,Cardiomyocyte,Neural_cell,Pancreatic_cell
-72hpf,0.28,1.69,0
-21Day,0.37,1.48,0
-3Month,0,0,0.1
+72hpf,0.08,0.48,0
+21Day,0.1,0.42,0
+3Month,0,0,0.03

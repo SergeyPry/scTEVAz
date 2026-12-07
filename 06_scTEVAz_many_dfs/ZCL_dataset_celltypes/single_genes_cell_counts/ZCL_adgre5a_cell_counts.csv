@@ -1,4 +1,4 @@
 stage,Granulocyte,Immune_cell,Macrophage,Mesenchymal_cell,T_cell
-21Day,0,0,0,0.37,0.37
-3Month,0.21,0.21,0.1,0.1,0.1
-22Month,0.41,0,0,0,0
+21Day,0,0,0,0.1,0.1
+3Month,0.06,0.06,0.03,0.03,0.03
+22Month,0.12,0,0,0,0

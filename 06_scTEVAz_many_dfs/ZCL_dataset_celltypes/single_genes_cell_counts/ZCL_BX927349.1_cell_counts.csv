@@ -1,4 +1,4 @@
 stage,Keratinocyte,Macrophage,Neural_cell
-24hpf,0,1,2
-72hpf,0.28,0,1.41
-21Day,0.74,0,4.44
+24hpf,0,0.28,0.56
+72hpf,0.08,0,0.4
+21Day,0.21,0,1.25

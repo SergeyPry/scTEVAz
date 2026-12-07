@@ -1,4 +1,4 @@
 stage,Enterocyte,Epithelial_cell,Granulocyte,Hepatocyte,Immune_cell,Immune_progenitor_cell,Intestinal_bulb_cell,Ionocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Neurosecretory_cell,Oligodendrocyte,Pancreatic_cell,Primordial_germ_cell,Retinal_pigment_epithelial_cell,Smooth_muscle_cell,Spermatocyte,T_cell
-21Day,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.37,0
-3Month,0.1,1.04,0.1,1.25,0.1,0.1,0.31,0.21,0.31,0.1,0.1,0.21,0.21,0.21,7.91,0.31,0.21,50.97,0.42
-22Month,0,0,0,0,0,0,0.14,0,0,0,0,0,0,0,0.27,0,0,0,0
+21Day,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.1,0
+3Month,0.03,0.29,0.03,0.35,0.03,0.03,0.09,0.06,0.09,0.03,0.03,0.06,0.06,0.06,2.23,0.09,0.06,14.37,0.12
+22Month,0,0,0,0,0,0,0.04,0,0,0,0,0,0,0,0.08,0,0,0,0

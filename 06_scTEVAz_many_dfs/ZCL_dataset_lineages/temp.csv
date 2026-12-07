@@ -1,38 +1,34 @@
-"stage","tissue","counts_sum","Total_sum"
-"21Day","Neuron",107.08,839.48
-"22Month","Neuron",8.2,839.48
-"24hpf","Neuron",429.07,839.48
-"3Month","Neuron",7.36,839.48
-"72hpf","Neuron",287.77,839.48
-"22Month","Germ",8.2,284.96
-"3Month","Germ",276.76,284.96
-"21Day","Epithelial",12.05,214.11
-"22Month","Epithelial",69.97,214.11
-"24hpf","Epithelial",36.78,214.11
-"3Month","Epithelial",73.91,214.11
-"72hpf","Epithelial",21.4,214.11
-"21Day","Stromal",18.74,81.39
-"22Month","Stromal",4.37,81.39
-"24hpf","Stromal",20.43,81.39
-"3Month","Stromal",5.76,81.39
-"72hpf","Stromal",32.09,81.39
-"21Day","Immune",1.34,22.56
-"22Month","Immune",8.2,22.56
-"3Month","Immune",10.88,22.56
-"72hpf","Immune",2.14,22.56
-"21Day","Secretory",6.69,18.99
-"22Month","Secretory",5.47,18.99
-"3Month","Secretory",5.76,18.99
-"72hpf","Secretory",1.07,18.99
-"21Day","Muscle",1.34,7.75
-"3Month","Muscle",3.2,7.75
-"72hpf","Muscle",3.21,7.75
-"21Day","Erythroid",2.68,4.94
-"22Month","Erythroid",0.55,4.94
-"3Month","Erythroid",0.64,4.94
-"72hpf","Erythroid",1.07,4.94
-"22Month","Endothelial",0.55,4.4
-"3Month","Endothelial",0.64,4.4
-"72hpf","Endothelial",3.21,4.4
-"22Month","Other",2.73,3.05
-"3Month","Other",0.32,3.05
+"stage","tissue","cell_counts","Total_sum"
+"21 dpf","Stromal",16.17,47.18
+"22 mpf","Stromal",4.35,47.18
+"24 hpf","Stromal",7.33,47.18
+"3 mpf","Stromal",8.12,47.18
+"72 hpf","Stromal",11.21,47.18
+"21 dpf","Neuron",4.17,28.16
+"22 mpf","Neuron",0.23,28.16
+"24 hpf","Neuron",15.51,28.16
+"3 mpf","Neuron",0.06,28.16
+"72 hpf","Neuron",8.19,28.16
+"21 dpf","Epithelial",1.36,10.81
+"22 mpf","Epithelial",2.85,10.81
+"24 hpf","Epithelial",2.54,10.81
+"3 mpf","Epithelial",3.11,10.81
+"72 hpf","Epithelial",0.95,10.81
+"21 dpf","Muscle",2.71,5.43
+"22 mpf","Muscle",0.35,5.43
+"24 hpf","Muscle",1.41,5.43
+"3 mpf","Muscle",0.88,5.43
+"72 hpf","Muscle",0.08,5.43
+"21 dpf","Immune",0.42,1.04
+"22 mpf","Immune",0.23,1.04
+"3 mpf","Immune",0.23,1.04
+"72 hpf","Immune",0.16,1.04
+"21 dpf","Secretory",0.31,0.5
+"22 mpf","Secretory",0.04,0.5
+"3 mpf","Secretory",0.15,0.5
+"21 dpf","Erythroid",0.31,0.47
+"72 hpf","Erythroid",0.16,0.47
+"22 mpf","Other",0.31,0.42
+"3 mpf","Other",0.03,0.42
+"72 hpf","Other",0.08,0.42
+"3 mpf","Germ",0.06,0.06

@@ -1,6 +1,6 @@
 stage,Endothelial_cell,Epithelial_cell,Goblet_cell,Hepatocyte,Ionocyte,Macrophage,Nephron_cell,Pancreatic_cell,Primordial_germ_cell,Spermatocyte
-24hpf,0,1,0,0,0,0,0,0,0,0
-72hpf,0.28,0,0,0,0,0,0,0,0,0
-21Day,0,0,0,0,0,0,0,0.37,0,0
-3Month,0,0.42,0.1,0.31,0.1,0.1,0.1,0,0.21,5.72
-22Month,0,0,0,0.14,0,0,0,0,0.27,0
+24hpf,0,0.28,0,0,0,0,0,0,0,0
+72hpf,0.08,0,0,0,0,0,0,0,0,0
+21Day,0,0,0,0,0,0,0,0.1,0,0
+3Month,0,0.12,0.03,0.09,0.03,0.03,0.03,0,0.06,1.61
+22Month,0,0,0,0.04,0,0,0,0,0.08,0

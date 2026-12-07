@@ -1,6 +1,6 @@
 stage,Cardiomyocyte,Endothelial_cell,Epithelial_cell,Erythroid_progenitor_cell,Granulocyte,Hepatocyte,Immune_cell,Immune_progenitor_cell,Intestinal_bulb_cell,Keratinocyte,Macrophage,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Oligodendrocyte,Spermatocyte
-24hpf,0,0,0,0,0,0,0,0,0,0,0,1,2,7,0,0
-72hpf,0,0,0.28,0,0,0,0,0,0,0.56,0,0,3.66,4.51,0.28,0
-21Day,0.37,0,0.37,0.37,0,0,0,0.74,0.37,0.74,0.37,0,1.48,0.37,0,0
-3Month,0,0,0.1,0,0,0,0,0,0.21,0,0.1,0.1,0,0,0,0.1
-22Month,0,0.14,0.14,0,0.14,0.27,0.14,0,0,0,0.14,0.14,0,0,0,0
+24hpf,0,0,0,0,0,0,0,0,0,0,0,0.28,0.56,1.97,0,0
+72hpf,0,0,0.08,0,0,0,0,0,0,0.16,0,0,1.03,1.27,0.08,0
+21Day,0.1,0,0.1,0.1,0,0,0,0.21,0.1,0.21,0.1,0,0.42,0.1,0,0
+3Month,0,0,0.03,0,0,0,0,0,0.06,0,0.03,0.03,0,0,0,0.03
+22Month,0,0.04,0.04,0,0.04,0.08,0.04,0,0,0,0.04,0.04,0,0,0,0

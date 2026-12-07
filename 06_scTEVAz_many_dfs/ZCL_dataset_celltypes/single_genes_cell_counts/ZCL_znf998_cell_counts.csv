@@ -1,4 +1,4 @@
 stage,Granulocyte,Keratinocyte,Neural_progenitor_cell,Osteoblast
-24hpf,0,0,2,0
-72hpf,0,0.56,0.56,0.28
-21Day,0.37,0.37,0,0
+24hpf,0,0,0.56,0
+72hpf,0,0.16,0.16,0.08
+21Day,0.1,0.1,0,0
