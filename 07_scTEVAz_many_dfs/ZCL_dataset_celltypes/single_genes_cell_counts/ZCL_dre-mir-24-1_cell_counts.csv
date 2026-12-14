@@ -1,0 +1,4 @@
+stage,Erythrocyte,Erythrocyte__Liver_,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Neurosecretory_cell,Oligodendrocyte,Osteoblast,Retinal_pigment_epithelial_cell,Smooth_muscle_cell
+72hpf,0,0,1.01,0,1.01,1.01,1.01,0,1.01,0,0
+21Day,1.26,0,0,2.64,0,1.26,0,5.28,2.64,1.26,0
+3Month,0,0.38,0,0.75,0,0,0,0.38,0,0,1.13

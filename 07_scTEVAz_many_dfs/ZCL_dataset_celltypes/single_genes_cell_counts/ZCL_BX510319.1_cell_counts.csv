@@ -1,0 +1,4 @@
+stage,Cardiomyocyte,Enterocyte,Osteoblast,Primordial_germ_cell,Spermatocyte,T_cell
+72hpf,0,0,1.01,0,0,0
+21Day,1.26,0,0,0,0,0
+3Month,0,0.38,0,0.38,0.75,0.38

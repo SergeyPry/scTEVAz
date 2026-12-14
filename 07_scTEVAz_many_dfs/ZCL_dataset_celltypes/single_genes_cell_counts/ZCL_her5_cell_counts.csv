@@ -1,0 +1,6 @@
+stage,Cardiomyocyte,Endothelial_cell,Epithelial_cell,Hatching_gland,Hepatocyte,Macrophage,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Neurosecretory_cell,Oligodendrocyte,Primordial_germ_cell
+24hpf,21.25,0,3.52,3.52,0,3.52,7.04,0,109.9,3.52,0,0
+72hpf,0,0,0,0,0,0,0,1.01,3.02,0,0,0
+21Day,0,0,0,0,0,0,0,1.26,3.9,0,0,0
+3Month,0,0,0.38,0,0.38,0,0,0,0,0,0.38,1.13
+22Month,0,0.5,1.01,0,4.4,0,0.5,0,0,0,0,2.01

@@ -1,0 +1,6 @@
+stage,Endothelial_cell,Epithelial_cell,Goblet_cell,Granulocyte,Granulosa_cell,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Ionocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Mesenchymal_cell__caudal_fin_,Muscle_cell,Oligodendrocyte,Osteoblast,Primordial_germ_cell,Smooth_muscle_cell,Spermatocyte,T_cell
+24hpf,0,0,0,0,0,0,0,0,0,0,0,10.69,0,0,0,7.04,0,0,0,0
+72hpf,1.01,1.01,0,0,0,0,0,0,0,0,0,1.01,0,0,0,0,0,0,0,0
+21Day,0,6.54,0,0,0,0,0,0,0,0,0,1.26,0,0,0,0,0,0,0,0
+3Month,2.14,29.55,0.38,0.75,0,4.02,0.38,0.38,0.38,1.89,1.51,2.89,0.75,0.38,0,0,1.13,1.89,1.51,0.75
+22Month,1.01,8.68,0,2.89,21.75,6.79,0.5,1.01,0,0.5,0.5,1.01,0,1.01,0.5,0,0,1.01,0,0.5

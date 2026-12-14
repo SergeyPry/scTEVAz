@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Hepatocyte,Keratinocyte,Neural_progenitor_cell,Neurosecretory_cell,Primordial_germ_cell,Spermatocyte,T_cell
+21Day,0,0,0,1.26,0,1.26,0,0
+3Month,0.75,0.75,0.38,0,0.38,0.75,2.64,0.38
+22Month,0,1.01,0,0,0,0,0,0

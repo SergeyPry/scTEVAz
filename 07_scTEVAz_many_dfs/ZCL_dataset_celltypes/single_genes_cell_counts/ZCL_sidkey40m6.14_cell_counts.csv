@@ -1,0 +1,4 @@
+stage,Cardiomyocyte,Goblet_cell,Hepatocyte,Intestinal_bulb_cell,Mesenchymal_cell,Muscle_cell,Neural_cell,Neural_progenitor_cell,Primordial_germ_cell,Spermatocyte
+72hpf,0,0,0,0,0,1.01,0,1.01,0,0
+21Day,1.26,0,0,0,0,0,1.26,0,0,0
+3Month,0,0.38,0.75,0.38,0.38,0,0,0,6.29,2.64

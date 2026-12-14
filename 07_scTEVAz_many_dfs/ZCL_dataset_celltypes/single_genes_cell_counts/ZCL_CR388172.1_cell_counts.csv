@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Fibroblast,Granulocyte,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Ionocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Nephron_cell,Osteoblast,Pancreatic_cell,Primordial_germ_cell,Smooth_muscle_cell,Spermatocyte,T_cell
+72hpf,0,0,0,0,0,0,0,0,0,0,0,1.01,0,0,0,0,0
+3Month,1.89,0.38,1.13,3.65,0.75,0.38,0.38,1.13,0.75,1.51,0.38,0,1.51,96.57,1.13,75.2,0.38
+22Month,0,0,0.5,2.01,0,0,0,0,0,0,0,0,0,12.57,0,0,0

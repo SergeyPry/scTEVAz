@@ -1,0 +1,5 @@
+stage,Endothelial_cell,Intestinal_bulb_cell,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Primordial_germ_cell
+24hpf,0,0,3.52,0,0,10.69,0
+72hpf,1.01,0,0,1.01,2.01,6.04,0
+21Day,0,0,1.26,1.26,0,0,0
+3Month,0,0.38,0,0,0,0,1.89

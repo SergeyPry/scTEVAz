@@ -1,0 +1,6 @@
+stage,Endothelial_cell,Enterocyte,Epithelial_cell,Epithelial_cell__Brain_,Erythroid_progenitor_cell,Goblet_cell,Granulocyte,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Keratinocyte,Macrophage,Mesenchymal_cell,Mesenchymal_cell__caudal_fin_,Nephron_cell,Neural_cell,Neural_progenitor_cell,Pancreatic_cell,Primordial_germ_cell,Spermatocyte
+24hpf,0,0,3.52,0,0,0,0,0,0,0,0,0,0,0,0,0,3.52,0,0,0
+72hpf,0,0,0,0,0,0,0,0,0,0,0,0,1.01,0,0,1.01,0,0,0,0
+21Day,0,0,0,0,0,0,0,0,0,0,0,0,2.64,0,0,0,1.26,0,1.26,0
+3Month,1.13,0.75,6.66,0.38,0.38,0.38,1.13,8.8,0,2.14,0.75,1.13,1.13,0.38,1.51,0.38,0.38,0.38,2.89,316.51
+22Month,0,0,0,0,0,0,0,0.5,0.5,0,0,0,0,0,0,0,0,0,0,0

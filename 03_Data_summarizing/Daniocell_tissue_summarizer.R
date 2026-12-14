@@ -1,8 +1,11 @@
 # install and load packages
-# install.packages("remotes")
+#install.packages("remotes")
 
-# remotes::install_version("SeuratObject", "4.1.4", repos = c("https://satijalab.r-universe.dev", getOption("repos")))
-# remotes::install_version("Seurat", "4.4.0", repos = c("https://satijalab.r-universe.dev", getOption("repos")))
+#remotes::install_version("SeuratObject", "4.1.4", repos = c("https://satijalab.r-universe.dev", getOption("repos")))
+#remotes::install_version("Seurat", "4.4.0", repos = c("https://satijalab.r-universe.dev", getOption("repos")))
+
+#setwd("c:/Bioinformatics/00_Daniocell_data")
+
 
 library(dplyr)
 library(tidyverse)
@@ -62,16 +65,19 @@ colon_dash_genes <- gene_names[str_detect(gene_names, ':')]
 # store the resulting list as a data frame and retrieve for later use 
 # when handling user inputs
 
+
 # Process and save data frame with tissue and stage count sums
 for(gene in gene_names){
   
   # 1.1 Subset the data 
   
-
+  # default value
+  gene_proc = ''
+  
   # the gene name has to work in the process of saving the data
   if(gene %in% slash_genes){
     
-    gene<- str_replace(gene, '/', '')
+    gene_proc <- str_replace(gene, '/', '')
     
   }
   
@@ -79,11 +85,19 @@ for(gene in gene_names){
   
   if(gene %in% colon_dash_genes){
     
-    gene <- str_replace(gene, ':', '')
-    gene <- str_replace(gene, '-', '')
+    gene_proc <- str_replace(gene, ':', '')
+    gene_proc <- str_replace(gene_proc, '-', '')
     
   }
-
+  
+  # handle the default case
+  if(gene_proc == ''){
+    gene_proc = gene
+  }
+  
+  
+  if(!file.exists(paste0("./Daniocell_dataset/single_genes_dfs/daniocell_", gene_proc, "_count_sums.csv"))){
+    
     # check if the gene is already processed
     print(gene)
     
@@ -96,7 +110,9 @@ for(gene in gene_names){
     
     ############## convert the log-normalized values to count-like
     gene_data$counts <- exp(gene_data$expression) - 1
-    gene_data <- gene_data[gene_data$counts >= 1,] 
+    
+    # apply threshold of 0.5
+    gene_data <- gene_data[gene_data$counts > 0.5,] 
     
     gene_data$tissue <- daniocell@meta.data[rownames(gene_data),]$tissue
     gene_data$stage <- daniocell@meta.data[rownames(gene_data),]$stage.group
@@ -138,9 +154,10 @@ for(gene in gene_names){
     colnames(gene_wide_summary) <- colnames_new
     
     
-    write.csv(gene_wide_summary, paste0("./Daniocell_dataset/single_genes_dfs/daniocell_", gene, "_count_sums.csv"), quote = FALSE, row.names = FALSE)
+    write.csv(gene_wide_summary, paste0("./Daniocell_dataset/single_genes_dfs/daniocell_", gene_proc, "_count_sums.csv"), quote = FALSE, row.names = FALSE)
   }
   
+}
 
 ##################################### normalized cell numbers output ###########
 
@@ -149,7 +166,7 @@ for(gene in gene_names){
 # generate cell number factors to account for differences in cell abundance 
 # between stages
 stage_cell_nums <- table(daniocell@meta.data$stage.group)
-stage_cell_factors <- as.vector(stage_cell_nums/41326)
+stage_cell_factors <- as.vector(stage_cell_nums/median(stage_cell_nums))
 
 stage_cell_factors_df <- data.frame(stage = c("  3-4","  5-6","  7-9"," 10-12", " 14-21", " 24-34", " 36-46", " 48-58", " 60-70", " 72-82", " 84-94", " 96-106", "108-118", "120"),
                                     size_factors = stage_cell_factors)
@@ -157,16 +174,14 @@ stage_cell_factors_df <- data.frame(stage = c("  3-4","  5-6","  7-9"," 10-12", 
 
 for(gene in gene_names){
   
-  # 1.1 Subset the data 
-  
-  # subset the data to the input gene
-  gene_data <- as.data.frame(assay_data$RNA@data[gene,])
-  
+
+  # default value
+  gene_proc = ''
   
   # the gene name has to work in the process of saving the data
   if(gene %in% slash_genes){
     
-    gene <- str_replace(gene, '/', '')
+    gene_proc <- str_replace(gene, '/', '')
     
   }
   
@@ -174,18 +189,35 @@ for(gene in gene_names){
   
   if(gene %in% colon_dash_genes){
     
-    gene <- str_replace(gene, ':', '')
-    gene <- str_replace(gene, '-', '')
+    gene_proc <- str_replace(gene, ':', '')
+    gene_proc <- str_replace(gene_proc, '-', '')
     
   }
+  
+  # handle the default case
+  if(gene_proc == ''){
+    gene_proc = gene
+  }
+
+
+  if(!file.exists(paste0("./Daniocell_dataset/single_genes_cell_counts/daniocell_", gene_proc, "_cell_counts.csv"))){
+    
+    # check if the gene is already processed
+    print(gene)
+    
+  # 1.1 Subset the data 
+  
+  # subset the data to the input gene
+  gene_data <- as.data.frame(assay_data$RNA@data[gene,])
   
   # complete the data frame
   colnames(gene_data) <- c("expression")
   
   ############## convert the log-normalized values to count-like
   gene_data$counts <- exp(gene_data$expression) - 1
-  gene_data <- gene_data[gene_data$counts >=1,] 
   
+  # apply threshold of 0.5
+  gene_data <- gene_data[gene_data$counts > 0.5,]
   
   gene_data$cell_id <- rownames(gene_data)
   gene_data$tissue <- daniocell@meta.data[rownames(gene_data),]$tissue
@@ -229,10 +261,9 @@ for(gene in gene_names){
   colnames_new <- str_replace_all(colnames(gene_wide_summary), '\\.', '_')
   colnames(gene_wide_summary) <- colnames_new
   
-  write.csv(gene_wide_summary, paste0("./Daniocell_dataset/single_genes_cell_counts/daniocell_", gene, "_cell_counts.csv"), quote = FALSE, row.names = FALSE)
-  
+  write.csv(gene_wide_summary, paste0("./Daniocell_dataset/single_genes_cell_counts/daniocell_", gene_proc, "_cell_counts.csv"), quote = FALSE, row.names = FALSE)
+  }
 }
-
 
 
 

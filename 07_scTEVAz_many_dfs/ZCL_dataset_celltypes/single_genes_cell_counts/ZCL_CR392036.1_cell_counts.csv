@@ -1,0 +1,6 @@
+stage,Enterocyte,Epithelial_cell,Erythrocyte__Liver_,Granulocyte,Hepatocyte,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Pancreatic_cell
+24hpf,0,0,0,0,0,0,0,0,3.52,0,0
+72hpf,0,1.01,0,0,0,0,0,1.01,1.01,9.05,0
+21Day,0,7.92,0,0,0,24.9,0,0,0,1.26,0
+3Month,0.38,9.56,0,0.38,5.16,1.13,0.75,0,0,0,0.38
+22Month,0,0.5,0.5,0,2.39,0,1.51,0,0,0,0

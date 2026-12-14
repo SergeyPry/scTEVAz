@@ -1,0 +1,5 @@
+stage,Cardiomyocyte,Epithelial_cell,Hepatocyte,Immune_cell,Keratinocyte,Neural_cell,Neural_progenitor_cell,Osteoblast,Pancreatic_cell,Primordial_germ_cell,Spermatocyte
+72hpf,0,0,0,0,1.01,7.04,0,3.02,0,0,0
+21Day,1.26,1.26,0,0,0,1.26,1.26,0,1.26,0,0
+3Month,0,0,0.38,0.38,0,0,0.38,0,0,0.38,0.38
+22Month,0,0.5,0.5,0,0,0,0,0,0,0,0

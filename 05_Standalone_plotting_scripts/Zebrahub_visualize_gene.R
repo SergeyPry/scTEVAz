@@ -57,11 +57,11 @@ gene_data$timepoint <- zebrahub_meta$timepoint
 gene_data$cell_lineage<- zebrahub_meta$zebrafish_anatomy_ontology_class
 
 ############## convert the log-normalized values to count-like values
-gene_data$counts <- exp(gene_data$expression)
+gene_data$counts <- exp(gene_data$expression) - 1
 
 
 # filter out the empty cells
-gene_data <- gene_data[gene_data$counts > 1,]
+gene_data <- gene_data[gene_data$counts > 0.5,]
 
 nrow(gene_data)
 # [1] 8935
@@ -86,11 +86,6 @@ sum(is.na(gene_data$stage))
 # copy size factors from the size_factors script for this dataset
 size_factors_df <- data.frame(stage = c("0 somites", "05 somites", "10 somites", "15 somites", "20 somites", "30 somites", "larval-2dpf", "larval-3dpf", "larval-5dpf", "larval-10dpf"),
                               size_factors = c(0.1208711, 0.5704448, 0.4491545, 0.6201209, 0.6681976, 1.2310201, 2.1067936, 3.5070977, 3.5066438, 2.7098503))
-# 
-#
-size_factors_df$size_factors <- size_factors_df$size_factors/1.2310201
-
-size_factors_df$size_factors
 
 gene_data <- inner_join(gene_data, size_factors_df, by = "stage")
 

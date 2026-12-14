@@ -1,0 +1,4 @@
+stage,Enterocyte,Epithelial_cell,Goblet_cell,Granulocyte,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Ionocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell
+72hpf,0,0,0,0,0,0,0,0,0,0,1.01
+3Month,0.38,0.38,0.38,0,0,0.38,0.38,0.38,0.38,3.4,0
+22Month,0,1.01,0,0.5,2.01,0,0,0,0,1.01,0

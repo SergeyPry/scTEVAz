@@ -1,0 +1,6 @@
+stage,Epithelial_cell,Erythrocyte,Granulocyte,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Ionocyte,Keratinocyte,Neural_cell,Neural_progenitor_cell,Oocyte,Osteoblast,Primordial_germ_cell,Spermatocyte,T_cell
+24hpf,0,0,0,0,0,0,0,0,3.52,3.52,0,0,0,0,0
+72hpf,0,1.01,0,0,0,0,0,10.06,0,1.01,0,6.04,0,0,0
+21Day,1.26,0,0,0,0,0,0,32.82,0,0,0,1.26,0,0,0
+3Month,0.75,0,0.38,2.64,0.38,0.38,0.75,4.4,0,0,0,0,3.65,6.29,0.38
+22Month,0,0,0.5,4.4,0,0,0,1.01,0,0,0.5,0,3.9,0,0

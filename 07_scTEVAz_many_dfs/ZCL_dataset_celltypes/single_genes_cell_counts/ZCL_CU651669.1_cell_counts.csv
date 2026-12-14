@@ -1,0 +1,5 @@
+stage,Epithelial_cell,Granulosa_cell,Hepatocyte,Immune_progenitor_cell,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Pancreatic_cell,Retinal_pigment_epithelial_cell
+24hpf,0,0,0,0,0,0,3.52,77.96,0,0
+72hpf,0,0,0,0,2.01,2.01,6.04,2.01,0,1.01
+21Day,0,0,0,1.26,2.64,0,3.9,3.9,1.26,1.26
+22Month,0.5,1.01,1.01,0,0,0,0,0,0,0

@@ -1,0 +1,5 @@
+stage,Endothelial_cell,Epithelial_cell,Hepatocyte,Immune_cell,Muscle_cell,Neural_cell,Neural_progenitor_cell,Radial_glia,Retinal_cell,Retinal_cone_cell
+24hpf,3.52,0,0,0,0,0,46.15,0,0,0
+72hpf,0,1.01,0,0,0,15.97,19.99,1.01,2.01,1.01
+21Day,0,0,0,0,1.26,9.18,5.28,0,1.26,0
+22Month,0,0,1.01,0.5,0,0,0,0,0,0

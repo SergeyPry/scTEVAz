@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Granulocyte,Hepatocyte,Macrophage,Mesenchymal_cell,Neural_cell,Oocyte,Osteoblast,Primordial_germ_cell
+72hpf,0,0,0,0,0,2.01,0,3.02,0
+21Day,1.26,0,0,0,1.26,1.26,0,10.44,0
+22Month,0,0.5,8.68,1.01,0,0,2.89,0,1.01

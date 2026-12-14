@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Hepatocyte,Immune_progenitor_cell,Intestinal_bulb_cell,Macrophage,Mesenchymal_cell,Mt_rich_cell,Neural_cell,T_cell
+21Day,0,0,0,0,0,0,0,1.26,0
+3Month,0,0.75,0,0,0,0,0,0,0
+22Month,0.5,11.57,0.5,0.5,0.5,1.01,0.5,0,0.5

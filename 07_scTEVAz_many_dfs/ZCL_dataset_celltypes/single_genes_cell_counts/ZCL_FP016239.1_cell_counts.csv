@@ -1,0 +1,6 @@
+stage,Epithelial_cell,Hepatocyte,Ionocyte,Mesenchymal_cell,Muscle_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Radial_glia,Spermatocyte,T_cell
+24hpf,0,0,0,0,0,0,10.69,0,0,0,0
+72hpf,0,0,0,2.01,0,1.01,0,3.02,0,0,0
+21Day,1.26,0,0,1.26,1.26,3.9,0,0,1.26,0,0
+3Month,1.13,0,0.75,0.75,0.38,0,0,0,0,1.13,0.38
+22Month,0,1.01,0,0,0,0,0,0,0,0,0

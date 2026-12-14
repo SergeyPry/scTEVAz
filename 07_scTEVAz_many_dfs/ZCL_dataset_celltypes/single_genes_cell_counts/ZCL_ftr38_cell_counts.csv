@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Hepatocyte,Ionocyte,Keratinocyte,Neural_cell,Neural_progenitor_cell,Primordial_germ_cell,Radial_glia,T_cell
+72hpf,0,0,1.01,1.01,2.01,1.01,0,1.01,0
+21Day,2.64,0,0,2.64,1.26,0,0,0,0
+3Month,0,0.38,0.38,0,0,0,0.38,0,0.38

@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Hepatocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Pancreatic_cell,Primordial_germ_cell,T_cell
+72hpf,0,0,0,0,1.01,0,0,0
+21Day,0,6.54,0,0,0,1.26,0,0
+3Month,0.38,8.17,0.38,0.38,0,0,0.38,0.38

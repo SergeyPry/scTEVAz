@@ -1,0 +1,4 @@
+stage,Endothelial_cell,Epithelial_cell,Erythrocyte__Liver_,Granulocyte,Hepatocyte,Immune_cell,Immune_progenitor_cell,Intestinal_bulb_cell,Keratinocyte,Macrophage,Mesenchymal_cell,Nephron_cell,Neurosecretory_cell,Oligodendrocyte,Oocyte,Osteoblast,Pancreatic_cell,Primordial_germ_cell,Radial_glia,Smooth_muscle_cell,Spermatocyte,T_cell
+21Day,0,1.26,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3Month,0.38,0.75,0.38,0,2.64,1.51,0.38,1.13,0.38,0.38,1.13,1.13,0,0.38,0,0.38,0.38,37.22,0,0.75,15.09,1.13
+22Month,0.5,0.5,0,1.01,2.89,0,0.5,0,0,0.5,0,0,0.5,0,0.5,0,0,4.9,0.5,0,0,0

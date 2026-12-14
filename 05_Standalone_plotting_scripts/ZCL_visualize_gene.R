@@ -127,7 +127,7 @@ gene_expression_summary <- gene_expression_summary %>%
 
 # adjusting tissue levels
 gene_expression_summary$tissue <- factor(gene_expression_summary$tissue, 
-                                         levels = unique(gene_expression_summary.$tissue))
+                                         levels = unique(gene_expression_summary$tissue))
 
 
 ############################### Visualization of the data ####################
@@ -202,7 +202,7 @@ stage_cell_nums
 
 
 # normalize by the 24 hpf
-stage_cell_factors <- as.vector(stage_cell_nums/44771)
+stage_cell_factors <- as.vector(stage_cell_nums/median(stage_cell_nums))
 
 stage_cell_factors_df <- data.frame(stage = c("24hpf", "72hpf", "21Day", "3Month", "22Month"),
                                     size_factors = stage_cell_factors)

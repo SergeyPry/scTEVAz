@@ -1,5 +1,0 @@
-stage,Endothelial_cell,Epithelial_cell__Brain_,Goblet_cell,Granulocyte,Hepatocyte,Immune_progenitor_cell,Nephron_cell,Oocyte,Primordial_germ_cell,T_cell
-72hpf,0.08,0,0,0,0,0,0,0,0,0
-21Day,0,0,0,0,0,0,0,0,0.1,0.1
-3Month,0,0.06,0.03,0.03,0.03,0.03,0.03,0,0.15,0.03
-22Month,0,0,0,0,0.08,0,0,0.16,0.08,0

@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Goblet_cell,Granulocyte,Hepatocyte,Intestinal_bulb_cell,Ionocyte,Keratinocyte
+72hpf,0,0,0,0,0,0,1.01
+21Day,1.26,0,0,0,0,1.26,0
+3Month,2.89,0.75,0.38,0.38,0.75,0,0

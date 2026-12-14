@@ -1,6 +1,0 @@
-stage,Cardiomyocyte,Epithelial_cell,Erythrocyte,Hepatocyte,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Neurosecretory_cell,Retinal_cell,T_cell
-24hpf,3.1,0,0,0,0,0,0.56,0.56,0,0,0
-72hpf,1.27,0.08,0.24,0,0.08,0,2.3,0.16,0,0.08,0
-21Day,0.83,0,0,0,0,0.21,1.15,0.21,0,0,0
-3Month,0.03,0.03,0,0.03,0,0,0.03,0,0,0,0.03
-22Month,0,0,0,0.19,0,0,0,0,0.04,0,0

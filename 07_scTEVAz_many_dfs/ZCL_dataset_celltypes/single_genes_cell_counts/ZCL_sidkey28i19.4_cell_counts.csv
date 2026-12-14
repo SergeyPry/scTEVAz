@@ -1,0 +1,4 @@
+stage,Enterocyte,Epithelial_cell,Goblet_cell,Hepatocyte,Intestinal_bulb_cell,Keratinocyte,Neural_progenitor_cell,Oligodendrocyte,Primordial_germ_cell
+72hpf,0,0,0,0,0,1.01,1.01,1.01,0
+21Day,0,2.64,0,0,1.26,2.64,0,0,0
+22Month,0.5,3.4,2.01,0.5,21.75,0,0,0,2.89

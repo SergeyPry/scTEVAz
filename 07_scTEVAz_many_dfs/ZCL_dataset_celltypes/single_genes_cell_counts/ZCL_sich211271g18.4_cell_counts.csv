@@ -1,0 +1,5 @@
+stage,Epithelial_cell,Granulocyte,Hepatocyte,Intestinal_bulb_cell,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Pancreatic_cell,Radial_glia,Retinal_pigment_epithelial_cell,Smooth_muscle_cell
+24hpf,0,0,0,0,0,3.52,0,42.5,0,0,0,0,0
+72hpf,0,0,0,0,0,0,3.02,1.01,1.01,0,0,0,0
+21Day,0,0,0,0,1.26,0,0,0,0,0,1.26,1.26,0
+3Month,1.51,0.38,1.13,0.75,0.75,0.38,0,0,0,0.38,0,0,0.38

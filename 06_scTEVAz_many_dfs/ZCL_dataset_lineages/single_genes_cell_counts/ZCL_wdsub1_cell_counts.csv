@@ -1,6 +1,0 @@
-stage,Endothelial,Epithelial,Erythroid,Germ,Immune,Muscle,Neuron,Other,Secretory,Stromal
-24hpf,0,0,0,0,0,0,0.28,0,0,0
-72hpf,0,0.32,0,0,0,0,0.4,0,0,0.16
-21Day,0.1,0.73,0.21,0,0.42,0.1,0.63,0,0,0.21
-3Month,0.15,3.58,0.15,0.61,1.97,0.06,0.15,0,0.15,0.53
-22Month,0.04,2.2,0,0.12,0.81,0.04,0.12,0.04,0.12,0.08

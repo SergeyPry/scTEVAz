@@ -1,0 +1,6 @@
+stage,Granulocyte,Hepatocyte,Immune_cell,Immune_progenitor_cell,Ionocyte,Muscle_cell,Nephron_cell,Neural_cell,Neural_progenitor_cell,Pancreatic_cell,Spermatocyte
+24hpf,0,0,0,0,0,0,0,0,14.21,0,0
+72hpf,0,0,0,0,0,1.01,0,1.01,1.01,0,0
+21Day,1.26,0,0,2.64,0,0,0,0,0,0,0
+3Month,0,0.38,0.38,0,0.38,0,0.75,0,0,0.38,0.38
+22Month,0.5,0.5,0.5,0,0,0,0,0,0,0,0

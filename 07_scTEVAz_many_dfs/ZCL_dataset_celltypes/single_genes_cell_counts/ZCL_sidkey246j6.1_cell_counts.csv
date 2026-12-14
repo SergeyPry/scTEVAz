@@ -1,0 +1,4 @@
+stage,Endothelial_cell,Epithelial_cell,Erythrocyte,Erythroid_progenitor_cell,Hatching_gland,Hepatocyte,Ionocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Radial_glia,Retinal_pigment_epithelial_cell
+24hpf,3.52,0,0,0,3.52,0,0,3.52,3.52,14.21,3.52,60.23,0,0,0
+72hpf,0,0,0,0,0,0,1.01,0,0,1.01,3.02,7.04,1.01,0,1.01
+21Day,0,1.26,1.26,1.26,0,1.26,0,1.26,1.26,1.26,0,0,2.64,1.26,0

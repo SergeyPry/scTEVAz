@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Ionocyte,Keratinocyte,Neural_cell,Neural_progenitor_cell,Neurosecretory_cell,Osteoblast,T_cell
+24hpf,3.52,0,0,0,0,0,0,0
+72hpf,0,2.01,1.01,1.01,2.01,2.01,0,0
+21Day,7.92,0,1.26,0,0,0,1.26,1.26

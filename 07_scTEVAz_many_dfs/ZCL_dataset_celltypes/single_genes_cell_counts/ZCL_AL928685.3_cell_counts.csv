@@ -1,0 +1,4 @@
+stage,Hepatocyte,Immune_cell,Immune_progenitor_cell,Keratinocyte,Neurosecretory_cell,T_cell
+21Day,0,0,0,1.26,0,0
+3Month,0,0.38,0,0.75,0.38,0.38
+22Month,1.01,0,1.01,0,0,0

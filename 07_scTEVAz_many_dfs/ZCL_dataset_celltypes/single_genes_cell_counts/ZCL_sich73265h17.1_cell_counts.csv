@@ -1,0 +1,5 @@
+stage,Epithelial_cell,Erythroid_progenitor_cell,Granulocyte,Hepatocyte,Immune_cell,Immune_progenitor_cell,Keratinocyte,Macrophage,Mesenchymal_cell,Nephron_cell,Neural_progenitor_cell,Neurosecretory_cell,Smooth_muscle_cell,Spermatocyte,T_cell
+24hpf,0,0,0,0,0,0,0,3.52,0,0,0,0,0,0,0
+21Day,0,0,0,1.26,0,1.26,1.26,1.26,0,0,1.26,0,0,0,0
+3Month,0.75,0.38,2.14,0.75,0.38,0,0,1.89,0,0.38,0,0.38,0,1.51,1.13
+22Month,0,0,0.5,1.51,0,0,0,0,0.5,0,0,0,0.5,0,0.5

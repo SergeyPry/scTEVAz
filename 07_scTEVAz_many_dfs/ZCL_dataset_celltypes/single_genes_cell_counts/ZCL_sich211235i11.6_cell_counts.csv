@@ -1,0 +1,4 @@
+stage,Cardiomyocyte,Erythrocyte,Keratinocyte,Mesenchymal_cell,Muscle_cell,Neural_cell,Neural_progenitor_cell,Osteoblast
+24hpf,3.52,0,0,0,0,3.52,17.73,0
+72hpf,1.01,0,0,2.01,0,5.03,5.03,1.01
+21Day,0,2.64,1.26,7.92,1.26,3.9,1.26,2.64

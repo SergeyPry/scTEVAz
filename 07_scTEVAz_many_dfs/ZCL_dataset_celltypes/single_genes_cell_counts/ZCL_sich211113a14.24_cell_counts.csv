@@ -1,0 +1,4 @@
+stage,Cardiomyocyte,Endothelial_cell,Epithelial_cell,Erythrocyte,Erythroid_progenitor_cell,Immune_progenitor_cell,Ionocyte,Macrophage,Mesenchymal_cell,Muscle_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Pancreatic_cell,Primordial_germ_cell,Radial_glia,T_cell
+24hpf,3.52,3.52,10.69,0,0,0,0,0,7.04,0,3.52,202.08,0,0,0,0,0
+72hpf,0,0,3.02,1.01,0,1.01,1.01,0,3.02,0,10.94,44.01,4.02,0,1.01,1.01,0
+21Day,7.92,0,10.44,30.18,7.92,5.28,0,1.26,1.26,1.26,9.18,35.46,1.26,1.26,1.26,3.9,5.28

@@ -1,0 +1,5 @@
+stage,Epithelial_cell,Granulocyte,Hepatocyte,Intestinal_bulb_cell,Keratinocyte,Macrophage,Muscle_cell,Nephron_cell,Neural_progenitor_cell,Primordial_germ_cell,Smooth_muscle_cell,T_cell
+72hpf,0,0,0,0,0,0,0,0,1.01,0,0,0
+21Day,2.64,0,0,0,2.64,0,0,0,0,0,0,0
+3Month,0.75,0,0.75,1.51,0,0.38,0.38,0.38,0,0.38,0.38,0
+22Month,0,0.5,0,0,0.5,0,0,0,0,0,0,0.5

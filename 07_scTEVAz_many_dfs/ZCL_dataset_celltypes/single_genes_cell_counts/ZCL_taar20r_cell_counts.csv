@@ -1,0 +1,5 @@
+stage,Endothelial_cell,Enterocyte,Hepatocyte,Intestinal_bulb_cell,Ionocyte,Neural_cell,Retinal_cone_cell,T_cell
+72hpf,0,0,0,0,0,3.02,0,0
+21Day,0,1.26,0,0,0,1.26,1.26,0
+3Month,0.38,0,0,0.38,1.51,0.38,0,0
+22Month,0,0,0.5,0,0,0,0,0.5

@@ -1,0 +1,6 @@
+stage,Endothelial_cell,Enterocyte,Hepatocyte,Intestinal_bulb_cell,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Oligodendrocyte,Radial_glia,Retinal_pigment_epithelial_cell,Spermatocyte
+24hpf,0,0,0,0,0,7.04,0,0,0,0,0
+72hpf,0,0,0,0,2.01,3.02,2.01,0,1.01,14.96,0
+21Day,0,1.26,0,0,0,2.64,0,1.26,0,7.92,0
+3Month,0,0,0.38,0,0,0,0,0,0,0,0.75
+22Month,1.01,0,1.51,1.01,0,0,0,0,0,0,0

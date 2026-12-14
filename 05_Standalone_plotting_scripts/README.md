@@ -4,6 +4,7 @@
 The scripts provided in this folder visualize the data in Daniocell, Zebrafish Cell Landscape and Zebrahub in an analogous way to the main app, but are much easier to customize to specific needs. They are built on some of the previous parts of the repository, but do not use the small files for individual genes that are used for the app itself. All of the scripts have the following structure:
 
 **The Algorithm:**
+
 1. Dataset loading.
 2. Isolation of gene-specific data including both expression data and cell metadata.
 3. Converting the expression data to count-like data.

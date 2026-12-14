@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Granulocyte,Immune_progenitor_cell,Macrophage,Mesenchymal_cell,Neural_cell,Oligodendrocyte,Pancreatic_cell
+72hpf,0,0,0,0,0,1.01,0,0
+21Day,0,0,0,0,0,0,0,2.64
+22Month,0.5,0.5,0.5,1.51,0.5,0,0.5,0

@@ -1,0 +1,6 @@
+stage,Erythrocyte,Hepatocyte,Immune_cell,Keratinocyte,Mesenchymal_cell,Muscle_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Primordial_germ_cell,Retinal_cell,Retinal_cone_cell,Retinal_pigment_epithelial_cell
+24hpf,0,0,0,0,0,0,0,3.52,0,0,0,0,0
+72hpf,0,0,0,0,0,0,1.01,1.01,4.02,0,0,0,1.01
+21Day,3.9,0,0,0,3.9,1.26,0,0,1.26,0,7.92,49.8,0
+3Month,0,0.75,0.38,0.38,5.16,0,0,0,0,0.75,0,0,0.38
+22Month,0,0.5,0,0,1.01,0,0,0,0,0,0,0,0

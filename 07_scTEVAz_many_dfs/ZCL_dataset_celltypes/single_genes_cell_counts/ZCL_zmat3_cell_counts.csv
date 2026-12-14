@@ -1,0 +1,5 @@
+stage,Endothelial_cell,Epithelial_cell,Epithelial_cell__Brain_,Immune_cell,Ionocyte,Neural_cell,Neural_progenitor_cell,Spermatocyte
+24hpf,0,0,0,0,0,0,10.69,0
+72hpf,0,0,0,0,0,10.06,0,0
+21Day,1.26,1.26,0,0,0,10.44,0,0
+3Month,0,0,0.38,0.38,0.38,0,0,0.38

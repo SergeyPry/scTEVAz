@@ -1,0 +1,5 @@
+stage,Epithelial_cell,Erythrocyte,Granulocyte,Immune_progenitor_cell,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Retinal_pigment_epithelial_cell,Smooth_muscle_cell
+24hpf,0,0,0,0,0,0,3.52,0,3.52,0
+72hpf,0,2.01,0,1.01,1.01,5.03,3.02,0,0,0
+21Day,1.26,0,0,0,0,1.26,2.64,1.26,0,0
+3Month,0.38,0,0.38,0,0,0,0,0,0,0.38

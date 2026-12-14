@@ -1,0 +1,4 @@
+stage,Cardiomyocyte,Endothelial_cell,Epithelial_cell,Granulocyte,Granulosa_cell,Hepatocyte,Immune_cell,Keratinocyte,Macrophage,Mesenchymal_cell,Mesenchymal_cell__caudal_fin_,Mt_rich_cell,Neural_cell,Neural_progenitor_cell,Oocyte,Retinal_cell,T_cell
+24hpf,0,0,0,0,0,0,0,3.52,0,3.52,0,0,0,10.69,0,0,0
+72hpf,0,0,0,0,0,0,0,3.02,0,0,0,0,1.01,0,0,0,0
+22Month,0.5,2.39,5.28,3.9,2.39,21.75,2.89,1.51,1.01,1.51,0.5,1.51,0,1.01,121.6,1.01,0.5

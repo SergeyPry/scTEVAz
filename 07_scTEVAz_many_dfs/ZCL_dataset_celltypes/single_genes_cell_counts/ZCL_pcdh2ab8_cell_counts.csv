@@ -1,0 +1,4 @@
+stage,Cardiomyocyte,Endothelial_cell,Epithelial_cell,Hepatocyte,Intestinal_bulb_cell,Keratinocyte,Macrophage,Mesenchymal_cell,Muscle_cell,Neural_cell,Neural_progenitor_cell,Oligodendrocyte,Osteoblast,Retinal_cell,Retinal_cone_cell
+72hpf,1.01,0,1.01,0,0,1.01,1.01,1.01,0,33.95,3.02,0,1.01,0,1.01
+21Day,0,0,0,0,0,0,0,0,1.26,11.82,1.26,1.26,0,2.64,0
+22Month,0.5,0.5,0,1.51,0.5,0,0,0,0,0,0,0,0,0,0

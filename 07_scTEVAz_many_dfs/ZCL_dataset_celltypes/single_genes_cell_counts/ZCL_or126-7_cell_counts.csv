@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Erythrocyte,Erythroid_progenitor_cell,Granulocyte,Hepatocyte,Intestinal_bulb_cell,Macrophage,Neural_cell
+21Day,1.26,1.26,0,0,0,0,0,0
+3Month,0.75,0,0,0,0,0,0,0
+22Month,0,0,0.5,0.5,14.08,0.5,0.5,0.5

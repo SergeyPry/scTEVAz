@@ -61,8 +61,7 @@ gene_data$counts <- exp(gene_data$expression) - 1
 nrow(gene_data)
 # [1] 489686
 
-gene_data <- gene_data[gene_data$counts >= 1,] # 1 corresponds to 0 and 
-# >= 2 would correspond to some real reads
+gene_data <- gene_data[gene_data$counts >= 0.5,] # 
 
 nrow(gene_data)
 
@@ -182,7 +181,7 @@ ggsave(paste0(gene, "_counts-sum-normalized_plot_linear.png"), height = 12, widt
 # generate cell number factors to account for differences in cell abundance 
 # between stages
 stage_cell_nums <- table(daniocell@meta.data$stage.group)
-stage_cell_factors <- as.vector(stage_cell_nums/41326)
+stage_cell_factors <- as.vector(stage_cell_nums/median(stage_cell_nums))
 
 stage_cell_factors_df <- data.frame(stage = c("  3-4","  5-6","  7-9"," 10-12", " 14-21", " 24-34", 
                 " 36-46", " 48-58", " 60-70", " 72-82", " 84-94", " 96-106", "108-118", "120"), size_factors = stage_cell_factors)

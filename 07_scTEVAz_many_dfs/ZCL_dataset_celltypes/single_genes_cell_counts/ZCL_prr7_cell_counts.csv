@@ -1,0 +1,4 @@
+stage,Endothelial_cell,Epithelial_cell,Hepatocyte,Immune_progenitor_cell,Intestinal_bulb_cell,Ionocyte,Macrophage,Mesenchymal_cell,Neural_cell,Retinal_pigment_epithelial_cell
+21Day,0,1.26,0,0,0,2.64,0,1.26,1.26,1.26
+3Month,0.38,1.13,1.13,0,1.51,0,0,0,0,0
+22Month,0,0,2.39,0.5,0,0,0.5,0.5,0,0

@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Hepatocyte,Intestinal_bulb_cell,Keratinocyte,Mesenchymal_cell,Neural_cell,Spermatocyte
+72hpf,0,0,0,0,1.01,2.01,0
+21Day,0,0,0,1.26,0,0,0
+3Month,0.38,0.38,0.38,0,0,0,0.38

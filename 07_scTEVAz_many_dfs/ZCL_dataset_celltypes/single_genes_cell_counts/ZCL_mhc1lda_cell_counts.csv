@@ -1,0 +1,6 @@
+stage,Cardiomyocyte,Enterocyte,Epithelial_cell,Erythrocyte,Goblet_cell,Granulocyte,Granulosa_cell,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Ionocyte,Keratinocyte,Macrophage,Nephron_cell,Neural_progenitor_cell,Oligodendrocyte,Pancreatic_cell,Radial_glia,T_cell
+24hpf,0,0,0,0,0,0,0,0,0,0,3.52,3.52,0,0,3.52,0,0,0,0
+72hpf,0,0,0,0,0,0,0,0,0,0,0,4.02,11.95,0,0,0,0,1.01,0
+21Day,1.26,0,5.28,1.26,0,0,0,0,0,0,0,6.54,42,0,0,0,0,0,0
+3Month,0,1.51,11.07,0,1.13,0.75,0,6.29,1.13,0.75,1.13,0,0.38,1.89,0,0,0,0,0.75
+22Month,0,0,17.98,0,0.5,2.39,0.5,9.68,6.79,0,0.5,0.5,106.13,0.5,0,0.5,0.5,0,0.5

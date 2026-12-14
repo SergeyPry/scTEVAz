@@ -1,0 +1,5 @@
+stage,Epithelial_cell,Goblet_cell,Hepatocyte,Intestinal_bulb_cell,Keratinocyte,Neural_cell,Osteoblast
+72hpf,0,0,0,0,0,1.01,1.01
+21Day,0,1.26,0,0,1.26,0,0
+3Month,0.38,0.38,0,1.89,0,0,0
+22Month,0.5,0,3.9,1.51,0,0,0

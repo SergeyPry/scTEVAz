@@ -1,0 +1,6 @@
+stage,Erythrocyte,Granulosa_cell,Hepatocyte,Ionocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Radial_glia
+24hpf,0,0,0,0,0,0,17.73,0,0
+72hpf,1.01,0,0,0,3.02,17.98,11.95,3.02,3.02
+21Day,0,0,0,1.26,2.64,2.64,0,0,1.26
+3Month,0,0,1.13,0,0,0,0,0,0
+22Month,0,0.5,0,0,0,0,0,0,0

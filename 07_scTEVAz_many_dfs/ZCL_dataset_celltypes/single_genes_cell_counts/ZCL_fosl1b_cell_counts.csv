@@ -1,0 +1,6 @@
+stage,Cardiomyocyte,Endothelial_cell,Enterocyte,Epithelial_cell,Epithelial_cell__Brain_,Erythrocyte,Erythrocyte__Liver_,Erythroid_progenitor_cell,Goblet_cell,Granulocyte,Granulosa_cell,Hepatocyte,Immune_cell,Immune_progenitor_cell,Intestinal_bulb_cell,Ionocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Mesenchymal_cell__caudal_fin_,Mt_rich_cell,Muscle_cell,Nephron_cell,Neural_cell,Neural_progenitor_cell,Neurosecretory_cell,Oligodendrocyte,Oocyte,Osteoblast,Pancreatic_cell,Primordial_germ_cell,Radial_glia,Retinal_cell,Retinal_cone_cell,Retinal_pigment_epithelial_cell,Smooth_muscle_cell,Spermatocyte,T_cell
+24hpf,3.52,0,0,3.52,0,0,0,0,0,0,0,0,0,0,0,3.52,3.52,0,3.52,0,0,0,0,0,46.15,0,0,0,0,0,0,0,0,0,0,0,0,0
+72hpf,6.04,3.02,0,6.04,3.02,0,0,0,0,0,0,0,0,0,0,14.96,14.96,0,25.02,0,1.01,1.01,0,14.96,52.94,0,0,0,25.02,0,0,9.05,0,0,5.03,0,0,0
+21Day,2.64,0,0,79.98,0,6.54,0,2.64,0,0,0,0,0,0,0,0,55.08,2.64,15.72,0,0,1.26,0,11.82,17.1,0,0,0,6.54,3.9,1.26,1.26,0,1.26,1.26,0,0,1.26
+3Month,0.38,4.02,6.29,65.64,0,0,0.38,0,2.89,6.29,0.38,26.91,2.64,1.89,14.34,5.16,9.56,7.42,24.77,1.89,0,2.89,2.14,1.89,1.51,2.89,1.13,0,1.13,3.65,63.75,0.75,0,0,0.38,4.4,451.44,4.02
+22Month,1.51,6.29,13.08,83.37,1.01,0,0,0,6.29,4.9,68.78,69.79,1.01,2.89,18.36,3.4,10.19,4.9,82.37,1.51,1.51,2.39,0.5,2.39,2.01,4.4,2.39,0.5,0,0.5,24.27,2.89,3.9,0,2.01,0.5,1.01,1.01

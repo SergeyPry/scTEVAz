@@ -1,0 +1,4 @@
+stage,Cardiomyocyte,Epithelial_cell,Erythrocyte,Hepatocyte,Immune_progenitor_cell,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell
+24hpf,0,0,0,0,0,0,0,7.04
+72hpf,0,1.01,0,0,0,2.01,2.01,2.01
+21Day,1.26,0,1.26,1.26,1.26,0,2.64,1.26

@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Goblet_cell,Granulocyte,Granulosa_cell,Hepatocyte,Immune_cell,Immune_progenitor_cell,Ionocyte,Keratinocyte,Macrophage,Primordial_germ_cell,T_cell
+72hpf,2.01,0,0,0,0,0,0,0,6.04,0,0,0
+21Day,17.1,0,0,0,0,0,1.26,2.64,2.64,1.26,0,0
+3Month,2.14,0.38,0.38,0.38,0.38,0.38,0,0,0.75,0,2.89,0.75

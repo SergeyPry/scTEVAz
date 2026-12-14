@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Mesenchymal_cell,Muscle_cell,Neural_cell,Osteoblast,Radial_glia
+24hpf,3.52,3.52,0,0,0,0
+72hpf,0,0,0,3.02,0,1.01
+21Day,0,2.64,1.26,0,1.26,0

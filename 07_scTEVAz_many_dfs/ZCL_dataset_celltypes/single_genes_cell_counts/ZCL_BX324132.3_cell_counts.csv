@@ -1,0 +1,6 @@
+stage,Epithelial_cell,Granulocyte,Hepatocyte,Immune_cell,Immune_progenitor_cell,Mesenchymal_cell,Osteoblast,Retinal_cell,Retinal_pigment_epithelial_cell
+24hpf,0,0,0,0,0,14.21,0,0,0
+72hpf,1.01,0,0,0,0,0,6.04,1.01,0
+21Day,0,0,0,1.26,0,2.64,0,0,2.64
+3Month,0.38,0.38,0.38,0.38,0,1.13,0,0,0
+22Month,0,0,2.01,0,0.5,2.39,0,0,0

@@ -1,0 +1,4 @@
+stage,Enterocyte,Epithelial_cell,Erythrocyte__Liver_,Goblet_cell,Hepatocyte,Intestinal_bulb_cell,Ionocyte,Macrophage,Mesenchymal_cell,Muscle_cell,Neurosecretory_cell,Pancreatic_cell,Primordial_germ_cell,T_cell
+21Day,0,0,0,0,0,1.26,0,0,0,0,0,0,0,0
+3Month,1.13,2.64,0.75,3.4,1.51,5.91,0.75,0.75,0.75,1.89,0.75,0.38,0.75,0.38
+22Month,0,1.01,0,0,2.01,6.79,0,0,0,0,0,0,0,0.5

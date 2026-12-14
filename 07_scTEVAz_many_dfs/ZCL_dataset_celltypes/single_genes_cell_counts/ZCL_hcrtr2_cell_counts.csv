@@ -1,0 +1,6 @@
+stage,Epithelial_cell,Hepatocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Pancreatic_cell,Primordial_germ_cell
+24hpf,3.52,0,0,0,3.52,0,0
+72hpf,0,0,0,2.01,1.01,0,0
+21Day,0,0,0,1.26,0,0,0
+3Month,0,0,0.38,0,0,0.38,0.38
+22Month,0,1.51,0,0,0,0,0

@@ -1,0 +1,5 @@
+stage,Epithelial_cell,Erythrocyte__Liver_,Granulocyte,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Ionocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Mt_rich_cell,Muscle_cell,Neural_cell,Neural_progenitor_cell,Neurosecretory_cell,Pancreatic_cell,Retinal_cell
+72hpf,1.01,0,0,0,0,0,1.01,1.01,0,1.01,0,0,4.02,1.01,0,0,1.01
+21Day,0,0,0,0,0,0,0,0,0,0,0,0,3.9,0,0,1.26,0
+3Month,1.13,0.38,0,0.38,0.75,2.14,0.38,0,0,0.38,0,0.38,0,0.38,0.38,0,0
+22Month,0,0,1.01,5.28,1.01,3.9,0,0,0.5,0,0.5,0,0,0,0,0,2.01

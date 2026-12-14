@@ -1,0 +1,5 @@
+stage,Epithelial_cell,Epithelial_cell__Brain_,Granulocyte,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Macrophage,Mesenchymal_cell,Mesenchymal_cell__caudal_fin_,Neural_cell,Neural_progenitor_cell,Oligodendrocyte,Pancreatic_cell,Radial_glia
+72hpf,1.01,0,0,0,0,0,0,1.01,0,10.06,0,0,0,0
+21Day,0,1.26,0,0,0,0,0,0,0,1.26,0,1.26,0,1.26
+3Month,0.38,0,0,0,0,0,0,0,0,0,0,0,0,0
+22Month,0,0,0.5,5.78,0.5,1.01,0.5,0,0.5,0.5,0.5,0,0.5,0

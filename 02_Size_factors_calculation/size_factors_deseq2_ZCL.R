@@ -1,8 +1,6 @@
 # Load DESeq2 package
 library(DESeq2)
 
-#setwd("c:/Bioinformatics/00_Daniocell_data/size_factors_data/")
-
 readCountData <- function(filename, sampTab){
   count_data <- read.csv(filename, sep = "\t", header = TRUE)
   rownames(count_data) <- count_data$gene

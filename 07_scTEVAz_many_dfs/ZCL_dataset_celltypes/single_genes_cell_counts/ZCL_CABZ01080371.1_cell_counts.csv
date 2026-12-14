@@ -1,0 +1,6 @@
+stage,Cardiomyocyte,Epithelial_cell,Erythrocyte__Liver_,Erythroid_progenitor_cell,Hepatocyte,Immune_progenitor_cell,Intestinal_bulb_cell,Keratinocyte,Macrophage,Mesenchymal_cell,Oligodendrocyte,Osteoblast,Spermatocyte,T_cell
+24hpf,0,0,0,0,0,0,0,0,3.52,0,0,0,0,0
+72hpf,0,0,0,0,0,1.01,0,0,0,0,0,1.01,0,0
+21Day,1.26,1.26,0,1.26,0,10.44,0,0,0,1.26,0,0,0,6.54
+3Month,0,0.38,0.38,0,1.13,0.38,0.38,0.38,0.75,0.38,0.38,0,0.38,12.57
+22Month,0,0,0,0,1.01,0,0,0,0,0,0,0,0,0.5

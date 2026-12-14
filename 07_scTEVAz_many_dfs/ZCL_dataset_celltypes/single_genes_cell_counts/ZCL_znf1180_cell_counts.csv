@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Erythrocyte,Goblet_cell,Granulocyte,Hepatocyte,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Primordial_germ_cell
+72hpf,1.01,0,0,0,0,0,0,3.02,0,0
+21Day,0,1.26,0,1.26,0,1.26,3.9,1.26,1.26,0
+3Month,0,0,0.38,0,0.75,0,0,0,0,1.51

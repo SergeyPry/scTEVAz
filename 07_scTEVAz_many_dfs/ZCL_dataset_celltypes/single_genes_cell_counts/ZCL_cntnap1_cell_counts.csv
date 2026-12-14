@@ -1,0 +1,5 @@
+stage,Epithelial_cell,Erythrocyte,Granulocyte,Hepatocyte,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Neurosecretory_cell,Oligodendrocyte,Pancreatic_cell,Primordial_germ_cell,Retinal_pigment_epithelial_cell,Spermatocyte,T_cell
+72hpf,0,0,0,0,1.01,0,16.98,1.01,0,0,0,0,0,0,0
+21Day,0,1.26,0,0,1.26,0,17.1,0,0,1.26,0,0,1.26,0,0
+3Month,1.51,0,0,1.13,0,0,0,0,0.38,0.38,0.38,0.38,0,0.38,0
+22Month,1.01,0,1.01,6.29,0,1.01,0.5,0,0,0,0,0.5,0,0,0.5

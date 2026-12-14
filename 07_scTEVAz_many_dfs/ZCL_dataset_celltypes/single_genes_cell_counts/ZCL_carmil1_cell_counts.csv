@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Goblet_cell,Hepatocyte,Immune_progenitor_cell,Intestinal_bulb_cell,Keratinocyte,Oligodendrocyte,Primordial_germ_cell
+21Day,0,0,0,1.26,0,0,0,0
+3Month,0.75,0.38,0.38,0,0.38,0.38,0.38,0.38
+22Month,0,0,1.01,0,0,0,0,0

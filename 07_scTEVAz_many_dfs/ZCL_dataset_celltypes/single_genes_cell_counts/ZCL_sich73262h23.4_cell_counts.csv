@@ -1,0 +1,5 @@
+stage,Cardiomyocyte,Erythrocyte,Hepatocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Radial_glia,T_cell
+72hpf,1.01,0,0,1.01,0,1.01,14.96,7.04,1.01,1.01,0
+21Day,0,1.26,0,0,2.64,0,7.92,3.9,0,0,0
+3Month,0,0,1.51,0,0,0,0,0,0,0,0.38
+22Month,0,0,1.01,0,0,0,0,0,0,0,0

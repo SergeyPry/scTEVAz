@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Goblet_cell,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Keratinocyte,Mesenchymal_cell,Mesenchymal_cell__caudal_fin_,Mt_rich_cell,Nephron_cell,Neural_cell,Oligodendrocyte,Oocyte,Primordial_germ_cell,Smooth_muscle_cell,Spermatocyte,T_cell
+72hpf,0,0,0,0,0,4.02,0,0,0,0,0,0,0,0,0,0,0
+3Month,2.14,0.38,1.13,0.38,1.51,0.38,0.38,0.38,0,0.38,0.38,0.38,0,41.37,0.38,11.82,1.51
+22Month,0,0,1.51,0,2.39,0,0,0,0.5,0,0,0,0.5,2.39,0,0,0

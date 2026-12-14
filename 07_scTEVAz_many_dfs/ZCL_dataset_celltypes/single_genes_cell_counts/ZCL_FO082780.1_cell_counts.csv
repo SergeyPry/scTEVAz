@@ -1,0 +1,4 @@
+stage,Cardiomyocyte,Epithelial_cell,Hepatocyte,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Retinal_cell,Retinal_cone_cell
+24hpf,0,0,0,3.52,0,0,7.04,0,0
+72hpf,0,0,0,0,0,9.05,0,10.06,9.05
+21Day,1.26,1.26,1.26,1.26,1.26,3.9,0,10.44,11.82

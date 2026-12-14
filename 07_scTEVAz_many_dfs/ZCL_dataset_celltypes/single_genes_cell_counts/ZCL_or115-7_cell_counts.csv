@@ -1,0 +1,5 @@
+stage,Cardiomyocyte,Epithelial_cell,Erythrocyte,Granulocyte,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Macrophage,Neural_cell
+72hpf,0,0,0,0,0,0,0,0,4.02
+21Day,1.26,2.64,2.64,0,1.26,0,0,0,6.54
+3Month,0,0,0,0.38,0,0.38,0,0.38,2.14
+22Month,0,0,0,0,5.78,0,1.51,0.5,1.01

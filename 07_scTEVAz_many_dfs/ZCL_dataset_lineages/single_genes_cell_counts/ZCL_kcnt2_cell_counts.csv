@@ -1,0 +1,6 @@
+stage,Epithelial,Germ,Immune,Muscle,Neuron,Other,Stromal
+24hpf,0,0,0,0,3.52,0,0
+72hpf,1.01,0,0,0,7.04,0,0
+21Day,0,0,0,0,14.46,0,1.26
+3Month,4.4,1.13,1.51,0.38,0.38,0,0
+22Month,20.37,3.9,2.01,0,0.5,1.51,1.01

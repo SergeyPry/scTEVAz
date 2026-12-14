@@ -1,0 +1,6 @@
+stage,Cardiomyocyte,Endothelial_cell,Epithelial_cell,Goblet_cell,Hepatocyte,Immune_cell,Mesenchymal_cell,Muscle_cell,Neural_cell,Neural_progenitor_cell,Neurosecretory_cell,Oligodendrocyte,Primordial_germ_cell,Smooth_muscle_cell,T_cell
+24hpf,0,3.52,0,0,0,0,0,0,0,7.04,0,0,0,0,0
+72hpf,1.01,0,0,0,0,0,1.01,0,0,0,0,0,0,0,0
+21Day,0,0,2.64,0,0,1.26,1.26,1.26,1.26,1.26,1.26,1.26,0,0,2.64
+3Month,0,0,0.75,0,0,0.38,0,0,0,0,0,0,1.51,0.38,0
+22Month,0,0,0.5,0.5,1.01,0.5,0,0,0,0,0,0,0,0,0

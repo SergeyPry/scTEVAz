@@ -1,0 +1,4 @@
+stage,Cardiomyocyte,Enterocyte,Epithelial_cell,Granulocyte,Hepatocyte,Ionocyte,Mesenchymal_cell,Neural_progenitor_cell,Primordial_germ_cell,Spermatocyte,T_cell
+24hpf,0,0,0,0,0,0,0,3.52,0,0,0
+21Day,1.26,0,0,0,0,0,0,0,0,0,0
+3Month,0,0.38,1.89,0.38,0.38,0.38,0.38,0,1.51,33.57,0.75

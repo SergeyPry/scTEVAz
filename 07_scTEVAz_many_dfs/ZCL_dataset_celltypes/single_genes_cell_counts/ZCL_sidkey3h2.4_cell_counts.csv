@@ -1,0 +1,5 @@
+stage,Epithelial_cell,Erythrocyte,Erythrocyte__Liver_,Granulocyte,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Ionocyte,Keratinocyte,Macrophage,Osteoblast,Smooth_muscle_cell,T_cell
+72hpf,1.01,1.01,0,0,0,0,0,0,10.94,0,1.01,0,0
+21Day,3.9,0,0,0,1.26,0,0,1.26,2.64,0,0,0,2.64
+3Month,3.4,0,0.38,0,0.75,0.75,1.89,0.38,0.38,0.38,0,0.38,2.14
+22Month,0,0,0,0.5,0,0,0,0,0,0,0,0,0.5

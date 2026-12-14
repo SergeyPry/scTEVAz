@@ -1,0 +1,4 @@
+stage,Erythrocyte,Granulocyte,Macrophage,Mt_rich_cell,Primordial_germ_cell
+72hpf,1.01,0,0,0,0
+21Day,0,0,0,0,1.26
+22Month,0,0.5,0.5,0.5,0

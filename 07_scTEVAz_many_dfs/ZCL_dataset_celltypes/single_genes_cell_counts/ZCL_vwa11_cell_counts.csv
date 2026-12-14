@@ -1,0 +1,4 @@
+stage,Endothelial_cell,Epithelial_cell,Goblet_cell,Granulocyte,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Keratinocyte,Macrophage,Mesenchymal_cell,Muscle_cell,Neural_cell,Neurosecretory_cell,Pancreatic_cell,Primordial_germ_cell,Spermatocyte
+21Day,0,2.64,0,0,0,0,17.1,1.26,0,1.26,0,2.64,1.26,0,0,0
+3Month,0,0.38,0,5.53,0.38,1.13,10.69,0.38,0.38,0.38,0.38,0,1.13,0.38,1.13,1.51
+22Month,0.5,0,0.5,2.39,2.89,0,16.98,0,0,0.5,0,0,0,0,0.5,0

@@ -1,0 +1,5 @@
+stage,Enterocyte,Epithelial_cell,Erythrocyte,Erythrocyte__Liver_,Goblet_cell,Granulocyte,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Ionocyte,Macrophage,Mesenchymal_cell,Nephron_cell,Neural_progenitor_cell,Neurosecretory_cell,Pancreatic_cell,Primordial_germ_cell,Radial_glia,Smooth_muscle_cell,Spermatocyte,T_cell
+24hpf,0,0,0,0,0,0,0,0,0,0,0,0,0,10.69,0,0,0,0,0,0,0
+21Day,0,0,2.64,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3Month,0.38,4.4,0,0.38,0.38,1.51,5.16,1.13,0.38,0.38,1.51,1.89,0.75,0,0.38,0.75,123.23,0.38,0.75,52.69,2.89
+22Month,0,0.5,0,0,0,0,2.01,0,0,0,0,0,0,0,0,0,2.01,0.5,0,0,0

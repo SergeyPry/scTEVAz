@@ -1,0 +1,4 @@
+stage,Endothelial_cell,Enterocyte,Epithelial_cell,Epithelial_cell__Brain_,Goblet_cell,Hepatocyte,Intestinal_bulb_cell,Keratinocyte,Macrophage,Mesenchymal_cell__caudal_fin_,Primordial_germ_cell,Retinal_pigment_epithelial_cell,Spermatocyte,T_cell
+21Day,0,0,0,1.26,0,0,2.64,0,0,0,0,0,0,0
+3Month,0.38,1.51,1.13,0,0.75,1.13,39.11,0.75,1.51,0,0,0,0.38,1.51
+22Month,0,2.01,0.5,0,0.5,6.29,35.34,0,0,0.5,0.5,0.5,0,0.5

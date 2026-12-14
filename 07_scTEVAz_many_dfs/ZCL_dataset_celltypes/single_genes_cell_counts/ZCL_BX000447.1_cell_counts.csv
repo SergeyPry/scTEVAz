@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Hepatocyte,Intestinal_bulb_cell,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Primordial_germ_cell,Spermatocyte
+24hpf,0,0,0,0,0,10.69,0,0
+72hpf,0,0,0,0,2.01,2.01,0,0
+3Month,0.38,5.16,0.38,0.38,0,0,2.64,0.75

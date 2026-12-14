@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Erythrocyte,Goblet_cell,Hepatocyte,Immune_progenitor_cell,Intestinal_bulb_cell,Keratinocyte,Mesenchymal_cell,Neural_cell,Osteoblast,Primordial_germ_cell,Retinal_pigment_epithelial_cell,Spermatocyte,T_cell
+21Day,2.64,3.9,0,0,1.26,1.26,3.9,1.26,1.26,1.26,0,47.28,0,1.26
+3Month,0,0,0,0.75,0,8.43,0,0.38,0,0,0,0.38,0.75,0
+22Month,0,0,0.5,2.89,0,14.59,0,0,0,0,0.5,0,0,0

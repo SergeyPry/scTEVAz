@@ -1,0 +1,5 @@
+stage,Epithelial_cell,Intestinal_bulb_cell,Keratinocyte,Neural_cell,Neural_progenitor_cell,Oligodendrocyte,Retinal_cell
+24hpf,0,0,0,0,7.04,0,0
+72hpf,1.01,0,1.01,3.02,0,0,0
+21Day,0,0,0,1.26,0,0,1.26
+3Month,0,0.38,0,0,0,0.38,0

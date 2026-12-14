@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Granulocyte,Hepatocyte,Immune_cell,Immune_progenitor_cell,Macrophage,Mesenchymal_cell,Neurosecretory_cell,Primordial_germ_cell,Spermatocyte,T_cell
+21Day,0,0,0,0,1.26,0,1.26,0,0,0,0
+3Month,0.75,2.64,1.51,0.38,0,4.02,0,0.38,0.38,0.38,5.91
+22Month,0,0,1.51,0,0,0,0,0,0,0,0

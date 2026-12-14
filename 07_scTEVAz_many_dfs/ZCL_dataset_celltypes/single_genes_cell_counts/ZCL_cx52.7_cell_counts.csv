@@ -1,0 +1,5 @@
+stage,Epithelial_cell,Erythrocyte,Erythrocyte__Liver_,Goblet_cell,Granulocyte,Hepatocyte,Macrophage,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Oligodendrocyte,Pancreatic_cell,Primordial_germ_cell,Retinal_cell,Retinal_cone_cell
+72hpf,0,0,0,0,0,0,0,0,10.94,2.01,0,0,0,0,0
+21Day,0,2.64,0,0,0,1.26,1.26,1.26,13.08,0,0,0,0,3.9,2.64
+3Month,0,0,0,0,0,1.51,0.38,0.38,0.38,0,0,0.38,0,0,0
+22Month,1.51,0,0.5,0.5,0.5,5.78,0,1.01,3.9,0,0.5,0,7.29,0,0

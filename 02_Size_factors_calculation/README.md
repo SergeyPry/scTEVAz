@@ -7,7 +7,7 @@ scRNA-seq datasets are typically very sparse meaning that each cell contains exp
 2. Calculate size factors using DESeq2.
 
 ### 1. Aggregate the values across all cells and genes.
-This step generates a data frame containing sums of counts for each dataset. We provide the code for summarizing each dataset.
+This step generates data frames containing sums of counts for each dataset. We provide the code for summarizing each dataset.
 
 **Scripts for the initial count sums aggregation:**
 

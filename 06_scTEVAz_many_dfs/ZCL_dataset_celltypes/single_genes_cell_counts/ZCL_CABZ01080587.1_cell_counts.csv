@@ -1,5 +1,0 @@
-stage,Cardiomyocyte,Hepatocyte,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Pancreatic_cell,Primordial_germ_cell
-24hpf,0,0,0,0.28,0,0,0,0,0
-72hpf,4.21,0,0,0.08,0.95,0.08,0,0,0
-21Day,1.25,0,0,0.1,0,0,0.1,0.1,0
-22Month,0,0.16,0.04,0,0,0,0,0,0.04

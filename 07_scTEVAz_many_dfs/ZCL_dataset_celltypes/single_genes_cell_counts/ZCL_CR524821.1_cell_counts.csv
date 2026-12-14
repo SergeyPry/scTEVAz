@@ -1,0 +1,4 @@
+stage,Endothelial_cell,Enterocyte,Epithelial_cell,Granulocyte,Granulosa_cell,Hepatocyte,Intestinal_bulb_cell,Keratinocyte,Macrophage,Mesenchymal_cell,Mt_rich_cell,Muscle_cell,Nephron_cell,Neural_progenitor_cell,Oligodendrocyte,Pancreatic_cell,Primordial_germ_cell,Spermatocyte,T_cell
+72hpf,0,0,1.01,0,0,0,0,0,0,0,0,0,0,1.01,0,0,0,0,0
+3Month,0,0.38,1.89,0.75,0.38,6.29,1.89,1.13,3.4,1.51,0,0.38,0.38,0,0.38,0.38,53.44,8.17,3.4
+22Month,0.5,0,1.51,1.01,0.5,5.28,1.01,0,0.5,0.5,0.5,0,0,0,0,0,15.47,0,0.5

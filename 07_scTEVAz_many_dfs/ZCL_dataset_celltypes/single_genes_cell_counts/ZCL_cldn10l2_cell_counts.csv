@@ -1,0 +1,4 @@
+stage,Endothelial_cell,Epithelial_cell,Hepatocyte,Immune_cell,Ionocyte,Keratinocyte,Mesenchymal_cell,Muscle_cell,Nephron_cell,Neural_progenitor_cell,Primordial_germ_cell
+24hpf,0,0,0,0,0,0,0,0,0,3.52,0
+21Day,0,0,0,1.26,1.26,0,1.26,0,0,0,0
+3Month,0.38,2.64,0.38,0,5.91,0.38,0,0.38,0.38,0,0.75

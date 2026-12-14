@@ -1,0 +1,4 @@
+stage,Cardiomyocyte,Endothelial_cell,Epithelial_cell,Erythrocyte,Hatching_gland,Hepatocyte,Immune_cell,Ionocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Mt_rich_cell,Muscle_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Radial_glia
+24hpf,0,0,3.52,0,3.52,0,0,0,0,3.52,24.77,0,0,7.04,191.51,3.52,0
+72hpf,1.01,1.01,3.02,0,0,0,0,1.01,5.03,0,5.03,1.01,0,12.95,21,2.01,1.01
+21Day,2.64,0,1.26,1.26,0,2.64,1.26,0,0,0,23.64,0,1.26,5.28,11.82,7.92,0

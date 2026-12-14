@@ -1,0 +1,4 @@
+stage,Cardiomyocyte,Endothelial_cell,Epithelial_cell,Goblet_cell,Granulocyte,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Keratinocyte,Macrophage,Mesenchymal_cell,Muscle_cell,Neural_cell,Neural_progenitor_cell,Primordial_germ_cell,Smooth_muscle_cell,Spermatocyte,T_cell
+24hpf,0,0,0,0,0,0,0,0,0,0,0,0,0,7.04,0,0,0,0
+72hpf,1.01,0,0,0,0,0,0,0,0,0,0,0,3.02,0,0,0,0,0
+3Month,0,0.75,3.65,0.38,1.13,0.75,1.13,1.89,0.75,0.75,0.75,0.38,0.38,0,2.64,1.51,12.2,1.13

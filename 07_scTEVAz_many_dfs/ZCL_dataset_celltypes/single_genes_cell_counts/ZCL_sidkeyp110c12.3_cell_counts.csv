@@ -1,0 +1,5 @@
+stage,Endothelial_cell,Enterocyte,Epithelial_cell,Granulocyte,Hepatocyte,Immune_progenitor_cell,Intestinal_bulb_cell,Keratinocyte,Macrophage,Mesenchymal_cell,Mt_rich_cell,Muscle_cell,Neural_progenitor_cell,Retinal_cell,T_cell
+24hpf,0,0,0,0,0,0,0,0,0,0,0,0,7.04,0,0
+21Day,0,0,0,0,0,0,0,0,1.26,0,0,0,0,0,0
+3Month,0,0,0,0,1.13,0,0,0,0,0,0,0,0,0,0
+22Month,1.01,0.5,2.89,2.39,7.29,0.5,0.5,0.5,59.1,1.01,0.5,0.5,0,1.01,2.39

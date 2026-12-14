@@ -1,0 +1,4 @@
+stage,Enterocyte,Epithelial_cell,Granulocyte,Hepatocyte,Immune_progenitor_cell,Intestinal_bulb_cell,Macrophage,Muscle_cell,Nephron_cell,Neurosecretory_cell,Pancreatic_cell
+21Day,0,0,0,0,1.26,0,0,0,0,0,0
+3Month,0,0.38,0.38,0.38,0,0.75,1.51,0.38,0.38,0,0.38
+22Month,0.5,0,2.01,0.5,0,1.51,0,0,0,0.5,0

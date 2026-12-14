@@ -1,0 +1,6 @@
+stage,Cardiomyocyte,Epithelial_cell,Erythrocyte,Hepatocyte,Immune_progenitor_cell,Intestinal_bulb_cell,Ionocyte,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Pancreatic_cell,Primordial_germ_cell,Radial_glia,Retinal_cone_cell,Retinal_pigment_epithelial_cell,T_cell
+24hpf,0,3.52,0,0,0,0,0,0,7.04,7.04,70.92,0,0,0,0,0,0,0
+72hpf,1.01,0,1.01,0,0,0,1.01,1.01,1.01,10.94,3.02,2.01,0,0,0,0,0,0
+21Day,2.64,2.64,1.26,1.26,1.26,0,0,1.26,3.9,9.18,2.64,1.26,1.26,0,0,1.26,1.26,0
+3Month,0,0.38,0,0,0,0.75,0,0.38,0.38,0,0,0,0,0.38,0,0,0,0.38
+22Month,0,0.5,0,0.5,0,0,0,0,0,0,0,0,0,0,0.5,0,0,0

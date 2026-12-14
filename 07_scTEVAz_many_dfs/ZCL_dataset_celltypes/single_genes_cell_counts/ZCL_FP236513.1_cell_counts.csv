@@ -1,0 +1,6 @@
+stage,Epithelial_cell,Granulocyte,Hepatocyte,Immune_cell,Keratinocyte,Macrophage,Pancreatic_macrophage
+24hpf,0,0,0,0,10.69,0,0
+72hpf,0,0,0,0,5.03,1.01,0
+21Day,0,1.26,0,0,0,1.26,0
+3Month,0.38,0,0,1.51,0,0,0.38
+22Month,0,0,1.01,0,0,0,0

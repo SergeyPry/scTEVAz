@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Granulocyte,Hepatocyte,Keratinocyte,Neural_cell,Primordial_germ_cell,Radial_glia,Spermatocyte
+72hpf,0,0,0,5.03,3.02,0,0,0
+21Day,2.64,0,0,1.26,0,0,1.26,0
+3Month,0.75,0.38,0.38,0.38,0,4.02,0,1.89

@@ -1,0 +1,5 @@
+stage,Cardiomyocyte,Epithelial_cell,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Ionocyte,Mt_rich_cell,Neural_cell,Oligodendrocyte,Pancreatic_cell,Radial_glia,T_cell
+72hpf,0,0,0,0,0,0,0,12.95,0,0,1.01,0
+21Day,0,0,0,0,0,0,0,3.9,1.26,1.26,0,0
+3Month,0,0.38,5.53,0.38,0,0.38,0,0,0,0,0,0
+22Month,1.01,0.5,74.57,0,0.5,0,0.5,0,0,0,0,0.5

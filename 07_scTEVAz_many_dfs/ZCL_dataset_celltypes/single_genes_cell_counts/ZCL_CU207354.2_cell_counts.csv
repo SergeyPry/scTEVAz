@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Granulocyte,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Ionocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Mesenchymal_cell__caudal_fin_,Mt_rich_cell,Muscle_cell,Neural_cell,Osteoblast,Pancreatic_cell,Primordial_germ_cell
+21Day,1.26,0,0,0,0,0,0,0,0,0,0,0,1.26,0,0,0
+3Month,1.51,0.38,3.65,0.75,0.38,0.38,1.13,0,0,0.38,0,0,0,0,0.38,0.38
+22Month,0,2.01,19.87,1.01,1.01,0,0,2.01,1.01,0,1.51,0.5,0,0.5,0.5,0

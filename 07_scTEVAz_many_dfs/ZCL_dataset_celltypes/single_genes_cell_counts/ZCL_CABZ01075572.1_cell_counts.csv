@@ -1,0 +1,6 @@
+stage,Cardiomyocyte,Epithelial_cell,Erythrocyte,Hepatocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Neurosecretory_cell,Retinal_cone_cell,Smooth_muscle_cell
+24hpf,0,0,0,0,3.52,0,3.52,0,0,0,0,0
+72hpf,1.01,0,0,0,0,0,1.01,38.98,1.01,0,0,0
+21Day,1.26,1.26,2.64,0,1.26,0,2.64,10.44,0,0,1.26,0
+3Month,0,0,0,2.14,0,0,0,0,0,0,0,0.38
+22Month,0,0,0,0,0,0.5,0.5,0,0,0.5,0,0

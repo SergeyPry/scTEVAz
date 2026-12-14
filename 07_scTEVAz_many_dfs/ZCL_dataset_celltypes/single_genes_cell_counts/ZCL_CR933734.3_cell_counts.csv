@@ -1,0 +1,6 @@
+stage,Endothelial_cell,Epithelial_cell,Epithelial_cell__Brain_,Immune_progenitor_cell,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,T_cell
+24hpf,3.52,0,0,0,0,24.77,35.46,53.19,0,0
+72hpf,0,0,1.01,0,0,1.01,7.92,2.01,1.01,0
+21Day,0,1.26,0,1.26,2.64,2.64,1.26,1.26,0,1.26
+3Month,0,2.14,0,0,0.75,0,0,0,0,0.38
+22Month,0,0,0,0,0,0,0,0,0,3.4

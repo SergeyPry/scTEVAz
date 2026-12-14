@@ -1,0 +1,5 @@
+stage,Granulocyte,Granulosa_cell,Hepatocyte,Immune_cell,Immune_progenitor_cell,Intestinal_bulb_cell,Keratinocyte,Macrophage,Muscle_cell,Neural_progenitor_cell,Primordial_germ_cell,Radial_glia,Spermatocyte
+24hpf,0,0,0,0,0,0,0,0,0,3.52,0,0,0
+21Day,0,0,0,0,1.26,0,0,0,0,0,0,0,0
+3Month,0,0,0,0.38,0,0.75,0.38,0.38,0.38,0,0.38,0,0.75
+22Month,0.5,0.5,0.5,0.5,0,0,0,1.01,0,0,0,0.5,0

@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Erythrocyte,Granulocyte,Hepatocyte,Immune_progenitor_cell,Keratinocyte,Macrophage,Muscle_cell,Oligodendrocyte,T_cell
+21Day,2.64,1.26,0,1.26,5.28,1.26,0,1.26,0,5.28
+3Month,0.75,0,0,0.75,0,0,0.38,0,0.38,0.38
+22Month,0.5,0,0.5,0,0.5,0,0,0,0,0

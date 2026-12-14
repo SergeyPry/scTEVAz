@@ -1,0 +1,5 @@
+stage,Epithelial_cell,Hepatocyte,Immune_cell,Keratinocyte,Macrophage,Muscle_cell
+72hpf,0,0,0,1.01,0,0
+21Day,3.9,0,0,0,1.26,0
+3Month,0.38,0,1.89,0,0,2.64
+22Month,0,0.5,1.01,0,0,0.5

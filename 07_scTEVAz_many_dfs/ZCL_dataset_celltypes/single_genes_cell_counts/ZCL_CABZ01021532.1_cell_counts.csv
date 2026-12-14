@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Goblet_cell,Granulocyte,Immune_cell,Intestinal_bulb_cell,Ionocyte,Muscle_cell,Neural_cell,Pancreatic_cell
+21Day,1.26,0,0,0,0,0,0,1.26,0
+3Month,2.89,4.78,0.38,0.38,1.51,0.38,9.18,0,0.38
+22Month,0,0,0,0,0,0,2.01,0,0

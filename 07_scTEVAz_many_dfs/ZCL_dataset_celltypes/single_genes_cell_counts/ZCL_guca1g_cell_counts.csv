@@ -1,0 +1,5 @@
+stage,Granulocyte,Hepatocyte,Ionocyte,Mesenchymal_cell,Retinal_cell,Retinal_cone_cell
+72hpf,0,0,0,0,0,1.01
+21Day,0,0,0,0,1.26,3.9
+3Month,0,2.14,0,0,0,0
+22Month,0.5,4.4,0.5,0.5,0,0

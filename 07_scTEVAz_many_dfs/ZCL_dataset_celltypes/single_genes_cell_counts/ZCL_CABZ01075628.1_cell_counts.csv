@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Hatching_gland,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Radial_glia
+24hpf,3.52,3.52,3.52,3.52,0,21.25,0,0
+72hpf,0,0,0,0,12.95,0,2.01,0
+21Day,0,0,0,5.28,5.28,0,0,1.26

@@ -1,0 +1,4 @@
+stage,Cardiomyocyte,Endothelial_cell,Epithelial_cell,Immune_progenitor_cell,Ionocyte,Macrophage,Mesenchymal_cell,Muscle_cell,Neural_cell,Neural_progenitor_cell,Oligodendrocyte,Osteoblast,Pancreatic_cell
+24hpf,0,3.52,3.52,0,0,7.04,7.04,0,0,42.5,0,0,0
+72hpf,0,0,1.01,0,0,0,1.01,0,10.06,2.01,0,0,0
+21Day,1.26,0,0,1.26,1.26,0,0,1.26,9.18,1.26,1.26,1.26,1.26

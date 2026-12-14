@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Hepatocyte,Immune_cell,Keratinocyte,Macrophage,Mesenchymal_cell,Muscle_cell,Neural_cell,Pancreatic_macrophage,Primordial_germ_cell,Spermatocyte,T_cell
+72hpf,0,0,0,0,0,0,0,2.01,0,0,0,0
+21Day,0,1.26,0,0,0,0,0,0,0,0,0,0
+3Month,1.89,1.13,1.13,0.75,1.51,0.38,0.75,0.38,0.38,7.67,1.89,1.51

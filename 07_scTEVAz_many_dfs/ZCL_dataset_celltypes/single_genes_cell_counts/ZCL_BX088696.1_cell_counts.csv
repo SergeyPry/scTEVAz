@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Hepatocyte,Intestinal_bulb_cell,Neural_cell,Neural_progenitor_cell,Neurosecretory_cell,T_cell
+72hpf,0,0,0,0,1.01,2.01,0
+21Day,2.64,0,0,1.26,0,1.26,0
+22Month,0,0.5,0.5,0,0,0,0.5

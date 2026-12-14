@@ -1,0 +1,5 @@
+stage,Epithelial_cell,Epithelial_cell__Brain_,Hepatocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Oocyte,Osteoblast,Pancreatic_cell
+24hpf,0,0,0,0,0,3.52,0,7.04,0,0,0
+72hpf,0,1.01,0,0,0,0,1.01,0,0,0,1.01
+21Day,3.9,0,0,2.64,0,3.9,0,0,0,2.64,0
+22Month,0.5,0,5.78,0,0.5,0,1.01,0,1.51,0,0

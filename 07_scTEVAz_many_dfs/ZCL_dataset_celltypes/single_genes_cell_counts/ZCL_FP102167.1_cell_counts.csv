@@ -1,0 +1,5 @@
+stage,Epithelial_cell,Hepatocyte,Immune_progenitor_cell,Keratinocyte,Neural_cell,Neural_progenitor_cell,Oligodendrocyte,Osteoblast,Primordial_germ_cell,Radial_glia,Spermatocyte
+24hpf,0,0,0,0,0,24.77,0,0,0,0,0
+72hpf,2.01,0,0,2.01,9.05,10.06,1.01,0,0,2.01,0
+21Day,0,0,1.26,2.64,6.54,5.28,0,1.26,0,3.9,0
+3Month,0.38,0.38,0,0.38,0,0,0,0,1.89,0,4.4

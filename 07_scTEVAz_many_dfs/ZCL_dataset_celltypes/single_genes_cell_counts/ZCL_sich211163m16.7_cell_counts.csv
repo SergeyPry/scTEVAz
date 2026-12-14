@@ -1,0 +1,4 @@
+stage,Enterocyte,Epithelial_cell,Goblet_cell,Granulocyte,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Keratinocyte,Mesenchymal_cell,Muscle_cell,Nephron_cell,Neural_progenitor_cell,Oligodendrocyte,Osteoblast,Primordial_germ_cell,Spermatocyte,T_cell
+21Day,0,0,2.64,0,0,0,0,0,0,0,0,1.26,0,0,0,0,0
+3Month,0,3.4,61.99,0,5.53,1.51,1.51,0.38,0,0.38,0.38,0,0,0.38,0.38,0.75,0.75
+22Month,0.5,0,27.66,0.5,5.28,1.01,18.86,0,0.5,2.01,0,0,0.5,0,0.5,0,0.5

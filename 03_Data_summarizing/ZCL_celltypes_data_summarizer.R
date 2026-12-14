@@ -72,11 +72,6 @@ colon_dash_genes <- gene_names[str_detect(gene_names, ':')]
 # Process and save data frame with tissue and stage count sums
 for(gene in gene_names){
   
-  
-  # keep track of the 
-  print(gene)
-  
-  
   # 1.1 Subset the data 
   
   # subset the data to the input gene
@@ -165,7 +160,7 @@ stage_cell_nums
 
 
 # normalize by the 72hpf cell number since it is the median of all cell numbers
-stage_cell_factors <- as.vector(stage_cell_nums/158848)
+stage_cell_factors <- as.vector(stage_cell_nums/median(stage_cell_nums))
 stage_cell_factors
 # 24hpf   72hpf   21Day  3Month 22Month 
 # [1] 0.2818481 1.0000000 0.7617786 2.7096344 2.0625630

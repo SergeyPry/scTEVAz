@@ -1,0 +1,6 @@
+stage,Epithelial_cell,Granulocyte,Hepatocyte,Ionocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Mt_rich_cell,Neural_cell,Neural_progenitor_cell,Pancreatic_cell,Primordial_germ_cell,Radial_glia,Retinal_cone_cell,Retinal_pigment_epithelial_cell,Spermatocyte
+24hpf,0,0,0,0,0,0,3.52,0,0,0,0,0,0,0,0,0
+72hpf,0,0,0,0,1.01,0,1.01,1.01,12.95,11.95,0,0,0,0,1.01,0
+21Day,1.26,0,0,1.26,1.26,0,1.26,0,9.18,1.26,1.26,1.26,1.26,2.64,0,0
+3Month,0.38,0.38,1.51,0,0.38,0,0,0,0,0,0,0.38,0.38,0,0,0.38
+22Month,0,0,1.51,0,0,1.01,0,0,0.5,0,0,0,0,0,0,0

@@ -1,0 +1,6 @@
+stage,Endothelial_cell,Enterocyte,Epithelial_cell,Erythrocyte,Fibroblast,Goblet_cell,Granulocyte,Granulosa_cell,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Ionocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Mt_rich_cell,Neural_cell,Neural_progenitor_cell,Osteoblast,Radial_glia,Retinal_pigment_epithelial_cell,Smooth_muscle_cell,Spermatocyte,T_cell
+24hpf,0,0,0,0,0,0,0,0,0,0,0,0,10.69,0,0,0,0,0,0,0,0,0,0,0
+72hpf,0,0,2.01,0,0,0,0,0,0,0,0,2.01,9.05,1.01,0,0,4.02,1.01,2.01,1.01,0,0,0,0
+21Day,0,0,21,1.26,0,0,0,0,0,0,1.26,1.26,39.36,1.26,0,0,3.9,0,0,0,1.26,0,0,0
+3Month,0.38,0.38,4.78,0,0,2.89,3.65,0,1.13,0.75,0.38,0,0.38,4.4,1.13,0,0,0,0,0,0,0.38,0.75,2.64
+22Month,0.5,0,0,0,0.5,0,2.01,0.5,2.39,1.01,0,0,0,3.4,1.51,0.5,0,0,0,0,0,0,0,0.5

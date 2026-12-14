@@ -1,0 +1,4 @@
+stage,Cardiomyocyte,Epithelial_cell,Granulocyte,Hepatocyte,Immune_cell,Macrophage,Mesenchymal_cell,Neural_cell,Primordial_germ_cell,Retinal_cone_cell,Spermatocyte
+21Day,0,0,0,0,0,0,0,2.64,0,1.26,0
+3Month,0.38,0.38,0.38,1.13,0.38,0,0,0,2.89,0,1.89
+22Month,0,0,0.5,1.51,0,0.5,0.5,0,0.5,0,0

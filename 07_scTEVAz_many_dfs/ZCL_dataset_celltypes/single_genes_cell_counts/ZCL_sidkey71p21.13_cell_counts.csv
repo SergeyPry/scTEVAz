@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Hepatocyte,Intestinal_bulb_cell,Ionocyte,Keratinocyte,Macrophage,Mesenchymal_cell,Neurosecretory_cell,Oligodendrocyte,Primordial_germ_cell
+24hpf,0,0,0,0,7.04,0,0,0,0,0
+21Day,3.9,0,0,2.64,2.64,0,1.26,1.26,0,0
+3Month,7.04,1.51,0.38,0,1.13,0.38,0.38,0.38,0.38,1.13

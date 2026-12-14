@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Granulocyte,Immune_cell,Immune_progenitor_cell,Macrophage,Nephron_cell,Neural_cell,Primordial_germ_cell,Retinal_cell,T_cell
+72hpf,0,0,0,0,0,0,1.01,0,0,0
+21Day,0,0,1.26,6.54,3.9,0,1.26,0,1.26,0
+3Month,1.13,0.38,0.75,0,1.89,0.38,0,0.38,0,0.38

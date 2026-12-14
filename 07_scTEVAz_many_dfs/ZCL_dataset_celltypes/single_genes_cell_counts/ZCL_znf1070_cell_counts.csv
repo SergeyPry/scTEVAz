@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Epithelial_cell__Brain_,Erythroid_progenitor_cell,Hepatocyte,Keratinocyte,Mesenchymal_cell,Muscle_cell,Nephron_cell,Neural_cell,Neural_progenitor_cell,Neurosecretory_cell,Retinal_cone_cell
+24hpf,0,0,0,0,3.52,0,0,0,3.52,42.5,0,0
+72hpf,0,1.01,0,0,1.01,2.01,1.01,1.01,5.03,6.04,1.01,0
+21Day,1.26,0,2.64,1.26,0,1.26,0,0,5.28,2.64,0,1.26

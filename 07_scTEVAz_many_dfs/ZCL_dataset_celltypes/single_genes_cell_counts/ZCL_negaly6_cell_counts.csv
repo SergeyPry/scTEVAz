@@ -1,0 +1,5 @@
+stage,Endothelial_cell,Epithelial_cell,Erythrocyte,Immune_cell,Immune_progenitor_cell,Keratinocyte,Neural_cell,Neural_progenitor_cell,Pancreatic_cell
+24hpf,0,0,0,0,0,3.52,0,0,0
+72hpf,0,0,0,0,0,50.93,2.01,0,0
+21Day,0,1.26,2.64,0,0,57.72,1.26,1.26,1.26
+3Month,1.51,0.75,0,0.38,0.38,8.17,0,0,0

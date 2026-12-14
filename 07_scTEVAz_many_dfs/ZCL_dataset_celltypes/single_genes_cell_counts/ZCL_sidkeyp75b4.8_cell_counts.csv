@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Erythrocyte,Fibroblast,Hepatocyte,Keratinocyte,Macrophage,Muscle_cell,Osteoblast,Pancreatic_cell,Spermatocyte
+72hpf,4.02,0,0,0,5.03,0,0,0,0,0
+21Day,10.44,1.26,0,0,2.64,0,1.26,1.26,1.26,0
+3Month,19.24,0,0.38,0.75,0.75,0.38,0,0,0,0.38

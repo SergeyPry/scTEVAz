@@ -1,0 +1,4 @@
+stage,Cardiomyocyte,Endothelial_cell,Epithelial_cell,Keratinocyte,Mesenchymal_cell,Neural_cell,Neural_progenitor_cell,Oligodendrocyte,Osteoblast,Pancreatic_cell,Radial_glia,Retinal_pigment_epithelial_cell
+24hpf,0,0,0,3.52,3.52,3.52,77.96,0,0,0,0,0
+72hpf,2.01,2.01,0,1.01,3.02,26.03,15.97,1.01,1.01,1.01,1.01,1.01
+21Day,0,0,5.28,0,2.64,3.9,2.64,0,0,0,0,0

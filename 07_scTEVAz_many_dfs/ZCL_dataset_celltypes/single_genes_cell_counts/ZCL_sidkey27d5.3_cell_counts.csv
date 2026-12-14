@@ -1,0 +1,4 @@
+stage,Enterocyte,Epithelial_cell,Hepatocyte,Immune_cell,Intestinal_bulb_cell,Ionocyte,Keratinocyte,Macrophage,Muscle_cell,Nephron_cell,Neural_cell,Osteoblast,Pancreatic_cell,Primordial_germ_cell,Spermatocyte,T_cell
+24hpf,0,0,0,0,0,0,0,3.52,0,0,0,0,0,0,0,0
+72hpf,0,1.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3Month,0.38,2.14,1.51,0.38,1.13,0.38,0.38,0.75,0.38,0.38,0.75,0.38,0.38,51.68,61.99,0.38

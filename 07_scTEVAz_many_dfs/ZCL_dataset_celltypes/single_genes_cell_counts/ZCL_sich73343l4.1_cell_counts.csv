@@ -1,0 +1,4 @@
+stage,Epithelial_cell,Erythrocyte__Liver_,Granulocyte,Hepatocyte,Immune_cell,Macrophage,Mesenchymal_cell,Mt_rich_cell,Muscle_cell,Spermatocyte
+21Day,0,0,0,0,1.26,0,0,0,0,0
+3Month,1.13,0,1.13,5.16,13.71,37.22,0.38,0,0.38,0.38
+22Month,0,0.5,2.01,15.97,25.65,5.78,0,1.01,0,0
