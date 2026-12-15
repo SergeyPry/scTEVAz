@@ -1,12 +1,10 @@
 # install and load packages
-#install.packages("remotes")
+# install.packages("remotes")
+# remotes::install_github("mojaveazure/seurat-disk")
+# remotes::install_version("SeuratObject", "4.1.4", repos = c("https://satijalab.r-universe.dev", getOption("repos")))
+# remotes::install_version("Seurat", "4.4.0", repos = c("https://satijalab.r-universe.dev", getOption("repos")))
+# install.packages("paletteer")
 
-#remotes::install_version("SeuratObject", "4.1.4", repos = c("https://satijalab.r-universe.dev", getOption("repos")))
-#remotes::install_version("Seurat", "4.4.0", repos = c("https://satijalab.r-universe.dev", getOption("repos")))
-
-#install.packages("paletteer")
-
-#setwd("c:/Bioinformatics/00_Daniocell_data")
 
 library(dplyr)
 library(tidyverse)
@@ -15,7 +13,8 @@ library(ggsci)
 library(paletteer)
 library(SeuratObject)
 library(Seurat)
-
+library(forcats)
+library(SeuratDisk)
 
 # run the line below only once
 #Convert("zf_atlas_full_v4_release.h5ad", dest="h5seurat", overwrite=TRUE)
@@ -39,7 +38,6 @@ write.csv(zebrahub_meta, "zebrahub_metadata.csv")
 # collect the data
 assay_data <- zhub_seurat@assays
 
-
 # target gene
 gene <- "akna"
 
@@ -52,9 +50,9 @@ colnames(gene_data) <- c("expression")
 sum(gene_data$expression > 0)
 # [1] 8935
 
-gene_data$stage <- zebrahub_meta$developmental_stage
-gene_data$timepoint <- zebrahub_meta$timepoint
-gene_data$cell_lineage<- zebrahub_meta$zebrafish_anatomy_ontology_class
+gene_data$stage <- zebrahub_meta[rownames(gene_data),]$developmental_stage
+gene_data$timepoint <- zebrahub_meta[rownames(gene_data),]$timepoint
+gene_data$lineage<- zebrahub_meta[rownames(gene_data),]$zebrafish_anatomy_ontology_class
 
 ############## convert the log-normalized values to count-like values
 gene_data$counts <- exp(gene_data$expression) - 1
@@ -64,13 +62,12 @@ gene_data$counts <- exp(gene_data$expression) - 1
 gene_data <- gene_data[gene_data$counts > 0.5,]
 
 nrow(gene_data)
-# [1] 8935
 
 # prevent scientific notation in R
 options(scipen=999)
 
 
-sum(is.na(gene_data$cell_lineage))
+sum(is.na(gene_data$lineage))
 # [1] 0
 
 sum(is.na(gene_data$stage))
@@ -93,24 +90,24 @@ gene_data <- inner_join(gene_data, size_factors_df, by = "stage")
 gene_data$counts_norm <- gene_data$counts/gene_data$size_factors
 
 # order the stages
-gene_data$stage <- factor(gene_data$stage, levels = c("0 somites", "05 somites", "10 somites", "15 somites", "20 somites", "30 somites", "larval-2dpf", "larval-3dpf", "larval-5dpf", "larval-10dpf"))
+gene_data$stage <- factor(gene_data$stage, 
+                          levels = c("0 somites", "05 somites", "10 somites", "15 somites", "20 somites", "30 somites", "larval-2dpf", "larval-3dpf", "larval-5dpf", "larval-10dpf"))
 
 # tissue level aggregation
 gene_expression_summary <- gene_data |> 
-  group_by(cell_lineage, stage) |> 
+  group_by(lineage, stage) |> 
   summarise(counts_sum = sum(counts_norm)) |> 
-  arrange(cell_lineage, stage, .by_group = TRUE)
+  arrange(lineage, stage, .by_group = TRUE)
 
 
 # sorting by the sum of expression values
 gene_expression_summary <- gene_expression_summary %>%
-  group_by(tissue) %>%
+  group_by(lineage) %>%
   mutate(Total_sum = sum(counts_sum)) %>%
   arrange(desc(Total_sum))
 
-# adjusting tissue levels
-gene_expression_summary$tissue <- factor(gene_expression_summary$tissue, 
-                                         levels = unique(gene_expression_summary.$tissue))
+# reorder the lineages by their total sum of counts
+gene_expression_summary$lineage <- fct_reorder(gene_expression_summary$lineage, gene_expression_summary$Total_sum, .desc = TRUE)
 
 
 ############################### Visualization of the data ####################
@@ -122,46 +119,45 @@ gene_expression_summary$tissue <- factor(gene_expression_summary$tissue,
 # sqrt-scaled plot
 ggplot(gene_expression_summary, aes(x = stage, y = counts_sum, fill = stage)) +
   geom_col() +
-  scale_y_sqrt(breaks = c(0, 100,250, 500, 1000, 1500, 2000)) +
-  facet_wrap(~cell_lineage, scales = "free_x") +
-  ylab("Cell expression value sum")+
+  scale_y_sqrt(n.breaks = 5) +
+  facet_wrap(~lineage, scales = "free_x") +
+  ylab("Normalized sum of read counts\nsqrt scale")+
   ggtitle(paste("Summarised expression plot for", gene , "in zebrafish"))+
   theme_bw() + paletteer::scale_fill_paletteer_d("colorBlindness::paletteMartin") +
-  theme(plot.title = element_text(size = 14),
-        strip.text.x = element_text(size = 14, margin = margin(0.12,0,0.12,0, "cm")),
-        axis.text.y = element_text(size = 11),
-        axis.title.y = element_text(size = 12),
-        axis.title.x = element_text(size = 12),
-        axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 11, face="plain"),
-        legend.title = element_text( size = 10, face = "bold"),
-        legend.text = element_text( size = 10, face = "plain"),
-        legend.key.size = unit(0.5, "cm"),
-        panel.spacing = unit(0.1, "lines")
-  )
+  theme(plot.title = element_text(size = 12, face = "bold"),
+        strip.text.x = element_text(size = 10, margin = margin(0.1,0,0.1,0, "cm")),
+        axis.text.y = element_text(size = 8),
+        axis.title.y = element_text(size = 12, face = "bold"),
+        axis.title.x = element_text(size = 12, face = "bold"),
+        axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 9, face="plain"),
+        legend.title = element_text(size = 8, face = "bold"),
+        legend.text = element_text(size = 8, face = "plain"),
+        legend.key.size = unit(0.15, "cm"),
+        panel.spacing = unit(0.1, "lines")) 
 
-ggsave(paste0(gene, "_counts-sum-normalized_plot_sqrt_zhub.png"), height = 12, width = 15)
+ggsave(paste0(gene, "_counts-sum-sqrt_zhub.png"), height = 12, width = 15)
 
 # linear plot
 ggplot(gene_expression_summary, aes(x = stage, y = counts_sum, fill = stage)) +
   geom_col() +
-  scale_y_continuous(breaks = c(0, 250, 500, 1000, 1500, 2000)) +
-  facet_wrap(~cell_lineage, scales = "free_x") +
-  ylab("Cell expression value sum")+
+  scale_y_continuous(n.breaks = 5) +
+  facet_wrap(~lineage, scales = "free_x") +
+  ylab("Normalized sum of read counts")+
   ggtitle(paste("Summarised expression plot for", gene , "in zebrafish"))+
   theme_bw() + paletteer::scale_fill_paletteer_d("colorBlindness::paletteMartin") +
-  theme(plot.title = element_text(size = 14),
-        strip.text.x = element_text(size = 14, margin = margin(0.12,0,0.12,0, "cm")),
-        axis.text.y = element_text(size = 11),
-        axis.title.y = element_text(size = 12),
-        axis.title.x = element_text(size = 12),
-        axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 11, face="plain"),
-        legend.title = element_text( size = 10, face = "bold"),
-        legend.text = element_text( size = 10, face = "plain"),
-        legend.key.size = unit(0.5, "cm"),
-        panel.spacing = unit(0.1, "lines")
-  )
+  theme(plot.title = element_text(size = 12, face = "bold"),
+        strip.text.x = element_text(size = 10, margin = margin(0.1,0,0.1,0, "cm")),
+        axis.text.y = element_text(size = 8),
+        axis.title.y = element_text(size = 12, face = "bold"),
+        axis.title.x = element_text(size = 12, face = "bold"),
+        axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 9, face="plain"),
+        legend.title = element_text(size = 8, face = "bold"),
+        legend.text = element_text(size = 8, face = "plain"),
+        legend.key.size = unit(0.15, "cm"),
+        panel.spacing = unit(0.1, "lines")) 
 
-ggsave(paste0(gene, "_counts-sum-normalized_plot_linear_zhub.png"), height = 12, width = 15)
+
+ggsave(paste0(gene, "_counts-sum-linear_zhub.png"), height = 12, width = 15)
 
 ##############################################################################
 
@@ -190,9 +186,9 @@ stage_cell_factors_df <- data.frame(stage = c("0 somites", "05 somites", "10 som
 
 # cell-type level aggregation
 gene_counts <- gene_data |> 
-  group_by(cell_lineage, stage) |> 
+  group_by(lineage, stage) |> 
   summarise(cell_count = n()) |> 
-  arrange(cell_lineage, stage, .by_group = TRUE)
+  arrange(lineage, stage, .by_group = TRUE)
 
 
 gene_counts <- inner_join(gene_counts , stage_cell_factors_df, by = "stage")
@@ -206,31 +202,58 @@ gene_counts$counts_norm <- gene_counts$cell_count/gene_counts$size_factors
 
 # sorting by the sum of expression values
 gene_counts <- gene_counts %>%
-  group_by(tissue) %>%
+  group_by(lineage) %>%
   mutate(Total_sum = sum(counts_norm)) %>%
   arrange(desc(Total_sum))
+
+# reorder the cell types by their total normalized cell counts
+gene_counts$lineage <- fct_reorder(gene_counts$lineage, gene_counts$Total_sum, .desc = TRUE)
 
 
 ############################### Visualization of the data ####################
 
+#sqrt plot
+ggplot(gene_counts, aes(x = stage, y = counts_norm, fill = stage)) +
+  geom_col() +
+  scale_y_sqrt(n.breaks = 5)+
+  facet_wrap(~lineage, scales = "free_x") +
+  ylab("Normalized Cell count\nsqrt scale")+
+  ggtitle(paste("Summarised cell counts for", gene , "in zebrafish"))+
+  theme_bw() + paletteer::scale_fill_paletteer_d("colorBlindness::paletteMartin") +
+  theme(plot.title = element_text(size = 12, face = "bold"),
+        strip.text.x = element_text(size = 10, margin = margin(0.1,0,0.1,0, "cm")),
+        axis.text.y = element_text(size = 8),
+        axis.title.y = element_text(size = 12, face = "bold"),
+        axis.title.x = element_text(size = 12, face = "bold"),
+        axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 9, face="plain"),
+        legend.title = element_text(size = 8, face = "bold"),
+        legend.text = element_text(size = 8, face = "plain"),
+        legend.key.size = unit(0.15, "cm"),
+        panel.spacing = unit(0.1, "lines")) 
+
+
+ggsave(paste0(gene, "_cell_counts-sqrt_plot_zhub.png"), height = 12, width = 15)
+
+
+
 #linear plot
 ggplot(gene_counts, aes(x = stage, y = counts_norm, fill = stage)) +
   geom_col() +
-  scale_y_continuous(breaks = c(0,100, 200, 500, 1000, 1250))+
+  scale_y_continuous(n.breaks = 5)+
   facet_wrap(~cell_lineage, scales = "free_x") +
-  ylab("Cell count")+
+  ylab("Normalized Cell count")+
   ggtitle(paste("Summarised cell counts for", gene , "in zebrafish"))+
   theme_bw() + paletteer::scale_fill_paletteer_d("colorBlindness::paletteMartin") +
-  theme(plot.title = element_text(size = 14),
-        strip.text.x = element_text(size = 14, margin = margin(0.12,0,0.12,0, "cm")),
-        axis.text.y = element_text(size = 11),
-        axis.title.y = element_text(size = 12),
-        axis.title.x = element_text(size = 12),
-        axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 11, face="plain"),
-        legend.title = element_text( size = 10, face = "bold"),
-        legend.text = element_text( size = 10, face = "plain"),
-        legend.key.size = unit(0.5, "cm"),
-        panel.spacing = unit(0.1, "lines")
-  )
+  theme(plot.title = element_text(size = 12, face = "bold"),
+        strip.text.x = element_text(size = 10, margin = margin(0.1,0,0.1,0, "cm")),
+        axis.text.y = element_text(size = 8),
+        axis.title.y = element_text(size = 12, face = "bold"),
+        axis.title.x = element_text(size = 12, face = "bold"),
+        axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 9, face="plain"),
+        legend.title = element_text(size = 8, face = "bold"),
+        legend.text = element_text(size = 8, face = "plain"),
+        legend.key.size = unit(0.15, "cm"),
+        panel.spacing = unit(0.1, "lines")) 
 
-ggsave(paste0(gene, "_cell_counts-normalized_plot_zhub.png"), height = 12, width = 15)
+
+ggsave(paste0(gene, "_cell_counts-linear_plot_zhub.png"), height = 12, width = 15)

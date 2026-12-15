@@ -64,8 +64,9 @@ This repository for the scTEVAz project describes all the relevant steps perform
 
 - [05_Standalone_plotting_scripts](https://github.com/SergeyPry/scTEVAz/tree/main/05_Standalone_plotting_scripts) - The scripts that work with the original large data and allow custom coding to generate plots. 
 
-- []() - 
-
+- [06_Preparation_web_suitable_data](https://github.com/SergeyPry/scTEVAz/tree/main/06_Preparation_web_suitable_data) - The script in this section generates R objects containing all of the filtered data frames for each dataset subset.
+- [07_scTEVAz_many_dfs](https://github.com/SergeyPry/scTEVAz/tree/main/07_scTEVAz_many_dfs) - The scTEVAz app version based on individual data frames as data inputs.
+- [08_scTEVAz_final](https://github.com/SergeyPry/scTEVAz/tree/main/08_scTEVAz_final) - The web-suitable final version of scTEVAz. 
 
 
 ## Author

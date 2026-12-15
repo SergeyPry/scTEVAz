@@ -3,10 +3,7 @@
 
 #remotes::install_version("SeuratObject", "4.1.4", repos = c("https://satijalab.r-universe.dev", getOption("repos")))
 #remotes::install_version("Seurat", "4.4.0", repos = c("https://satijalab.r-universe.dev", getOption("repos")))
-
 #install.packages("paletteer")
-
-#setwd("c:/Bioinformatics/00_Daniocell_data")
 
 library(dplyr)
 library(tidyverse)
@@ -15,6 +12,7 @@ library(ggsci)
 library(paletteer)
 library(SeuratObject)
 library(Seurat)
+library(forcats)
 
 
 # UPDATE THESE PATHS TO REFLECT WHERE YOU HAVE PUT THE FILES:
@@ -61,7 +59,7 @@ gene_data$counts <- exp(gene_data$expression) - 1
 nrow(gene_data)
 # [1] 489686
 
-gene_data <- gene_data[gene_data$counts >= 0.5,] # 
+gene_data <- gene_data[gene_data$counts > 0.5,] # 
 
 nrow(gene_data)
 
@@ -109,9 +107,9 @@ gene_expression_summary <- gene_expression_summary %>%
   mutate(Total_sum = sum(counts_sum)) %>%
   arrange(desc(Total_sum))
 
-# adjusting tissue levels
-gene_expression_summary$tissue <- factor(gene_expression_summary$tissue, 
-                              levels = unique(gene_expression_summary.$tissue))
+# reorder the tissues by their total sum of counts
+gene_expression_summary$tissue <- fct_reorder(gene_expression_summary$tissue, 
+                                                 gene_expression_summary$Total_sum, .desc = TRUE)
 
 
 
@@ -126,50 +124,51 @@ gene_expression_summary$tissue <- factor(gene_expression_summary$tissue,
 #                                                                                   "neural", "olfactory", "otic", "paraxial mesoderm", 
 #                                                                                          "periderm", "pgc", "pronephros", "spinal cord"),]
 
+##################################### count sums ###############################
+
 # sqrt-scaled plot
 ggplot(gene_expression_summary, aes(x = stage, y = counts_sum, fill = stage)) +
   geom_col() +
-  scale_y_sqrt(breaks = c(0, 50, 100,200, 500, 1000, 1200)) +
+  scale_y_sqrt(n.breaks = 5) +
   facet_wrap(~tissue, scales = "free_x") +
   ylab("Cell expression value sum")+
   ggtitle(paste("Summarised expression plot for", gene , "in zebrafish"))+
   theme_bw() + paletteer::scale_fill_paletteer_d("colorBlindness::paletteMartin") +
-  theme(plot.title = element_text(size = 14),
-        strip.text.x = element_text(size = 14, margin = margin(0.12,0,0.12,0, "cm")),
-        axis.text.y = element_text(size = 11),
-        axis.title.y = element_text(size = 12),
-        axis.title.x = element_text(size = 12),
-        axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 11, face="plain"),
-        legend.title = element_text( size = 10, face = "bold"),
-        legend.text = element_text( size = 10, face = "plain"),
-        legend.key.size = unit(0.5, "cm"),
-        panel.spacing = unit(0.1, "lines")
-  )
+  theme(plot.title = element_text(size = 12, face = "bold"),
+        strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
+        axis.text.y = element_text(size = 8),
+        axis.title.y = element_text(size = 12, face = "bold"),
+        axis.title.x = element_text(size = 12, face = "bold"),
+        axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 9, face="plain"),
+        legend.title = element_text(size = 8, face = "bold"),
+        legend.text = element_text(size = 8, face = "plain"),
+        legend.key.size = unit(0.15, "cm"),
+        panel.spacing = unit(0.1, "lines")) 
 
-ggsave(paste0(gene, "_counts-sum-normalized_plot_sqrt.png"), height = 12, width = 15)
+ggsave(paste0(gene, "_counts-sum-sqrt_Daniocell.png"), height = 12, width = 15)
 
 
 # linear plot
 ggplot(gene_expression_summary, aes(x = stage, y = counts_sum, fill = stage)) +
   geom_col() +
-  scale_y_continuous(breaks = c(0, 100,200, 500, 1000, 1200)) +
+  scale_y_continuous(n.breaks = 5 ) +
   facet_wrap(~tissue, scales = "free_x") +
   ylab("Cell expression value sum")+
   ggtitle(paste("Summarised expression plot for", gene , "in zebrafish"))+
   theme_bw() + paletteer::scale_fill_paletteer_d("colorBlindness::paletteMartin") +
-  theme(plot.title = element_text(size = 14),
-        strip.text.x = element_text(size = 14, margin = margin(0.12,0,0.12,0, "cm")),
-        axis.text.y = element_text(size = 11),
-        axis.title.y = element_text(size = 12),
-        axis.title.x = element_text(size = 12),
-        axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 11, face="plain"),
-        legend.title = element_text( size = 10, face = "bold"),
-        legend.text = element_text( size = 10, face = "plain"),
-        legend.key.size = unit(0.5, "cm"),
-        panel.spacing = unit(0.1, "lines")
-  )
+  theme(plot.title = element_text(size = 12, face = "bold"),
+        strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
+        axis.text.y = element_text(size = 8),
+        axis.title.y = element_text(size = 12, face = "bold"),
+        axis.title.x = element_text(size = 12, face = "bold"),
+        axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 9, face="plain"),
+        legend.title = element_text(size = 8, face = "bold"),
+        legend.text = element_text(size = 8, face = "plain"),
+        legend.key.size = unit(0.15, "cm"),
+        panel.spacing = unit(0.1, "lines")) 
 
-ggsave(paste0(gene, "_counts-sum-normalized_plot_linear.png"), height = 12, width = 15)
+
+ggsave(paste0(gene, "_counts-sum-linear_Daniocell.png"), height = 12, width = 15)
 
 
 ##############################################################################
@@ -207,6 +206,9 @@ gene_counts <- gene_counts %>%
   mutate(Total_sum = sum(counts_norm)) %>%
   arrange(desc(Total_sum))
 
+gene_counts$tissue <- fct_reorder(gene_counts$tissue, gene_counts$Total_sum, .desc = TRUE)
+
+
 
 # subset the tissues or lineages as required
 # gene_counts <- gene_counts[gene_counts$tissue %in% c("endoderm", "eye", "glial", "mesenchyme", 
@@ -216,24 +218,45 @@ gene_counts <- gene_counts %>%
 
 ############################### Visualization of the data ####################
 
+# sqrt data plot
+ggplot(gene_counts, aes(x = stage, y = counts_norm, fill = stage)) +
+  geom_col() +
+  scale_y_sqrt(n.breaks = 5)+
+  facet_wrap(~tissue, scales = "free_x") +
+  ggtitle(paste("Summarised cell counts for", gene , "in zebrafish"))+
+  ylab("Normalized Cell count\nsqrt scale") +
+  theme_bw() + paletteer::scale_fill_paletteer_d("colorBlindness::paletteMartin") +
+  theme(plot.title = element_text(size = 12, face = "bold"),
+        strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
+        axis.text.y = element_text(size = 8),
+        axis.title.y = element_text(size = 12, face = "bold"),
+        axis.title.x = element_text(size = 12, face = "bold"),
+        axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 9, face="plain"),
+        legend.title = element_text(size = 8, face = "bold"),
+        legend.text = element_text(size = 8, face = "plain"),
+        legend.key.size = unit(0.15, "cm"),
+        panel.spacing = unit(0.1, "lines")) 
+
+ggsave(paste0(gene, "_cell-counts-sqrt_plot_Daniocell.png"), height = 12, width = 15)
+
+
 # linear data plot
 ggplot(gene_counts, aes(x = stage, y = counts_norm, fill = stage)) +
   geom_col() +
-  scale_y_continuous(breaks = c(0,100, 200, 400, 600, 700))+
+  scale_y_continuous(n.breaks = 5)+
   facet_wrap(~tissue, scales = "free_x") +
   ggtitle(paste("Summarised cell counts for", gene , "in zebrafish"))+
-  ylab("Cell count")+
+  ylab("Normalized Cell count") +
   theme_bw() + paletteer::scale_fill_paletteer_d("colorBlindness::paletteMartin") +
-  theme(plot.title = element_text(size = 14),
-        strip.text.x = element_text(size = 14, margin = margin(0.12,0,0.12,0, "cm")),
-        axis.text.y = element_text(size = 11),
-        axis.title.y = element_text(size = 12),
-        axis.title.x = element_text(size = 12),
-        axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 11, face="plain"),
-        legend.title = element_text( size = 10, face = "bold"),
-        legend.text = element_text( size = 10, face = "plain"),
-        legend.key.size = unit(0.5, "cm"),
-        panel.spacing = unit(0.1, "lines")
-  )
+  theme(plot.title = element_text(size = 12, face = "bold"),
+        strip.text.x = element_text(size = 8, margin = margin(0.1,0,0.1,0, "cm")),
+        axis.text.y = element_text(size = 8),
+        axis.title.y = element_text(size = 12, face = "bold"),
+        axis.title.x = element_text(size = 12, face = "bold"),
+        axis.text.x = element_text(angle = 70, vjust=0.6, colour="grey20", size= 9, face="plain"),
+        legend.title = element_text(size = 8, face = "bold"),
+        legend.text = element_text(size = 8, face = "plain"),
+        legend.key.size = unit(0.15, "cm"),
+        panel.spacing = unit(0.1, "lines")) 
 
-ggsave(paste0(gene, "_cell_counts-normalized_plot.png"), height = 12, width = 15)
+ggsave(paste0(gene, "_cell-counts-linear_plot_Daniocell.png"), height = 12, width = 15)

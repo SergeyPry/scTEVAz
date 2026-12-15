@@ -15,14 +15,15 @@ The next steps are performed separately for count-sum and cell-counts data:
 5. Normalize the data by the size factors of the stages.
 6. Aggregate the data at the levels of tissue, cell type or lineage.
 7. Sort the data by the sum of expression values.
-8. Plot the data in the square-root and linear scales for count-sum data and linear-only for the cell-counts data.
+8. Plot the data in the square-root and linear scales for normalized count-sum and cell-counts data.
 
 **Scripts:**
 
 The scripts can be viewed and downloaded using the links below:
-* [Daniocell script](https://github.com/SergeyPry/scTEVAz/tree/main/05_Standalone_plotting_scripts/daniocell_visualize_gene.R)
-* [ZCL script](https://github.com/SergeyPry/scTEVAz/tree/main/05_Standalone_plotting_scripts/ZCL_visualize_gene.R)
-* [Zebrahub script](https://github.com/SergeyPry/scTEVAz/tree/main/05_Standalone_plotting_scripts/Zebrahub_visualize_gene.R)
+* [Daniocell script](https://github.com/SergeyPry/scTEVAz/tree/main/05_Standalone_plotting_scripts/daniocell_tissues_plot.R)
+* [ZCL cell-types script](https://github.com/SergeyPry/scTEVAz/tree/main/05_Standalone_plotting_scripts/ZCL_celltypes_plot.R)
+* [ZCL lineages script](https://github.com/SergeyPry/scTEVAz/tree/main/05_Standalone_plotting_scripts/ZCL_lineages_plot.R)
+* [Zebrahub script](https://github.com/SergeyPry/scTEVAz/tree/main/05_Standalone_plotting_scripts/Zebrahub_lineages_plot.R)
 
 
 
