@@ -1,3 +1,4 @@
-stage,mural_cell,neural
- 24-34,0,1.64
- 84-94,1.06,0
+stage,epidermis,mesenchyme,mural_cell,neural
+ 14-21,1.94,0,0,0
+ 24-34,0,0.8,0,1.59
+ 84-94,0,0,1.03,0

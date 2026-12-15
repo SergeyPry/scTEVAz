@@ -1,4 +1,6 @@
-stage,epidermis,fin_mesenchyme,mesenchyme,neural
- 24-34,0,0.82,0,0.82
-108-118,0.77,0,0.77,0
-120,0,0,0,1.96
+stage,epidermis,eye,fin_mesenchyme,iridophores,mesenchyme,neural,spinal_cord
+ 14-21,0,0.97,0,0,0,0,0.97
+ 24-34,0,0,0.8,0,0,0.8,0
+ 36-46,0,0,0,0.78,0,0,0
+108-118,0.74,0,0,0,0.74,0.74,0
+120,0,0,0,0,0,1.9,0

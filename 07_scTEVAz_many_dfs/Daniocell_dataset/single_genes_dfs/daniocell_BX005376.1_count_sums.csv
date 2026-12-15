@@ -1,3 +1,5 @@
-stage,neural,notochord
-  7-9,5.19,3.95
- 10-12,11.14,0
+stage,axial,blastomeres,hatching_gland,neural,notochord
+  3-4,5.55,0,0,0,0
+  5-6,0,4.66,0,0,0
+  7-9,0,0,2.22,7.37,3.95
+ 10-12,0,0,0,11.14,0

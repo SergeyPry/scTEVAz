@@ -1,4 +1,4 @@
-stage,central_nervous_system,endoderm,hematopoietic_system,lateral_mesoderm
-3dpf,1.15,0,0,0
-5dpf,0,0,0.52,0.52
-10dpf,0,0.63,0,0
+stage,central_nervous_system,endoderm,hematopoietic_system,intermediate_mesoderm,lateral_mesoderm
+3dpf,2.3,0,0,0.57,0
+5dpf,0,0,0.52,0,0.52
+10dpf,0,0.63,0,0,0

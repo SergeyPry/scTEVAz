@@ -1,3 +1,4 @@
-stage,notochord,paraxial_mesoderm
-  7-9,3.71,0
- 10-12,0,7.45
+stage,blastomeres,notochord,paraxial_mesoderm
+  5-6,4.36,0,0
+  7-9,0,3.71,0
+ 10-12,2.96,0,7.45

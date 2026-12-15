@@ -1,3 +1,6 @@
-stage,blastomeres,neural
-  3-4,13.18,0
- 48-58,0,0.57
+stage,blastomeres,eye,mesenchyme,neural
+  3-4,12.79,0,0,0
+  7-9,0,0,0,2.55
+ 24-34,0,0,0,0.8
+ 48-58,0,0.56,0,0.56
+ 60-70,0,0,0.95,0

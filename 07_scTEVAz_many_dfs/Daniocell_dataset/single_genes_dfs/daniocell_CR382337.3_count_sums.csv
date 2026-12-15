@@ -1,3 +1,4 @@
-stage,eye,mesenchyme,paraxial_mesoderm
-  7-9,0,0,12.29
- 72-82,3.74,1.05,0
+stage,eye,mesenchyme,muscle,paraxial_mesoderm
+  7-9,0,0,0,14.74
+ 48-58,0,0,0.19,0
+ 72-82,3.74,1.05,0,0

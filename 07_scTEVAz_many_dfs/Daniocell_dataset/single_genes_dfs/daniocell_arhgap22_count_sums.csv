@@ -1,5 +1,5 @@
-stage,axial,blastomeres,endoderm,erythrocytes,eye,hatching_gland,neural,notochord,paraxial_mesoderm,periderm,pronephros
-  3-4,0,284.97,0,0,0,0,0,0,0,0,0
-  5-6,9.27,563.38,0,0,0,0,24.86,0,10.29,8.52,0
-  7-9,0,25.18,24.52,0,70.23,16.06,376.05,14.25,132.65,0,0
- 10-12,0,13.37,47.85,16.62,51.62,0,505.17,84.04,129.92,0,10.9
+stage,axial,blastomeres,endoderm,erythrocytes,eye,hatching_gland,neural,notochord,paraxial_mesoderm,periderm,pgc,pronephros
+  3-4,0,340.39,0,0,0,0,0,0,0,0,0,0
+  5-6,33.47,782.32,0,0,0,0,24.86,0,10.29,13.8,0,0
+  7-9,4.95,27.7,31.62,0,94.21,17.92,496.9,22.27,202.95,0,2.59,0
+ 10-12,0,13.37,47.85,16.62,60.6,0,532.28,88.75,138.28,0,0,12.53

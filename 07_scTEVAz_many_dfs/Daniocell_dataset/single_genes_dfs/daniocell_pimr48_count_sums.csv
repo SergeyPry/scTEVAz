@@ -1,3 +1,4 @@
-stage,neural,vasculature
- 84-94,0,1.69
-120,2.98,0
+stage,epidermis,erythrocytes,neural,vasculature
+ 14-21,0.52,0.59,0,0
+ 84-94,0,0,0,1.69
+120,0,0,2.98,0

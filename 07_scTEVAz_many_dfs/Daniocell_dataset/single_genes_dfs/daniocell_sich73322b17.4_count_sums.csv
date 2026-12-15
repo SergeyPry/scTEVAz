@@ -1,4 +1,6 @@
-stage,immune,visceral_smooth_muscle
- 48-58,0.39,0
- 72-82,0,0.62
- 96-106,1.65,0
+stage,immune,vasculature,visceral_smooth_muscle
+ 24-34,0.74,0,0
+ 48-58,0.8,0,0
+ 72-82,0,0,0.62
+ 96-106,1.96,0,0
+120,0,0.65,0

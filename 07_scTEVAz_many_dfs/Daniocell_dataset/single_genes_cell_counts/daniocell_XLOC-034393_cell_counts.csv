@@ -1,3 +1,4 @@
-stage,exocrine_pancreas,eye
- 84-94,0,1.06
-120,1.96,0
+stage,exocrine_pancreas,eye,glial
+ 72-82,0,0,0.95
+ 84-94,0,1.03,0
+120,1.9,0,0

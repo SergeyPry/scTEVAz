@@ -1,5 +1,7 @@
-stage,epidermis,mesenchyme,muscle,neural,periderm,spinal_cord
- 14-21,0,0,0,0,0,0.82
- 36-46,0,0,0,9.09,0,0
- 48-58,6.64,0,0.44,0,1.07,0
- 84-94,0,4.4,0,0,0,0
+stage,epidermis,iridophores,mesenchyme,muscle,neural,periderm,spinal_cord,vasculature
+ 14-21,0,0,0,0,0,0,0.82,0
+ 24-34,0.33,0,0,0,0,0,0,0
+ 36-46,0,0,0,0,9.09,0,0,0
+ 48-58,6.64,0,0,0.44,0,1.07,0,0.32
+ 84-94,0,0,4.4,0,0,0,0,0
+108-118,0,0.4,0,0,0,0,0,0

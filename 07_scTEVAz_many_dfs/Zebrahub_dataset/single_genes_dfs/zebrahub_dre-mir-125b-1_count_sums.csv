@@ -1,5 +1,5 @@
-stage,central_nervous_system,intermediate_mesoderm,mesenchyme
-2dpf,0.57,0,0.84
-3dpf,2.23,0,0.71
-5dpf,0.53,0.6,0
-10dpf,0.54,0,0
+stage,central_nervous_system,intermediate_mesoderm,mesenchyme,notochord
+2dpf,0.57,0.4,1.29,0.34
+3dpf,2.86,0,0.71,0
+5dpf,0.75,0.6,0,0
+10dpf,0.54,0,0,0

@@ -1,8 +1,9 @@
-stage,central_nervous_system,hematopoietic_system,mesenchyme,paraxial_mesoderm,periderm
-10hpf,0,23.61,0,0,0
-12hpf,0,10.02,0,0,0
-14hpf,0,7.24,0,0,0
-2dpf,0,0.48,3.43,0,0
-3dpf,1.46,0,0,0,0
-5dpf,0,0,1.4,0,0
-10dpf,2.57,0,2.53,1.54,0.84
+stage,central_nervous_system,hematopoietic_system,intermediate_mesoderm,lateral_mesoderm,mesenchyme,neural_crest,paraxial_mesoderm,periderm
+10hpf,0,31.21,0,0,0,0,0,0
+12hpf,1.07,16.34,0,0,0,0,0.91,0
+14hpf,1.27,12.27,1.25,0,0,0,0,0
+16hpf,0,0,0,0,0,0,0,0.81
+2dpf,0,0.48,0,0.4,3.43,0.43,0,0.36
+3dpf,1.46,0,0,0,0,0,0,0
+5dpf,0,0,0,0,1.4,0,0,0.19
+10dpf,2.57,0,0,0,2.53,0,1.54,0.84

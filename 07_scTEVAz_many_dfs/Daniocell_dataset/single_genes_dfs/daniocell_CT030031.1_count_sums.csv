@@ -1,3 +1,4 @@
-stage,neural,spinal_cord
- 14-21,0.82,0.9
- 48-58,3.03,0
+stage,erythrocytes,neural,spinal_cord
+ 14-21,0,0.82,0.9
+ 48-58,0,3.03,0
+120,0.78,0,0

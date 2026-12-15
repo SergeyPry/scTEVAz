@@ -1,2 +1,4 @@
-stage,intermediate_mesoderm,periderm
-5dpf,0.92,0.3
+stage,intermediate_mesoderm,mesenchyme,periderm
+3dpf,0,0,0.24
+5dpf,0.92,0,0.3
+10dpf,0,0.31,0

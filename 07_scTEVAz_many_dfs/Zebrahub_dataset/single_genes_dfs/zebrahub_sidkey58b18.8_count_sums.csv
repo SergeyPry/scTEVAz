@@ -1,3 +1,4 @@
-stage,endoderm,mesenchyme
-5dpf,0.84,0.34
-10dpf,1.26,0
+stage,endoderm,lateral_mesoderm,mesenchyme
+2dpf,0,0.47,0
+5dpf,0.84,0,0.34
+10dpf,1.26,0,0

@@ -1,4 +1,4 @@
-stage,mesenchyme,neural_crest,paraxial_mesoderm
-2dpf,0,0,0.57
-5dpf,0.3,0,0
-10dpf,0.56,0.97,0
+stage,lateral_mesoderm,mesenchyme,neural_crest,paraxial_mesoderm
+2dpf,0.35,0.37,0,0.57
+5dpf,0,0.3,0,0
+10dpf,0,0.56,0.97,0

@@ -1,3 +1,5 @@
-stage,eye,immune,neural,otic,spinal_cord
- 24-34,0.82,0,0.82,0.82,0.82
-108-118,0,0.77,0,0,0
+stage,epidermis,eye,immune,neural,otic,paraxial_mesoderm,pronephros,spinal_cord
+ 14-21,0.97,0,0,0,0,0.97,0,0
+ 24-34,0,0.8,0,0.8,0.8,0,0,0.8
+ 36-46,0,0,0,0,0,0,0.78,0
+108-118,0,0,0.74,0,0,0,0,0

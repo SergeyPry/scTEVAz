@@ -1,4 +1,4 @@
-stage,blastomeres,eye
-  3-4,13.18,0
-  5-6,18.39,0
-  7-9,0,2.63
+stage,blastomeres,eye,neural,paraxial_mesoderm
+  3-4,25.59,0,0,0
+  5-6,23.8,0,0,0
+  7-9,0,2.55,7.66,10.21

@@ -1,5 +1,7 @@
-stage,hatching_gland,mesenchyme,periderm
- 24-34,0,0,2.18
- 36-46,0,0,8.69
- 60-70,0.97,0,0
- 72-82,0,0.63,0
+stage,erythrocytes,hatching_gland,mesenchyme,periderm
+ 24-34,0,0,0,2.53
+ 36-46,0,0,0,9.35
+ 48-58,0,0,0,0.24
+ 60-70,0,0.97,0,0
+ 72-82,0,0,0.63,0
+ 84-94,0.32,0,0,0

@@ -1,3 +1,3 @@
-stage,hematopoietic_system,mesenchyme
-2dpf,0.83,0.55
-5dpf,0,0.6
+stage,endoderm,hematopoietic_system,mesenchyme
+2dpf,0.32,1.14,0.55
+5dpf,0,0,0.6

@@ -1,3 +1,4 @@
-stage,immune,mesenchyme
-108-118,0.77,0
-120,0,1.96
+stage,erythrocytes,immune,mesenchyme
+ 36-46,0.78,0,0
+108-118,0,0.74,0
+120,0,0,1.9

@@ -1,5 +1,7 @@
-stage,endoderm,eye,hatching_gland,mesenchyme,neural,paraxial_mesoderm
-  7-9,0,5.19,0,0,16.12,0
- 10-12,6.27,0,4.67,0,8.3,3.57
- 36-46,0,0,0,0,1.15,0
- 96-106,0,0,0,1.14,0,0
+stage,endoderm,eye,hatching_gland,mesenchyme,neural,notochord,paraxial_mesoderm,somites
+  7-9,0,7.51,0,0,16.12,0,0,0
+ 10-12,6.27,0,4.67,0,8.3,0,3.57,0
+ 14-21,0,0,0,0,0,0.41,0,0.61
+ 24-34,0,0,0,0,0,0,0,0.35
+ 36-46,0,0,0,0,1.52,0,0,0
+ 96-106,0,0,0,1.14,0,0,0,0

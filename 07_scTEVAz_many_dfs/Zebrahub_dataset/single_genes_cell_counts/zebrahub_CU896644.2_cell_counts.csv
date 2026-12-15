@@ -1,3 +1,6 @@
-stage,central_nervous_system
-3dpf,0.57
-10dpf,0.63
+stage,central_nervous_system,hematopoietic_system,paraxial_mesoderm
+10hpf,0,0,10.32
+16hpf,0,2.05,0
+24hpf,2,1,0
+3dpf,0.57,0,0
+10dpf,0.63,0,0

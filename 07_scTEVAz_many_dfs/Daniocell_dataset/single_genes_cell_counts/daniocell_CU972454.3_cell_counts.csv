@@ -1,5 +1,5 @@
-stage,axial,blastomeres,endoderm,notochord,paraxial_mesoderm
-  3-4,26.36,39.53,0,0,0
-  5-6,0,30.65,0,0,0
-  7-9,0,0,0,2.63,5.26
- 10-12,0,0,3.15,0,3.15
+stage,axial,blastomeres,endoderm,neural,notochord,paraxial_mesoderm,periderm
+  3-4,25.59,89.55,0,0,0,0,0
+  5-6,0,35.7,0,0,0,0,5.95
+  7-9,0,0,0,5.1,2.55,5.1,0
+ 10-12,0,0,3.06,0,0,3.06,0

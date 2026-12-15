@@ -1,3 +1,5 @@
-stage,blastomeres
-  3-4,10.64
-  5-6,33.06
+stage,blastomeres,pgc,spinal_cord
+  3-4,10.64,0,0
+  5-6,33.06,0,0
+  7-9,0,2.59,0
+ 14-21,0,0,0.56

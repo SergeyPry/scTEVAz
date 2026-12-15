@@ -1,3 +1,5 @@
-stage,epidermis,neural,spinal_cord
- 14-21,1,1,0
- 36-46,0,0,0.81
+stage,epidermis,eye,mesenchyme,neural,spinal_cord
+ 14-21,0.97,0,0,0.97,1.94
+ 36-46,0,0,0,0,0.78
+ 48-58,0,0,0.56,0,0
+ 60-70,0,0.95,0,0,0

@@ -1,5 +1,6 @@
-stage,central_nervous_system,intermediate_mesoderm,periderm
-2dpf,2.09,0,1.08
-3dpf,35.93,0,0
-5dpf,0.4,2.11,0.61
-10dpf,14.3,0,0
+stage,central_nervous_system,endoderm,intermediate_mesoderm,mesenchyme,paraxial_mesoderm,periderm
+24hpf,0.88,0,0.44,0,0,0
+2dpf,2.09,0,0,0,0,1.08
+3dpf,38.07,0,0,0,0.18,0
+5dpf,0.59,0.24,2.11,0,0,0.81
+10dpf,14.87,0,0,0.2,0,0

@@ -1,4 +1,5 @@
-stage,endoderm,neural,paraxial_mesoderm
-  7-9,4.98,0,3.75
- 10-12,0,0,6.59
- 72-82,0,1.12,0
+stage,blastomeres,endoderm,erythrocytes,neural,paraxial_mesoderm,presomitic_mesoderm
+  7-9,0,4.98,0,0,3.75,0
+ 10-12,1.68,0,0,2.1,6.59,0
+ 14-21,0,0,0,0,0,0.69
+ 72-82,0,0,0.36,1.12,0,0

@@ -1,3 +1,5 @@
-stage,neural,spinal_cord
- 24-34,0.82,0
- 36-46,0,0.81
+stage,epidermis,eye,muscle,neural,spinal_cord
+ 24-34,0,0,0,0.8,0
+ 36-46,0,0.78,0,0,0.78
+ 48-58,0.56,0,0,0,0
+108-118,0,0,0.74,0,0

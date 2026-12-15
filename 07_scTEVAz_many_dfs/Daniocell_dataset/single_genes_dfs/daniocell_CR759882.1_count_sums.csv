@@ -1,5 +1,5 @@
-stage,blastomeres,endoderm,glial,gut,neural,paraxial_mesoderm
-  3-4,18.31,0,0,0,0,0
-  7-9,0,3.99,0,0,0,0
- 10-12,0,0,0,0,7.07,5.46
- 14-21,0,0,2.62,1.11,0,0
+stage,blastomeres,endoderm,glial,gut,neural,paraxial_mesoderm,slow_muscle
+  3-4,18.31,0,0,0,0,0,0
+  7-9,0,3.99,0,0,0,0,0
+ 10-12,0,0,0,0,7.07,5.46,0
+ 14-21,0,0,2.62,1.11,0,0,0.52

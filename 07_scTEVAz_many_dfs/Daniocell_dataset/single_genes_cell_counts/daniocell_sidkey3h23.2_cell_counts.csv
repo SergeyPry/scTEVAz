@@ -1,5 +1,6 @@
-stage,glial,hatching_gland,mesenchyme,neural
-  7-9,0,2.63,0,0
- 72-82,0.98,0,0,0
- 96-106,0,0,0,1.09
-108-118,0,0,0.77,0
+stage,epidermis,glial,hatching_gland,mesenchyme,neural
+  7-9,0,0,2.55,0,0
+ 14-21,0.97,0,0,0,0.97
+ 72-82,0,0.95,0,0,0
+ 96-106,0,0,0,0,1.06
+108-118,0,0,0,0.74,0

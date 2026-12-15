@@ -1,3 +1,4 @@
-stage,neural,otic
- 24-34,2.77,0
-108-118,0,3
+stage,ionocyte,neural,olfactory,otic
+ 24-34,0,2.77,0,0
+ 84-94,0.47,0,0.38,0
+108-118,0,0,0,3

@@ -1,4 +1,4 @@
-stage,mesenchyme,neural
- 14-21,0.99,0
- 36-46,0.99,2.04
- 48-58,0,0.74
+stage,eye,mesenchyme,neural,spinal_cord
+ 14-21,0,0.99,0,0
+ 36-46,0,0.99,2.04,0
+ 48-58,0.2,0,0.74,0.34

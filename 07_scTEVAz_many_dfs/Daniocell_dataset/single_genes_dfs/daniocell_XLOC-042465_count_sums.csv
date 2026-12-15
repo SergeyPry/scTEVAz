@@ -1,6 +1,8 @@
-stage,erythrocytes,immune,mural_cell,neural,vascular_smooth_muscle,visceral_smooth_muscle
- 60-70,0,0,0.71,0,0,0
- 72-82,0,6.72,0,0,0,0
- 84-94,0.7,0,0,0,0,0
- 96-106,0,0,0,2.87,2.45,0
-120,0,1.29,0,0,0,1.05
+stage,erythrocytes,heart,immune,mural_cell,neural,vascular_smooth_muscle,visceral_smooth_muscle
+ 48-58,0,0,0.3,0,0,0,0
+ 60-70,0,0,0,0.71,0,0,0
+ 72-82,0,0,7.36,0.45,0,0,0
+ 84-94,0.7,0,0,0,0,0,0
+ 96-106,0,0,0,0,2.87,2.45,0
+108-118,0,0.37,0,0,0,0,0
+120,0,0,1.29,0,0,0,1.05

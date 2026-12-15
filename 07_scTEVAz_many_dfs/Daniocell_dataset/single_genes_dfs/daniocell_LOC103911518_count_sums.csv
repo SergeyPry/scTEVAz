@@ -1,3 +1,4 @@
-stage,immune,neural
- 72-82,0,0.57
- 96-106,4.03,0
+stage,glial,immune,neural,notochord
+ 14-21,0,0,0,0.52
+ 72-82,0.47,0,0.57,0
+ 96-106,0,4.03,0,0

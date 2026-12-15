@@ -1,6 +1,6 @@
-stage,blastomeres,hatching_gland,immune,neural,notochord,paraxial_mesoderm
-  5-6,25.96,0,0,0,0,0
-  7-9,7.9,4.26,0,25.57,5.59,13.83
- 10-12,0,0,0,9.5,0,7.93
- 96-106,0,0,0.61,0,0,0
-108-118,0,0,0.62,0,0,0
+stage,axial,blastomeres,endoderm,eye,hatching_gland,immune,neural,notochord,paraxial_mesoderm
+  5-6,0,42.36,0,0,0,0,0,0,0
+  7-9,1.86,7.9,0,2.12,4.26,0,30.92,8.15,19.82
+ 10-12,0,0,2.48,0,0,0,11.65,0,10.9
+ 96-106,0,0,0,0,0,0.61,0,0,0
+108-118,0,0,0,0,0,0.93,0,0,0

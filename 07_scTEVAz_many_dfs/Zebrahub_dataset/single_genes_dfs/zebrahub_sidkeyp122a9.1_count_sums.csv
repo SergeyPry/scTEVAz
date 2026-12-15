@@ -1,2 +1,4 @@
-stage,central_nervous_system,hematopoietic_system,notochord,periderm
-5dpf,0.32,0.33,0.32,2.89
+stage,central_nervous_system,hematopoietic_system,mesenchyme,notochord,periderm
+24hpf,0.47,0.46,0,0,0
+2dpf,0,0,0.45,0,0
+5dpf,0.32,0.33,0,0.52,2.89

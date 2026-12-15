@@ -1,4 +1,5 @@
-stage,blastomeres,notochord,paraxial_mesoderm
-  3-4,11.65,0,0
-  5-6,27.24,0,0
- 10-12,0,15.13,14.33
+stage,axial,blastomeres,eye,hatching_gland,notochord,paraxial_mesoderm
+  3-4,0,11.65,0,0,0,0
+  5-6,3.18,27.24,0,0,0,0
+  7-9,0,0,1.72,0,0,2.7
+ 10-12,0,0,0,2.59,15.13,14.33

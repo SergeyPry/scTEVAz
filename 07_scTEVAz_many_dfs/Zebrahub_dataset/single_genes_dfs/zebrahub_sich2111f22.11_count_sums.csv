@@ -1,3 +1,4 @@
-stage,hematopoietic_system,paraxial_mesoderm,periderm
-5dpf,0.74,0.63,0.94
-10dpf,2.66,1.12,0
+stage,endoderm,hematopoietic_system,paraxial_mesoderm,periderm
+3dpf,0.21,0,0,0
+5dpf,0.2,0.74,0.63,1.22
+10dpf,0,2.96,1.12,0

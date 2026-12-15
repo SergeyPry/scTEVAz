@@ -1,3 +1,5 @@
-stage,lateral_mesoderm,neural_crest
-2dpf,0,0.83
-10dpf,0.63,0.63
+stage,central_nervous_system,hematopoietic_system,intermediate_mesoderm,lateral_mesoderm,neural_crest
+10hpf,10.32,0,0,0,0
+24hpf,0,1,0,0,0
+2dpf,0,0,0.83,0,0.83
+10dpf,0,0,0,0.63,0.63

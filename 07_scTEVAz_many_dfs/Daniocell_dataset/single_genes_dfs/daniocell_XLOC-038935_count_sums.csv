@@ -1,5 +1,5 @@
-stage,blastomeres,endoderm,neural,paraxial_mesoderm,presomitic_mesoderm,somites
-  7-9,5.65,8.03,0,39.6,0,0
- 10-12,0,13.23,6,0,0,0
- 14-21,0,0,1.66,0,17.24,1.68
- 24-34,0,0,0.65,0,0,1.21
+stage,blastomeres,endoderm,hatching_gland,neural,notochord,paraxial_mesoderm,presomitic_mesoderm,pronephros,somites
+  7-9,5.65,8.03,2.86,0,0,42.79,0,0,0
+ 10-12,0,13.23,0,6,1.72,0,0,0,0
+ 14-21,0,0,0,1.66,0.44,0,25.23,0.72,4.84
+ 24-34,0,0,0,0.65,0,0,0,0,1.68

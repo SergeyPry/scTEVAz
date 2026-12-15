@@ -1,3 +1,4 @@
-stage,neural,vasculature
- 24-34,0.82,0
- 36-46,0.81,0.81
+stage,neural,slow_muscle,vasculature
+ 24-34,0.8,0,0
+ 36-46,0.78,0,0.78
+ 96-106,0,1.06,0

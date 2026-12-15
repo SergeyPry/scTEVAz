@@ -1,3 +1,4 @@
-stage,olfactory
- 96-106,0.81
-108-118,1.06
+stage,erythrocytes,olfactory
+ 14-21,0.59,0
+ 96-106,0,0.81
+108-118,0,1.06

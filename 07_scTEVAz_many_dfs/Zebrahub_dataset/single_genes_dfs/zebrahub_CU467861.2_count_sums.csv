@@ -1,3 +1,4 @@
-stage,central_nervous_system
-2dpf,1.99
-10dpf,1.51
+stage,central_nervous_system,notochord
+14hpf,0,1.15
+2dpf,1.99,0
+10dpf,1.51,0

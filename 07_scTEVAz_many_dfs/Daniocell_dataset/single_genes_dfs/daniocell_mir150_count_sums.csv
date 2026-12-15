@@ -1,3 +1,4 @@
-stage,blastomeres
-  3-4,19.1
-  5-6,9.98
+stage,blastomeres,pgc
+  3-4,19.1,0
+  5-6,15.48,0
+  7-9,0,2.75

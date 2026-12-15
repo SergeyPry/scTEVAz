@@ -1,3 +1,4 @@
-stage,endoderm,hematopoietic_system
-2dpf,0,0.83
-5dpf,0.52,0
+stage,endoderm,hematopoietic_system,neural_crest
+2dpf,0,0.83,0
+5dpf,1.03,0,0
+10dpf,0,0,0.63

@@ -1,3 +1,4 @@
-stage,neural,taste
- 84-94,0,1.03
-108-118,0.71,0
+stage,neural,slow_muscle,taste
+ 14-21,0,0.42,0
+ 84-94,0,0,1.03
+108-118,0.71,0,0

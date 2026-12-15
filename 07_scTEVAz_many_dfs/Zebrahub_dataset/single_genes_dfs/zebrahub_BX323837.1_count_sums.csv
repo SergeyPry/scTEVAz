@@ -1,3 +1,4 @@
-stage,hematopoietic_system,mesenchyme
-5dpf,0,2.28
-10dpf,2.15,0.52
+stage,central_nervous_system,endoderm,hematopoietic_system,mesenchyme,notochord
+16hpf,0,0.93,0,0,0
+5dpf,0,0,0,2.49,0.18
+10dpf,0.26,0,2.15,0.52,0

@@ -1,3 +1,5 @@
-stage,blastomeres,neural
-  7-9,2.63,0
- 96-106,0,1.09
+stage,blastomeres,neural,otic
+  5-6,5.95,0,0
+  7-9,2.55,2.55,0
+ 60-70,0,0,0.95
+ 96-106,0,1.06,0

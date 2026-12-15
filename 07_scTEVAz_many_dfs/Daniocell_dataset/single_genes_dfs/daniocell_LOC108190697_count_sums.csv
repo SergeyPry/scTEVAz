@@ -1,3 +1,5 @@
-stage,mesenchyme,neural
- 24-34,0,1.75
- 48-58,1.51,0
+stage,mesenchyme,neural,periderm
+ 24-34,0,1.75,0.36
+ 36-46,0.83,0,0.9
+ 48-58,1.51,0,0
+108-118,0,0,0.5

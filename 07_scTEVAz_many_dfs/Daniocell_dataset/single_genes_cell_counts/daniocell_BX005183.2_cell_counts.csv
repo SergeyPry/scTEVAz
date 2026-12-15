@@ -1,5 +1,6 @@
-stage,erythrocytes,fin_mesenchyme,neural,otic,presomitic_mesoderm,spinal_cord
- 14-21,2,0,1,0,1,0
- 24-34,0,0,0.82,0,0,0.82
-108-118,0,0.77,0,0,0,0
-120,0,0,0,1.96,0,0
+stage,epidermis,erythrocytes,fin_mesenchyme,neural,otic,presomitic_mesoderm,spinal_cord
+ 14-21,0.97,1.94,0,2.91,0,0.97,1.94
+ 24-34,0,0,0,0.8,0,0,0.8
+ 36-46,0,0,0,0,0,0,0.78
+108-118,0,0,0.74,0,0,0,0
+120,0,0,0,0,1.9,0,0

@@ -1,3 +1,4 @@
-stage,glial,olfactory
- 84-94,0,0.95
-108-118,1.01,0
+stage,glial,neural,olfactory
+ 24-34,0,0.51,0
+ 84-94,0,0,0.95
+108-118,1.01,0,0

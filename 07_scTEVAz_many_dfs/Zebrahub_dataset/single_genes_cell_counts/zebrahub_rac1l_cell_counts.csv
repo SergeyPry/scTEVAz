@@ -1,5 +1,5 @@
-stage,endoderm,mesenchyme,periderm
-2dpf,0,0,0.83
-3dpf,0,0.57,0
-5dpf,0.52,0.52,0.52
-10dpf,3.14,0,0
+stage,endoderm,mesenchyme,paraxial_mesoderm,periderm
+2dpf,0,0,0.83,0.83
+3dpf,3.45,0.57,0,0
+5dpf,0.52,0.52,0,0.52
+10dpf,8.79,0,0,0

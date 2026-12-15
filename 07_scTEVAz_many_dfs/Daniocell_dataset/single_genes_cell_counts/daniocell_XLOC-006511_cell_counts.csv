@@ -1,3 +1,4 @@
-stage,neural,xanthophores
- 36-46,0.81,0
- 96-106,0,1.09
+stage,neural,notochord,xanthophores
+ 14-21,0,0.97,0
+ 36-46,0.78,0,0
+ 96-106,0,0,1.06

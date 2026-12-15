@@ -1,3 +1,4 @@
-stage,axial,blastomeres,neural,periderm
-  3-4,33.78,96.14,0,0
-  5-6,0,64.2,22.06,8.51
+stage,axial,blastomeres,neural,paraxial_mesoderm,periderm,pgc
+  3-4,33.78,188.55,0,0,0,0
+  5-6,0,102.13,22.06,0,8.51,0
+  7-9,0,0,0,2.29,0,2.63

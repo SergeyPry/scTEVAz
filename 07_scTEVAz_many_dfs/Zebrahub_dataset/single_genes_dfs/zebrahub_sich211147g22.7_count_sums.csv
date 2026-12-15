@@ -1,4 +1,6 @@
-stage,mesenchyme,neural_crest,periderm
-2dpf,0,0,6.08
-3dpf,0.31,0,0
-5dpf,1.32,0.36,24.08
+stage,intermediate_mesoderm,mesenchyme,neural_crest,periderm
+19hpf,0.76,0,0,0
+2dpf,0,0,0,7.39
+3dpf,0,0.31,0,0
+5dpf,0,1.32,0.36,33.04
+10dpf,0.2,0,0,0

@@ -1,3 +1,5 @@
-stage,glial,spinal_cord
- 36-46,0,1.45
-108-118,0.67,0
+stage,erythrocytes,glial,neural,spinal_cord
+ 14-21,0.61,0,0,0
+ 24-34,0,0,0.34,0
+ 36-46,0,0,0,1.45
+108-118,0,0.67,0,0

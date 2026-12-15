@@ -1,3 +1,4 @@
-stage,mesenchyme
-3dpf,0.37
-5dpf,0.36
+stage,central_nervous_system,mesenchyme,periderm
+3dpf,0.18,0.37,0
+5dpf,0,0.36,0.17
+10dpf,0,0,0.28

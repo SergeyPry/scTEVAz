@@ -1,5 +1,5 @@
-stage,fin_epithelia,muscle,neural,presomitic_mesoderm,somites
- 14-21,0,0,0,0.96,0.91
- 24-34,0,1.12,0,0,0
- 96-106,0,0.96,0,0,0
-120,1.19,0,6.45,0,0
+stage,epidermis,fin_epithelia,muscle,neural,paraxial_mesoderm,presomitic_mesoderm,pronephros,somites
+ 14-21,0,0,0,0,0.59,1.61,0,0.91
+ 24-34,0.31,0,1.12,0,0,0,0.41,0.33
+ 96-106,0,0,0.96,0,0,0,0,0
+120,0,1.19,0,6.45,0,0,0,0

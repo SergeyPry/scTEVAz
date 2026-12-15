@@ -1,3 +1,4 @@
-stage,epidermis,neural
- 96-106,3.9,0
-108-118,0,3.18
+stage,epidermis,neural,presomitic_mesoderm
+ 14-21,0,0,0.61
+ 96-106,3.9,0,0
+108-118,0,3.18,0

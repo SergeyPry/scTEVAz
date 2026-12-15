@@ -1,3 +1,4 @@
-stage,eye,neural
- 24-34,0,1.13
- 36-46,0.85,0
+stage,erythrocytes,eye,neural
+ 14-21,0.66,0,0
+ 24-34,0,0,1.13
+ 36-46,0,0.85,0

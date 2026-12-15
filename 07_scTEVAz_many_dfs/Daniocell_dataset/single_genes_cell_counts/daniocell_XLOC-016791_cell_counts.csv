@@ -1,3 +1,5 @@
-stage,epidermis,somites,spinal_cord
- 14-21,2,0,1
- 24-34,0,0.82,0.82
+stage,epidermis,fin_mesenchyme,glial,muscle,neural,periderm,somites,spinal_cord
+ 14-21,2.91,0,0,1.94,0.97,0,0.97,1.94
+ 24-34,0.8,0,0.8,0,0,0.8,3.98,2.39
+ 48-58,0,0.56,0,0,0,0,0,0
+ 72-82,0.95,0,0,0,0,0,0,0

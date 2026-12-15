@@ -1,5 +1,7 @@
-stage,blastomeres,eye,glial,paraxial_mesoderm,vasculature
-  3-4,14.9,0,0,0,0
- 10-12,0,0,0,5.15,0
- 48-58,0,1.21,0,0,0.6
- 84-94,0,0,0.91,0,0
+stage,blastomeres,endoderm,eye,glial,gut,heart,paraxial_mesoderm,vasculature
+  3-4,14.9,0,0,0,0,0,0,0
+ 10-12,0,0,0,0,0,0,5.15,0
+ 24-34,0,0.36,0,0,0,0,0,0
+ 48-58,0,0,1.21,0,0,0,0,0.6
+ 60-70,0,0,0,0,0.31,0.5,0,0
+ 84-94,0,0,0,0.91,0,0,0,0

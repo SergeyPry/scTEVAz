@@ -1,3 +1,4 @@
-stage,epidermis,neural
- 36-46,0,1.18
- 96-106,1.96,0
+stage,epidermis,neural,periderm
+  5-6,0,0,5.18
+ 36-46,0,1.18,0
+ 96-106,1.96,0,0

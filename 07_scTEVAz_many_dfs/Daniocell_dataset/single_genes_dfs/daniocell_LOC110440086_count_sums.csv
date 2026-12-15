@@ -1,5 +1,6 @@
-stage,erythrocytes,fast_muscle,neural
- 24-34,0,0,1.16
- 48-58,0,0,2.31
- 84-94,0,0,1.98
-108-118,8.01,4.23,0
+stage,epidermis,erythrocytes,fast_muscle,neural,periderm,spinal_cord
+ 14-21,0,0,0,0,0,0.79
+ 24-34,0.47,0,0,1.16,0.38,0
+ 48-58,0,0,0,2.31,0,0
+ 84-94,0,0,0,1.98,0,0
+108-118,0,8.01,4.23,0,0,0

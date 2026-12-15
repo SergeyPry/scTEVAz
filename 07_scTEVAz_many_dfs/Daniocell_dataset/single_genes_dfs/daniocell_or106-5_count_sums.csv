@@ -1,5 +1,6 @@
-stage,blastomeres,notochord,olfactory
-  7-9,0,5.9,0
- 10-12,6.21,0,0
- 36-46,0,0,0.9
- 72-82,0,0,1.07
+stage,blastomeres,eye,notochord,olfactory,periderm
+  7-9,0,0,5.9,0,0
+ 10-12,6.21,0,0,0,0
+ 36-46,0,0,0,0.9,0
+ 72-82,0,0.36,0,1.07,0
+108-118,0,0,0,0,0.29

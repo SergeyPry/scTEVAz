@@ -1,4 +1,5 @@
-stage,mesenchyme,neural
-  7-9,0,2.63
- 24-34,0,0.82
- 36-46,0.81,0
+stage,endoderm,epidermis,mesenchyme,neural
+  7-9,0,0,0,2.55
+ 14-21,0.97,0,0,0
+ 24-34,0,0.8,0,0.8
+ 36-46,0,0,0.78,0

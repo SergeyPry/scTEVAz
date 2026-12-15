@@ -1,3 +1,4 @@
-stage,mesenchyme,neural_crest
-19hpf,0,2.19
-2dpf,0.83,0.83
+stage,central_nervous_system,lateral_mesoderm,mesenchyme,neural_crest
+19hpf,2.19,0,0,2.19
+24hpf,0,1,0,0
+2dpf,0,0,0.83,0.83

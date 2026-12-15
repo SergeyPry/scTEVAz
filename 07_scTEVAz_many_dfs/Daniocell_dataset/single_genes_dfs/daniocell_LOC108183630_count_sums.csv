@@ -1,3 +1,4 @@
-stage,exocrine_pancreas,neural
- 36-46,0,1.19
- 96-106,0.59,0
+stage,exocrine_pancreas,mesenchyme,muscle,neural
+ 14-21,0,0.77,0.68,0
+ 36-46,0,0,0,1.19
+ 96-106,0.59,0,0,0

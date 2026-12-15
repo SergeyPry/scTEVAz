@@ -1,5 +1,5 @@
-stage,eye,ionocyte,lateral_line,periderm,spinal_cord
- 14-21,0,0,0,0,1
- 84-94,0,1.06,0,1.06,0
- 96-106,0,0,1.09,0,0
-108-118,0.77,0,0,0.77,0
+stage,eye,ionocyte,lateral_line,olfactory,periderm,spinal_cord,taste
+ 14-21,0,0,0,0,0,0.97,0
+ 84-94,0,1.03,0,0,1.03,0,0
+ 96-106,0,0,1.06,1.06,0,0,0
+108-118,0.74,0,0,0,0.74,0,0.74

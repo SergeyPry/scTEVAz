@@ -1,5 +1,5 @@
-stage,central_nervous_system,intermediate_mesoderm,mesenchyme
-2dpf,0.99,0.64,0
-3dpf,1.12,0,0
-5dpf,0,2.31,0
-10dpf,1.84,1.1,0.37
+stage,central_nervous_system,intermediate_mesoderm,mesenchyme,periderm
+2dpf,0.99,1.97,0.47,0
+3dpf,1.12,0.64,0.21,0
+5dpf,0,3.64,0,0.25
+10dpf,2.03,3.19,0.37,0

@@ -1,3 +1,4 @@
-stage,central_nervous_system
-3dpf,1.72
-5dpf,0.52
+stage,central_nervous_system,lateral_mesoderm
+2dpf,0.83,0.83
+3dpf,2.87,0
+5dpf,1.03,0

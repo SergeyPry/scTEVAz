@@ -1,4 +1,5 @@
-stage,erythrocytes,mesenchyme,pronephros
- 24-34,0.82,0,0
- 48-58,0,0,0.57
-108-118,0,0.77,0
+stage,erythrocytes,mesenchyme,neural,pronephros
+ 14-21,0.97,0,0.97,0
+ 24-34,0.8,0,0,0
+ 48-58,0,0,0,0.56
+108-118,0,0.74,0,0

@@ -1,2 +1,5 @@
-stage,glial,neural
- 84-94,1.12,0.86
+stage,glial,hatching_gland,liver,neural
+ 10-12,0,2.1,0,2.01
+ 84-94,1.12,0,0,0.86
+108-118,0,0,0.31,0
+120,0,0,0.89,0

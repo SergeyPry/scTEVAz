@@ -1,4 +1,5 @@
-stage,eye,mesenchyme,neural,spinal_cord
- 24-34,0,0,3.29,0
- 48-58,0.56,0,1.12,0
- 60-70,0,0.6,0.82,1.28
+stage,eye,immune,mesenchyme,neural,periderm,spinal_cord
+ 24-34,0,0,0,3.75,0.43,0
+ 48-58,0.56,0,0,1.12,0,0
+ 60-70,0,0,0.6,0.82,0,1.28
+108-118,0,0.32,0,0,0,0

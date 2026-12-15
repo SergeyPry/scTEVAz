@@ -1,3 +1,6 @@
-stage,mesenchyme,neural
- 36-46,0,2.64
- 72-82,0.69,0.71
+stage,glial,mesenchyme,muscle,neural,periderm,slow_muscle,vasculature
+ 14-21,0,0,0,0,0.46,0.5,0
+ 36-46,0,0,0,2.64,0,0,0
+ 48-58,0.34,0,0.21,0,0,0,0.25
+ 72-82,0,0.69,0,0.71,0,0,0
+108-118,0,0,0,0,0.24,0,0

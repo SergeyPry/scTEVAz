@@ -1,3 +1,5 @@
-stage,immune,paraxial_mesoderm
-  7-9,0,5.07
-108-118,2.81,0
+stage,immune,lateral_line,paraxial_mesoderm
+  7-9,0,0,5.07
+ 10-12,0,0,2.1
+ 24-34,0,0.39,0
+108-118,2.81,0,0

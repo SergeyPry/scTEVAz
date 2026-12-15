@@ -1,4 +1,4 @@
-stage,endoderm,periderm
-3dpf,0,0.8
-5dpf,0.97,3.11
-10dpf,0,4.59
+stage,central_nervous_system,endoderm,periderm
+3dpf,0,0,1.34
+5dpf,0,0.97,4.49
+10dpf,0.36,0,5.11

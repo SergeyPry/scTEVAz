@@ -1,5 +1,5 @@
-stage,axial,blastomeres,endoderm,hatching_gland,neural,notochord,paraxial_mesoderm
-  3-4,11.28,286.86,0,0,0,0,0
-  5-6,6.7,275.59,0,0,17.24,0,0
-  7-9,3.81,4.37,3.85,3.85,133.26,4.1,34.04
- 10-12,0,0,10.88,0,81.21,4.45,9.99
+stage,axial,blastomeres,endoderm,eye,hatching_gland,neural,notochord,paraxial_mesoderm
+  3-4,19.94,358.05,0,0,0,0,0,0
+  5-6,6.7,366.37,0,0,0,20.53,0,0
+  7-9,3.81,4.37,6.46,6.78,3.85,174.38,4.1,48.3
+ 10-12,0,0,10.88,4.34,0,90.02,4.45,13.72

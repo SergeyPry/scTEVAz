@@ -1,3 +1,4 @@
-stage,paraxial_mesoderm
-19hpf,2.19
-10dpf,0.63
+stage,central_nervous_system,paraxial_mesoderm
+16hpf,2.05,0
+19hpf,0,4.38
+10dpf,0,0.63

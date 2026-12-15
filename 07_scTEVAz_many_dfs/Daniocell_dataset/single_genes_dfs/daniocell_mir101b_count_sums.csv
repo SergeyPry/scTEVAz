@@ -1,4 +1,5 @@
-stage,blastomeres,neural,paraxial_mesoderm
-  5-6,8.41,0,0
-  7-9,0,9.23,0
- 10-12,0,17.69,7.96
+stage,blastomeres,epidermis,neural,paraxial_mesoderm
+  5-6,14.38,0,0,0
+  7-9,0,0,10.86,5.31
+ 10-12,0,0,17.69,12.33
+ 96-106,0,0.3,0,0

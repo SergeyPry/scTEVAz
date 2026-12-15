@@ -1,2 +1,3 @@
-stage,glial,mesenchyme
- 48-58,0.62,1
+stage,glial,mesenchyme,neural
+ 14-21,0,0,0.76
+ 48-58,0.62,1,0

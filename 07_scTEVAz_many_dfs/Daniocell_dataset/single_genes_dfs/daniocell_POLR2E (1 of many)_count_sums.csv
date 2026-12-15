@@ -1,5 +1,7 @@
-stage,lateral_line,neural,notochord,periderm,pronephros
- 72-82,0,0.75,0,0,0
- 84-94,0,0,0,2.13,0
-108-118,0,0,0.59,0,0.75
-120,1.07,0,0,0,0
+stage,epidermis,eye,lateral_line,neural,notochord,periderm,pronephros
+ 14-21,0.6,0,0,0,0,0,0
+ 72-82,0,0,0,0.75,0,0,0
+ 84-94,0,0.51,0,0,0,2.13,0.48
+ 96-106,0.3,0,0,0,0,0,0
+108-118,0,0,0,0,0.59,0,0.75
+120,0,0,1.07,0,0,0,0

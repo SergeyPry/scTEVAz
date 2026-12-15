@@ -1,2 +1,4 @@
-stage,lateral_mesoderm,mesenchyme
-2dpf,0.83,0.83
+stage,intermediate_mesoderm,lateral_mesoderm,mesenchyme,periderm
+14hpf,0,0,0,3.34
+2dpf,0,0.83,0.83,0
+5dpf,0.52,0,0,0

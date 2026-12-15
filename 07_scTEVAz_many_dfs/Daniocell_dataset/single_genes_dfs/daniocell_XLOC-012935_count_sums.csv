@@ -1,3 +1,4 @@
-stage,epidermis,mesenchyme
- 14-21,0.96,0
- 36-46,0,0.88
+stage,epidermis,erythrocytes,mesenchyme
+ 14-21,1.98,0.47,0
+ 24-34,0.33,0,0
+ 36-46,0,0,0.88

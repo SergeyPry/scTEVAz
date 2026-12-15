@@ -1,3 +1,6 @@
-stage,blastomeres,mucous
-  3-4,15.09,0
-108-118,0,0.57
+stage,blastomeres,mucous,neural,spinal_cord,vasculature
+  3-4,15.09,0,0,0,0
+ 10-12,0,0,2.51,0,0
+ 24-34,0,0,0,0.36,0
+ 96-106,0,0,0,0,0.42
+108-118,0,0.57,0,0,0

@@ -1,4 +1,5 @@
-stage,blastomeres,endoderm,eye,neural,paraxial_mesoderm
-  5-6,14.34,0,0,0,0
-  7-9,0,3.37,0,5.23,27.33
- 10-12,0,0,3.09,13.74,3.63
+stage,blastomeres,endoderm,epidermis,eye,neural,paraxial_mesoderm
+  5-6,27.72,0,0,0,0,0
+  7-9,3.16,6.23,0,0,15.31,29.63
+ 10-12,0,0,0,3.09,15.51,3.63
+ 14-21,0,0,0.68,0,0,0

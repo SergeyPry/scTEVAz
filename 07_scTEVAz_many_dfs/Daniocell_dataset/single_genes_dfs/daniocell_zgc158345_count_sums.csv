@@ -1,3 +1,4 @@
-stage,eye,spinal_cord
- 14-21,0,0.87
- 84-94,0.96,0
+stage,eye,somites,spinal_cord
+ 14-21,0,0,0.87
+ 24-34,0,0.5,0
+ 84-94,0.96,0,0

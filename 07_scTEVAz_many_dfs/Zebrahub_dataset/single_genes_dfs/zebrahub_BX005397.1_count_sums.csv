@@ -1,3 +1,3 @@
-stage,central_nervous_system,neural_crest
-2dpf,0.53,1.16
-3dpf,1.84,0
+stage,central_nervous_system,mesenchyme,neural_crest,notochord
+2dpf,0.53,0,1.16,0.39
+3dpf,2.29,0.18,0,0

@@ -1,5 +1,5 @@
-stage,axial,blastomeres,neural,notochord,pgc
-  3-4,28.94,26.46,0,0,0
-  5-6,0,64.64,0,7.03,0
-  7-9,0,0,0,0,3.79
- 10-12,0,0,11.55,0,0
+stage,axial,blastomeres,eye,neural,notochord,paraxial_mesoderm,periderm,pgc
+  3-4,28.94,57.85,0,0,0,0,0,0
+  5-6,4.11,87.62,0,0,7.03,0,3.85,0
+  7-9,0,0,4.19,1.99,0,0,0,3.79
+ 10-12,0,0,0,13.77,0,2.41,0,0

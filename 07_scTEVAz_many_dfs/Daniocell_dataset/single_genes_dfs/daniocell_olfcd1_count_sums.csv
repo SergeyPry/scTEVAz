@@ -1,5 +1,7 @@
-stage,epidermis,neural,paraxial_mesoderm,slow_muscle,somites
-  7-9,0,3.47,12.77,0,0
- 10-12,0,0,3.03,0,0
- 24-34,0,0,0,0,1.02
- 96-106,0.96,0,0,3.02,0
+stage,blastomeres,epidermis,neural,paraxial_mesoderm,slow_muscle,somites
+  5-6,3.74,0,0,0,0,0
+  7-9,0,0,3.47,12.77,0,0
+ 10-12,0,0,0,3.03,0,0
+ 24-34,0,0,0,0,0,1.32
+ 84-94,0,0,0,0,1.05,0
+ 96-106,0,0.96,0,0,4.67,0

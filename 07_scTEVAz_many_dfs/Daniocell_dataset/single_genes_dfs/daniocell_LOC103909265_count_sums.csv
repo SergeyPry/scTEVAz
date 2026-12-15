@@ -1,3 +1,6 @@
-stage,erythrocytes,glial,olfactory
- 14-21,0,0.91,0
- 72-82,3.65,0,0.74
+stage,epidermis,erythrocytes,glial,neural,olfactory
+ 14-21,0,0,0.91,0,0
+ 36-46,0,0,0,0.3,0
+ 48-58,0,0.24,0,0,0
+ 72-82,0,3.65,0,0,0.74
+ 84-94,0.32,0.44,0,0,0

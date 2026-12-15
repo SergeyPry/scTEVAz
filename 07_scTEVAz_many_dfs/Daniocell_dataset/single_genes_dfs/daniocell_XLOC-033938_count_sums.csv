@@ -1,4 +1,4 @@
-stage,paraxial_mesoderm,presomitic_mesoderm
-  7-9,22.64,0
- 10-12,22.13,0
- 14-21,0,2.28
+stage,paraxial_mesoderm,presomitic_mesoderm,somites
+  7-9,25.18,0,0
+ 10-12,24.63,0,0
+ 14-21,0,2.28,0.64

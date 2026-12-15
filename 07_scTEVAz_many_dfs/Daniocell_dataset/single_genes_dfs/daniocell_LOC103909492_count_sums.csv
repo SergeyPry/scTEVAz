@@ -1,5 +1,6 @@
-stage,eye,glial,iridophores,neural,notochord
-  7-9,3.4,0,0,0,0
- 10-12,0,0,0,6.34,8.95
- 96-106,0,0.59,0,0,0
-108-118,0,0,0.78,0,0
+stage,blastomeres,eye,glial,iridophores,neural,notochord,paraxial_mesoderm
+  5-6,9.24,0,0,0,0,0,0
+  7-9,0,3.4,0,0,0,0,2.45
+ 10-12,0,0,0,0,6.34,8.95,2.54
+ 96-106,0,0,0.59,0,0,0,0
+108-118,0,0,0,0.78,0,0,0

@@ -1,5 +1,6 @@
-stage,neural_crest,periderm
-2dpf,0,0.71
-3dpf,0,0.69
-5dpf,0.81,5.41
-10dpf,0,18.3
+stage,mesenchyme,neural_crest,paraxial_mesoderm,periderm
+24hpf,0.41,0,1.43,0
+2dpf,0,0,0,1.01
+3dpf,0,0,0,0.86
+5dpf,0.27,0.81,0,6.86
+10dpf,0,0,0,18.8

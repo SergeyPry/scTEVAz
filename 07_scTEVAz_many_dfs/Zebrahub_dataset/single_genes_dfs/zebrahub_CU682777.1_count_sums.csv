@@ -1,4 +1,4 @@
-stage,endoderm,mesenchyme,periderm
-2dpf,0,0,1.18
-5dpf,0,0.69,0
-10dpf,1.49,0,0
+stage,endoderm,mesenchyme,notochord,periderm
+2dpf,0,0.47,0.33,1.18
+5dpf,0.14,0.69,0,0.23
+10dpf,2.05,0,0,0

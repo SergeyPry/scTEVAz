@@ -1,4 +1,5 @@
-stage,central_nervous_system,neural_crest
-2dpf,2.09,1.53
-3dpf,0.57,0
-5dpf,0.95,0
+stage,central_nervous_system,neural_crest,periderm
+19hpf,0,0,0.77
+2dpf,2.09,1.53,0
+3dpf,1.02,0,0.27
+5dpf,0.95,0,0

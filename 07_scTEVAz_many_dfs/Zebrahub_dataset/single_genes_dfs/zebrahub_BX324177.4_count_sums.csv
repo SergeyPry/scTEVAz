@@ -1,4 +1,7 @@
-stage,central_nervous_system,hematopoietic_system
-10hpf,64.44,0
-16hpf,1.73,0
-19hpf,0,2.34
+stage,central_nervous_system,hematopoietic_system,lateral_mesoderm,notochord,paraxial_mesoderm
+10hpf,71.55,0,0,0,5.52
+12hpf,1.15,0,1.01,0,0.95
+16hpf,1.73,0,0,0,0
+19hpf,1.41,2.34,0.88,0,0.91
+24hpf,0,0,0,0.47,0
+10dpf,0.34,0,0,0,0

@@ -1,3 +1,4 @@
-stage,neural,olfactory
- 10-12,10.53,0
- 84-94,3.78,1.95
+stage,neural,olfactory,taste
+ 10-12,10.53,0,0
+ 84-94,3.78,1.95,0
+108-118,0,0,0.23

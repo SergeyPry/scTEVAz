@@ -1,6 +1,7 @@
-stage,blastomeres,epidermis,glial,paraxial_mesoderm,vasculature
-  5-6,6.08,0,0,0,0
-  7-9,0,0,0,6.99,0
- 96-106,0,0.62,0,0,39.24
-108-118,0,0,1.15,0,18.59
-120,0,0,0,0,218.53
+stage,blastomeres,epidermis,eye,glial,liver,paraxial_mesoderm,vasculature
+  5-6,6.08,0,0,0,0,0,0
+  7-9,0,0,0,0,0,6.99,0
+ 84-94,0,0,0.46,0,0,0,0
+ 96-106,0,0.62,0,0,0.38,0,39.24
+108-118,0,0,0,1.15,0,0,18.94
+120,0,0,0,0,0,0,218.53

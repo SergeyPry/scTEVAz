@@ -1,5 +1,6 @@
-stage,axial,blastomeres,endoderm,hatching_gland,neural,paraxial_mesoderm,periderm,pronephros
-  3-4,9.78,548.14,0,0,0,0,0,0
-  5-6,25.49,199.23,0,0,0,0,17.83,0
-  7-9,0,0,5.14,0,4.07,3.8,0,0
- 10-12,0,0,43.18,3.05,194.19,71.76,0,8.87
+stage,axial,blastomeres,endoderm,hatching_gland,neural,paraxial_mesoderm,periderm,pronephros,spinal_cord
+  3-4,25.9,671.28,0,0,0,0,0,0,0
+  5-6,25.49,204.07,0,0,0,0,17.83,0,0
+  7-9,0,0,5.14,0,14.96,8.59,0,0,0
+ 10-12,0,2.18,43.18,3.05,206.1,77.44,0,8.87,0
+ 14-21,0,0,0,0,0,0,0,0,0.68

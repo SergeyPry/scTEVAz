@@ -1,4 +1,5 @@
-stage,blastomeres,eye,hatching_gland,neural
-  5-6,15.62,0,0,0
-  7-9,0,0,3.79,6.64
- 10-12,0,3.59,0,4.68
+stage,blastomeres,eye,hatching_gland,neural,pronephros
+  5-6,15.62,0,0,0,0
+  7-9,0,0,3.79,6.64,0
+ 10-12,0,3.59,0,4.68,0
+ 14-21,0,0,0,0,0.72

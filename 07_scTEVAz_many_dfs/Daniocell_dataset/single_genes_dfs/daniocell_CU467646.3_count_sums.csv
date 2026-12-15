@@ -1,3 +1,4 @@
-stage,periderm
- 24-34,0.89
- 36-46,0.55
+stage,epidermis,notochord,periderm
+ 14-21,0,0.69,0
+ 24-34,0.47,0,0.89
+ 36-46,0,0,0.55

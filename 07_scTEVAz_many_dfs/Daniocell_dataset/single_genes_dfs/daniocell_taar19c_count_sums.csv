@@ -1,4 +1,6 @@
-stage,fin_epithelia,glial,mesenchyme,vascular_smooth_muscle
- 72-82,0,0,1.76,0
- 84-94,0,0,0,0.58
-108-118,0.45,2.53,3.01,0
+stage,fin_epithelia,glial,mesenchyme,periderm,vascular_smooth_muscle
+ 36-46,0,0,0,0.34,0
+ 72-82,0,0,1.76,0,0
+ 84-94,0,0,0,0,0.58
+ 96-106,0,0,0,0.76,0
+108-118,0.45,2.53,3.24,0.33,0

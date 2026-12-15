@@ -1,4 +1,4 @@
-stage,central_nervous_system,endoderm,neural_crest
-2dpf,0.84,0,1.1
-3dpf,2.81,0,0
-10dpf,2.93,0.43,0
+stage,central_nervous_system,endoderm,lateral_mesoderm,neural_crest,periderm
+2dpf,0.84,0,0.28,1.1,0.64
+3dpf,2.81,0,0,0,0
+10dpf,2.93,0.43,0,0,0

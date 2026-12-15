@@ -1,2 +1,4 @@
-stage,glial,olfactory
- 96-106,1.01,35.67
+stage,glial,mesenchyme,olfactory
+ 14-21,0,0.6,0
+ 96-106,1.01,0,35.67
+108-118,0,0,0.26

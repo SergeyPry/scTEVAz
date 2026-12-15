@@ -1,4 +1,5 @@
-stage,blastomeres,neural
-  7-9,0,2.63
- 10-12,3.15,0
- 36-46,0,0.81
+stage,blastomeres,neural,notochord
+  7-9,0,2.55,0
+ 10-12,3.06,0,0
+ 14-21,0,0,0.97
+ 36-46,0,0.78,0

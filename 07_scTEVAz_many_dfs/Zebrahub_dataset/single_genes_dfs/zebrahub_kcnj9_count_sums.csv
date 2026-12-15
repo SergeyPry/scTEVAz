@@ -1,5 +1,6 @@
-stage,central_nervous_system,mesenchyme,notochord
-2dpf,8.32,0.76,0
-3dpf,23.68,0.33,0
-5dpf,1.49,0.8,0.36
-10dpf,10.78,0,0
+stage,central_nervous_system,intermediate_mesoderm,mesenchyme,neural_crest,notochord
+24hpf,0.42,0,0,0,0
+2dpf,8.58,0.41,0.76,0.3,0
+3dpf,26.17,0,1.04,0,0
+5dpf,1.49,0,0.8,0,0.36
+10dpf,11.31,0,0,0,0

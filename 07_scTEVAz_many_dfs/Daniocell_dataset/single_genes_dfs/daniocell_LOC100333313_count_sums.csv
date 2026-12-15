@@ -1,4 +1,6 @@
-stage,endoderm,neural,visceral_smooth_muscle
- 10-12,6.44,10.99,0
- 72-82,0,0,0.7
-108-118,0,0.44,0
+stage,endoderm,fast_muscle,hatching_gland,mesenchyme,neural,visceral_smooth_muscle
+  7-9,0,0,1.82,0,0,0
+ 10-12,6.44,0,0,0,10.99,0
+ 72-82,0,0,0,0,0,0.7
+ 96-106,0,0,0,0,0.47,0
+108-118,0,0.22,0,0.27,0.44,0

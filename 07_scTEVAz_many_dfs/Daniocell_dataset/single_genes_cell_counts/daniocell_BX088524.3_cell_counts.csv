@@ -1,5 +1,5 @@
-stage,axial,blastomeres,endoderm,eye,neural,paraxial_mesoderm,pronephros
-  3-4,0,26.36,0,0,0,0,0
-  5-6,6.13,36.78,0,0,0,0,0
-  7-9,0,10.51,0,13.14,134.06,7.89,0
- 10-12,0,12.59,3.15,9.44,144.76,12.59,3.15
+stage,axial,blastomeres,endoderm,eye,hatching_gland,neural,paraxial_mesoderm,pronephros
+  3-4,0,25.59,0,0,0,0,0,0
+  5-6,5.95,59.51,0,0,0,0,0,0
+  7-9,0,10.21,0,12.76,2.55,183.74,10.21,0
+ 10-12,0,12.22,6.11,9.17,0,177.19,18.33,3.06

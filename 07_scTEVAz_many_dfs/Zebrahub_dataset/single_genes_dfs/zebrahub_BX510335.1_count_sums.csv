@@ -1,4 +1,4 @@
-stage,hematopoietic_system,lateral_mesoderm,mesenchyme
-16hpf,0,4.3,0
-2dpf,0.58,0,0
-3dpf,0,0,0.89
+stage,central_nervous_system,hematopoietic_system,intermediate_mesoderm,lateral_mesoderm,mesenchyme
+16hpf,0,1.39,1.75,4.3,0
+2dpf,0,0.58,0,0,0
+3dpf,0.19,0,0,0,0.89

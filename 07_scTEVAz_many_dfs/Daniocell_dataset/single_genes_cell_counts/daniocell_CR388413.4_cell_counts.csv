@@ -1,0 +1,4 @@
+stage,neural,periderm,spinal_cord
+ 24-34,0.8,0.8,0.8
+ 36-46,0,0.78,0
+ 96-106,0,1.06,0

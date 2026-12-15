@@ -1,6 +1,7 @@
-stage,blastomeres,mesenchyme,neural,spinal_cord
-  3-4,12.31,0,0,0
-  7-9,0,0,3.79,0
- 10-12,0,0,3.58,9.29
- 24-34,0,1.99,0,0
- 48-58,0,0.65,0,0
+stage,blastomeres,epidermis,mesenchyme,muscle,neural,somites,spinal_cord,xanthophores
+  3-4,12.31,0,0,0,0,0,0,0
+  7-9,0,0,0,0,3.79,0,0,0
+ 10-12,0,0,0,0,3.58,0,9.29,0
+ 14-21,0,0.42,0,0,0,0.47,0,0
+ 24-34,0,0.4,3.13,0.39,0,0,0,0.3
+ 48-58,0,0,0.65,0,0,0,0,0

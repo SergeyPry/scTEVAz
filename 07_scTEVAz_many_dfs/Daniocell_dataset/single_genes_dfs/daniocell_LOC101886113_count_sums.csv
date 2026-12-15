@@ -1,6 +1,7 @@
-stage,blastomeres,mesenchyme,neural,paraxial_mesoderm,spinal_cord
-  5-6,14.5,0,0,0,0
- 10-12,0,0,0,3.39,0
- 24-34,0,0,0,0,3.05
- 60-70,0,2.09,0.88,0,0
- 72-82,0,0.86,0,0,0
+stage,blastomeres,endocrine_pancreas,epidermis,fin_epithelia,mesenchyme,neural,paraxial_mesoderm,presomitic_mesoderm,spinal_cord
+  5-6,14.5,0,0,0,0,0,0,0,0
+ 10-12,0,0,0,0,0,2.09,3.39,0,0
+ 14-21,0,0.65,0.63,0,0,0.6,0,0.45,0
+ 24-34,0,0,0,0,0,0,0,0,3.05
+ 60-70,0,0,0,0,2.09,0.88,0,0,0
+ 72-82,0,0,0,0.32,0.86,0,0,0,0

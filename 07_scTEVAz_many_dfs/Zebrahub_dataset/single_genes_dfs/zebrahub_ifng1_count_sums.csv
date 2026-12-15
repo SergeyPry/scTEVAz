@@ -1,5 +1,5 @@
-stage,hematopoietic_system,periderm
-2dpf,0,1.87
-3dpf,0.62,0
-5dpf,1.46,1.32
-10dpf,2.74,0.51
+stage,hematopoietic_system,mesenchyme,periderm
+2dpf,0,0,1.87
+3dpf,0.97,0,0
+5dpf,1.46,0,1.91
+10dpf,3.75,0.32,0.51

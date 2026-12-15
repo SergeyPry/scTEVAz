@@ -1,4 +1,6 @@
-stage,lateral_mesoderm,mesenchyme,notochord
-2dpf,0.48,0,0
-3dpf,0,0.52,0
-5dpf,0,0,0.46
+stage,central_nervous_system,intermediate_mesoderm,lateral_mesoderm,mesenchyme,notochord
+24hpf,0.46,0,0,0,0
+2dpf,0,0,0.84,0,0
+3dpf,0,0,0,0.52,0
+5dpf,0,0,0,0,0.46
+10dpf,0,0.27,0,0,0

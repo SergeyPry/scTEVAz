@@ -1,6 +1,10 @@
-stage,central_nervous_system,mesenchyme,periderm
-12hpf,46.28,0,0
-24hpf,1.31,0,0
-3dpf,3.59,0,0.43
-5dpf,0.78,1.16,0
-10dpf,0.99,0,0
+stage,central_nervous_system,lateral_mesoderm,mesenchyme,notochord,paraxial_mesoderm,periderm
+12hpf,65.45,0,0,0.98,4.89,0
+14hpf,1.41,0,0,0,0,3.78
+16hpf,0,0,0,0.98,0,0
+19hpf,0,0,0,0,2.31,0
+24hpf,1.31,0,0,0,0.46,0
+2dpf,0,0.55,0,0,0,0
+3dpf,3.87,0,0,0,0,0.73
+5dpf,0.78,0,1.16,0,0,0
+10dpf,0.99,0,0,0,0,0

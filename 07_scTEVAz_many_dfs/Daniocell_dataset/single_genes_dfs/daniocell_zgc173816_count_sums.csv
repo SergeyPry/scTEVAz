@@ -1,5 +1,6 @@
-stage,axial,blastomeres,neural,paraxial_mesoderm,periderm
-  3-4,12.37,928.3,0,0,27.52
-  5-6,66.87,417.96,0,0,7.18
-  7-9,0,6.88,3.31,4.2,0
- 10-12,0,0,0,12.64,0
+stage,axial,blastomeres,neural,paraxial_mesoderm,periderm,presomitic_mesoderm
+  3-4,29.58,1146.16,0,0,33.92,0
+  5-6,79.9,568.86,3.86,0,7.18,0
+  7-9,0,6.88,11.46,4.2,0,0
+ 10-12,0,0,0,12.64,0,0
+ 14-21,0,0,0,0,0,0.67

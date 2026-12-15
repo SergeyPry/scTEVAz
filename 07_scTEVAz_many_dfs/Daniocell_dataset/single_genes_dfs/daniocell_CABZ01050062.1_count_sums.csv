@@ -1,3 +1,4 @@
-stage,mesenchyme,neural
- 24-34,0,1.38
- 36-46,0.73,0.93
+stage,lateral_line,mesenchyme,muscle,neural
+ 24-34,0,0,0,1.38
+ 36-46,0,0.73,0,0.93
+ 96-106,0.45,0,0.52,0

@@ -1,3 +1,4 @@
-stage,mural_cell,pericytes
- 96-106,0.68,3.09
-108-118,0,3.07
+stage,mesenchyme,mural_cell,pericytes
+ 84-94,0.54,0,0
+ 96-106,0,0.68,3.09
+108-118,0,0,3.07

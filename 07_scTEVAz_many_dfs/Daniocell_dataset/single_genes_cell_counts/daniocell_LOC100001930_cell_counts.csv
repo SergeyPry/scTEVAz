@@ -1,3 +1,3 @@
-stage,mesenchyme,periderm
- 84-94,1.06,0
-108-118,0,0.77
+stage,mesenchyme,muscle,periderm
+ 84-94,1.03,0,0
+108-118,0,0.74,0.74

@@ -1,3 +1,4 @@
-stage,mesenchyme
- 84-94,6.21
- 96-106,1.28
+stage,epidermis,mesenchyme
+ 84-94,0,6.21
+ 96-106,0,1.28
+108-118,0.24,0

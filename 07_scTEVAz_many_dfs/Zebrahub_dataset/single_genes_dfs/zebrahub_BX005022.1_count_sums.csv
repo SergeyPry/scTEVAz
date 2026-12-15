@@ -1,3 +1,5 @@
-stage,mesenchyme,periderm
-2dpf,0.53,0
-10dpf,0,0.89
+stage,central_nervous_system,endoderm,mesenchyme,periderm
+19hpf,0.83,0,0,0
+24hpf,0,0.45,0,0
+2dpf,0,0,0.53,0
+10dpf,0,0,0,0.89

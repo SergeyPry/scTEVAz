@@ -1,3 +1,4 @@
-stage,epidermis,mesenchyme
- 14-21,2,3
- 24-34,0,0.82
+stage,epidermis,eye,fin_epithelia,mesenchyme,muscle,periderm,spinal_cord
+ 14-21,2.91,0.97,0,5.82,0.97,0.97,0.97
+ 24-34,3.19,0,0.8,0.8,0.8,0,0.8
+ 36-46,0,0,0,0,0,0.78,0

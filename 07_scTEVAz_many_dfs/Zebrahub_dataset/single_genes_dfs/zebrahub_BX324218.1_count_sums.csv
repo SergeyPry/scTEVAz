@@ -1,8 +1,9 @@
-stage,hematopoietic_system,periderm
-12hpf,0,4.87
-14hpf,0,7.47
-16hpf,0,4.21
-19hpf,0,1.93
-24hpf,3.8,0
-3dpf,0.29,0
-5dpf,0,0.76
+stage,central_nervous_system,endoderm,hematopoietic_system,notochord,paraxial_mesoderm,periderm
+10hpf,0,0,0,0,0,16.82
+12hpf,0,0,0,0.94,0,18.16
+14hpf,0,0,0,0,0,33.84
+16hpf,0,0,0,0,0,8.81
+19hpf,0.76,0,0,0,0,8.6
+24hpf,0,0.46,16.08,0,0.45,0.45
+3dpf,0,0,0.71,0,0,0
+5dpf,0,0,0,0,0,1.08

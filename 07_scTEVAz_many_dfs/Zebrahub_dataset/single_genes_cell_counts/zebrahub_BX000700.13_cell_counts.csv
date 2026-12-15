@@ -1,2 +1,4 @@
-stage,central_nervous_system,lateral_mesoderm
-3dpf,1.15,0.57
+stage,central_nervous_system,hematopoietic_system,lateral_mesoderm,notochord
+16hpf,0,0,2.05,2.05
+24hpf,1,0,0,0
+3dpf,1.72,0.57,0.57,0

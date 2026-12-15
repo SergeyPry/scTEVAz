@@ -1,3 +1,4 @@
-stage,central_nervous_system,periderm
-3dpf,0,1.08
-5dpf,0.54,1.33
+stage,central_nervous_system,hematopoietic_system,periderm
+3dpf,0,0,1.31
+5dpf,0.54,0,1.52
+10dpf,0,0.24,0

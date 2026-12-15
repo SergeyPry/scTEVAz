@@ -1,3 +1,4 @@
-stage,mesenchyme,periderm
- 84-94,0.99,0
- 96-106,3.49,0.99
+stage,mesenchyme,periderm,somites
+ 14-21,0,0,0.6
+ 84-94,0.99,0,0
+ 96-106,3.49,0.99,0

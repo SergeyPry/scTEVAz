@@ -1,4 +1,5 @@
-stage,blastomeres,neural,vasculature
-  3-4,11,0,0
- 10-12,0,6.59,0
- 72-82,0,0,1.36
+stage,blastomeres,hatching_gland,neural,vasculature
+  3-4,11,0,0,0
+  7-9,0,0,3.12,0
+ 10-12,0,2.58,8.71,0
+ 72-82,0,0,0,1.36

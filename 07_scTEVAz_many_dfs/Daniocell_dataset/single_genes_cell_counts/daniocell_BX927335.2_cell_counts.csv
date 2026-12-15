@@ -1,7 +1,8 @@
-stage,eye,hatching_gland,heart,neural,presomitic_mesoderm,slow_muscle,vasculature
- 10-12,0,3.15,0,0,0,0,0
- 14-21,0,0,0,0,1,1,0
- 24-34,0,0,0.82,0.82,0,0,0
- 36-46,0,0,0,0.81,0,0,0
- 60-70,0,0,0,0.98,0,0,0
- 72-82,0.98,0,0,0,0,0,0.98
+stage,epidermis,eye,glial,hatching_gland,heart,lateral_line,neural,periderm,presomitic_mesoderm,pronephros,slow_muscle,vasculature
+ 10-12,0,0,0,3.06,0,0,0,0,0,0,0,0
+ 14-21,0.97,0,0,0,0,0,0,0,0.97,0,4.85,0
+ 24-34,0,0,0,0,0.8,0.8,0.8,0,0,0,0,0
+ 36-46,0,0,0,0,0,0,0.78,0,0,0,0,0
+ 60-70,0,0,0,0,0,0,0.95,0,0,0,0,0
+ 72-82,0,0.95,0,0,0,0,0,0.95,0,0,0,0.95
+ 84-94,0,0,1.03,0,0,0,0,0,0,1.03,0,0

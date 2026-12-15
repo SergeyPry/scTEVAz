@@ -1,3 +1,4 @@
-stage,neural,vasculature
- 14-21,0.89,0
-108-118,0,0.6
+stage,neural,pronephros,vasculature
+ 14-21,0.89,0,0
+ 96-106,0,0.39,0
+108-118,0,0,0.6

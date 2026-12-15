@@ -1,3 +1,5 @@
-stage,blastomeres,muscle
-  3-4,13.18,0
- 48-58,0,0.57
+stage,blastomeres,muscle,paraxial_mesoderm
+  3-4,25.59,0,0
+  5-6,17.85,0,0
+  7-9,0,0,2.55
+ 48-58,0,0.56,0

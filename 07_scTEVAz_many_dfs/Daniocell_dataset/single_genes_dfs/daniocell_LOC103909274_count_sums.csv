@@ -1,3 +1,4 @@
-stage,mesenchyme,neural,periderm
- 96-106,1.67,0,1.59
-108-118,0,1.11,0
+stage,immune,melanocytes,mesenchyme,neural,periderm
+ 72-82,0,0.25,0,0,0
+ 96-106,0,0,1.67,0,1.59
+108-118,0.26,0,0,1.11,0

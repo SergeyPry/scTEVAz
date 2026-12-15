@@ -1,4 +1,4 @@
-stage,endoderm,mesenchyme
-3dpf,2.87,0
-5dpf,3.62,1.55
-10dpf,1.88,0
+stage,endoderm,mesenchyme,periderm
+3dpf,6.9,0,0
+5dpf,5.69,1.55,0
+10dpf,5.65,0,0.63

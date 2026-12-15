@@ -1,13 +1,73 @@
-"stage","tissue","cell_counts","Total_sum"
-"10 dpf","hematopoietic system",7.53,9.13
-"3 dpf","hematopoietic system",0.57,9.13
-"5 dpf","hematopoietic system",1.03,9.13
-"19 hpf","periderm",2.19,7.04
-"24 hpf","periderm",1,7.04
-"3 dpf","periderm",2.3,7.04
-"5 dpf","periderm",1.55,7.04
-"10 dpf","central nervous system",2.51,5.33
-"3 dpf","central nervous system",2.3,5.33
-"5 dpf","central nervous system",0.52,5.33
-"10 dpf","mesenchyme",0.63,1.2
-"3 dpf","mesenchyme",0.57,1.2
+"stage","tissue","counts_sum","Total_sum"
+"10 dpf","intermediate mesoderm",1490.29,7165.44
+"12 hpf","intermediate mesoderm",20.36,7165.44
+"14 hpf","intermediate mesoderm",60.8,7165.44
+"16 hpf","intermediate mesoderm",373.58,7165.44
+"19 hpf","intermediate mesoderm",357.87,7165.44
+"24 hpf","intermediate mesoderm",801.52,7165.44
+"2 dpf","intermediate mesoderm",1188.54,7165.44
+"3 dpf","intermediate mesoderm",684.64,7165.44
+"5 dpf","intermediate mesoderm",2187.84,7165.44
+"10 dpf","mesenchyme",247.54,911.82
+"16 hpf","mesenchyme",1.41,911.82
+"24 hpf","mesenchyme",9.92,911.82
+"2 dpf","mesenchyme",260.71,911.82
+"3 dpf","mesenchyme",158.29,911.82
+"5 dpf","mesenchyme",233.95,911.82
+"10 dpf","central nervous system",84.49,572.82
+"10 hpf","central nervous system",9.54,572.82
+"12 hpf","central nervous system",2.22,572.82
+"14 hpf","central nervous system",59.62,572.82
+"16 hpf","central nervous system",32.64,572.82
+"19 hpf","central nervous system",51.91,572.82
+"24 hpf","central nervous system",84.56,572.82
+"2 dpf","central nervous system",97.89,572.82
+"3 dpf","central nervous system",46.86,572.82
+"5 dpf","central nervous system",103.09,572.82
+"10 dpf","lateral mesoderm",69.32,476.44
+"14 hpf","lateral mesoderm",3.33,476.44
+"16 hpf","lateral mesoderm",16.04,476.44
+"19 hpf","lateral mesoderm",14.9,476.44
+"24 hpf","lateral mesoderm",59.62,476.44
+"2 dpf","lateral mesoderm",196.47,476.44
+"3 dpf","lateral mesoderm",66,476.44
+"5 dpf","lateral mesoderm",50.76,476.44
+"10 dpf","paraxial mesoderm",25.59,202.28
+"12 hpf","paraxial mesoderm",3.35,202.28
+"14 hpf","paraxial mesoderm",14.41,202.28
+"16 hpf","paraxial mesoderm",10.27,202.28
+"24 hpf","paraxial mesoderm",14.38,202.28
+"2 dpf","paraxial mesoderm",73.39,202.28
+"3 dpf","paraxial mesoderm",29.36,202.28
+"5 dpf","paraxial mesoderm",31.53,202.28
+"10 dpf","periderm",5.26,55.87
+"12 hpf","periderm",0.88,55.87
+"14 hpf","periderm",2.56,55.87
+"16 hpf","periderm",10.11,55.87
+"24 hpf","periderm",9.32,55.87
+"2 dpf","periderm",10.89,55.87
+"3 dpf","periderm",5.8,55.87
+"5 dpf","periderm",11.05,55.87
+"10 dpf","hematopoietic system",3.85,29.56
+"14 hpf","hematopoietic system",2.27,29.56
+"16 hpf","hematopoietic system",5.48,29.56
+"24 hpf","hematopoietic system",4.1,29.56
+"2 dpf","hematopoietic system",5.53,29.56
+"3 dpf","hematopoietic system",1.66,29.56
+"5 dpf","hematopoietic system",6.67,29.56
+"10 dpf","endoderm",4.75,26.68
+"16 hpf","endoderm",8.89,26.68
+"24 hpf","endoderm",3.44,26.68
+"3 dpf","endoderm",0.76,26.68
+"5 dpf","endoderm",8.84,26.68
+"10 dpf","neural crest",4.19,19.44
+"19 hpf","neural crest",1.65,19.44
+"24 hpf","neural crest",2.77,19.44
+"2 dpf","neural crest",1.55,19.44
+"3 dpf","neural crest",0.64,19.44
+"5 dpf","neural crest",8.64,19.44
+"14 hpf","notochord",2.35,5.5
+"16 hpf","notochord",1.18,5.5
+"19 hpf","notochord",0.83,5.5
+"24 hpf","notochord",0.45,5.5
+"5 dpf","notochord",0.69,5.5

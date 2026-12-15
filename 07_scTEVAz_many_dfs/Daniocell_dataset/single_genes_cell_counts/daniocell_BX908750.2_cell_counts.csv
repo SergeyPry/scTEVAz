@@ -1,7 +1,7 @@
-stage,blastomeres,epidermis,neural,spinal_cord,xanthophores
-  5-6,6.13,0,0,0,0
-  7-9,0,0,2.63,0,0
- 14-21,0,1,1,0,0
- 36-46,0,0,0,0.81,0
- 48-58,0,0,0,0,0.57
- 72-82,0,0,0.98,0,0
+stage,blastomeres,epidermis,mesenchyme,neural,spinal_cord,xanthophores
+  5-6,5.95,0,0,0,0,0
+  7-9,0,0,0,2.55,0,0
+ 14-21,0,0.97,0,2.91,0.97,0
+ 36-46,0,0,0,0,0.78,0
+ 48-58,0,0,0.56,0.56,0,0.56
+ 72-82,0,0,0,0.95,0,0

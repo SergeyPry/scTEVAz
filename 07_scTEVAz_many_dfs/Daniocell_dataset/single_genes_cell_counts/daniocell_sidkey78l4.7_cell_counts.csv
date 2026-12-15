@@ -1,3 +1,5 @@
-stage,endoderm,immune,paraxial_mesoderm
-  7-9,2.63,0,2.63
- 72-82,0,0.98,0
+stage,endoderm,immune,paraxial_mesoderm,periderm
+  3-4,0,0,0,12.79
+  7-9,2.55,0,2.55,0
+ 60-70,0,0.95,0,0
+ 72-82,0,0.95,0,0

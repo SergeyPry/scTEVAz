@@ -1,4 +1,4 @@
-stage,eye,hatching_gland,neural,paraxial_mesoderm
-  5-6,0,10.93,0,0
-  7-9,9.74,0,13,0
- 10-12,0,0,18.76,8.87
+stage,endoderm,eye,hatching_gland,neural,paraxial_mesoderm
+  5-6,0,0,10.93,0,0
+  7-9,2.26,11.84,0,15.11,2.55
+ 10-12,0,0,0,23.26,8.87

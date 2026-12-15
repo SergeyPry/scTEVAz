@@ -1,4 +1,4 @@
-stage,iridophores,neural
- 60-70,0,0.98
- 96-106,1.09,0
-108-118,0.77,0
+stage,iridophores,neural,periderm
+ 60-70,0,0.95,0
+ 96-106,1.06,0,0
+108-118,0.74,0,0.74

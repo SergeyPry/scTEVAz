@@ -1,3 +1,4 @@
-stage,ionocyte,neural
-  7-9,0,5.26
-108-118,0.77,0
+stage,blastomeres,ionocyte,neural
+  5-6,5.95,0,0
+  7-9,0,0,5.1
+108-118,0,0.74,0

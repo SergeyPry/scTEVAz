@@ -1,4 +1,6 @@
-stage,neural,spinal_cord
- 24-34,0,1.06
- 48-58,0.56,0
- 96-106,4.84,0
+stage,hatching_gland,neural,paraxial_mesoderm,spinal_cord
+  7-9,0,1.68,2.9,0
+ 10-12,1.63,0,0,0
+ 24-34,0,0,0,1.06
+ 48-58,0,0.56,0,0
+ 96-106,0,4.84,0,0

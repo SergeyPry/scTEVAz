@@ -1,4 +1,6 @@
-stage,endoderm,hematopoietic_system,mesenchyme,notochord
-24hpf,0,2.04,0,0
-5dpf,0.3,7.89,0.75,0.53
-10dpf,0,2.52,0,0
+stage,endoderm,hematopoietic_system,mesenchyme,notochord,paraxial_mesoderm
+24hpf,0,2.44,0,0,0
+2dpf,0,0,0,0,0.37
+3dpf,0,0.37,0,0,0
+5dpf,0.3,8.32,0.75,0.53,0
+10dpf,0,3.19,0,0,0

@@ -1,4 +1,4 @@
-stage,mesenchyme,periderm
- 14-21,0,1.06
- 96-106,0,2.2
-108-118,1.38,0
+stage,mesenchyme,periderm,pronephros
+ 14-21,0,1.64,0
+ 96-106,0,2.2,0.3
+108-118,1.38,0,0

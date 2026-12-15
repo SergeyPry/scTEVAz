@@ -1,3 +1,4 @@
-stage,mesenchyme,neural
- 48-58,0,4.01
- 72-82,5.34,1.47
+stage,mesenchyme,neural,olfactory,otic
+ 24-34,0,0,0,0.4
+ 48-58,0,4.32,0.22,0
+ 72-82,5.34,1.47,0,0

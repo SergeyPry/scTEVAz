@@ -1,3 +1,4 @@
-stage,taste,vascular_smooth_muscle
- 84-94,4.72,0
- 96-106,0.59,1.64
+stage,fin_epithelia,taste,vascular_smooth_muscle
+ 84-94,0,4.72,0
+ 96-106,0.36,1.59,1.64
+108-118,0,0.67,0

@@ -1,4 +1,6 @@
-stage,mesenchyme,paraxial_mesoderm,taste
- 10-12,0,4.49,0
- 14-21,1.39,0,0
- 84-94,0,0,3
+stage,blastomeres,mesenchyme,muscle,paraxial_mesoderm,taste
+  5-6,5.63,0,0,0,0
+ 10-12,0,0,0,4.49,0
+ 14-21,0,1.39,0.68,0,0
+ 84-94,0,0,0,0,3
+108-118,0,0,0,0,0.21

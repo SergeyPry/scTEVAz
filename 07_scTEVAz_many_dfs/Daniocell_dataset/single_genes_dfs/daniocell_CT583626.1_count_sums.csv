@@ -1,4 +1,4 @@
-stage,endoderm,epidermis,glial,neural,somites
- 14-21,0,0,1.1,4.57,0.99
- 96-106,0,1.2,0,0,0
-108-118,1.47,0,0,1.7,0
+stage,endoderm,epidermis,erythrocytes,eye,glial,mesenchyme,neural,paraxial_mesoderm,pgc,presomitic_mesoderm,somites,spinal_cord
+ 14-21,0,0,0.52,0.52,1.1,0.6,9.5,0.76,0.62,1.2,3.57,1.81
+ 96-106,0,1.2,0,0,0,0,0,0,0,0,0,0
+108-118,1.47,0,0,0,0,0,1.7,0,0.39,0,0,0

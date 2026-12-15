@@ -1,3 +1,5 @@
-stage,immune
- 96-106,1.63
-108-118,0.6
+stage,blastomeres,endoderm,erythrocytes,immune
+  5-6,3.26,0,0,0
+  7-9,0,2.81,0,0
+ 96-106,0,0,0,1.63
+108-118,0,0,0.35,1.45

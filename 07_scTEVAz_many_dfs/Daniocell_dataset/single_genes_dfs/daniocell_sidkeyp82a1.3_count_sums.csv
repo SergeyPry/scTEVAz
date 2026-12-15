@@ -1,3 +1,5 @@
-stage,blastomeres,olfactory
-  3-4,26.67,0
- 72-82,0,0.74
+stage,blastomeres,endoderm,lateral_line,olfactory
+  3-4,26.67,0,0,0
+  7-9,0,1.72,0,0
+ 72-82,0,0,0,0.74
+ 84-94,0,0,0.55,0

@@ -1,3 +1,5 @@
-stage,blastomeres
-  3-4,17.21
-  5-6,8.42
+stage,blastomeres,fin_mesenchyme,somites
+  3-4,17.21,0,0
+  5-6,8.42,0,0
+ 14-21,0,0,0.78
+ 60-70,0,0.33,0

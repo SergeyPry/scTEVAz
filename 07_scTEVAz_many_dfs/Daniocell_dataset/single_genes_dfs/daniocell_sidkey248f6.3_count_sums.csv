@@ -1,6 +1,6 @@
-stage,epidermis,eye,hatching_gland,mesenchyme,neural,spinal_cord
-  7-9,0,0,3.79,0,6.81,0
- 14-21,0.99,0,0,0,0,0
- 48-58,0,0,0,0,0,0.65
- 60-70,0,0,0,1.48,0,0
- 72-82,0,1.27,0,0,4.44,0
+stage,epidermis,eye,hatching_gland,mesenchyme,neural,paraxial_mesoderm,spinal_cord
+  7-9,0,2.87,3.79,0,12.11,3.07,0
+ 14-21,0.99,0,0,0,0,0,0
+ 48-58,0,0,0,0.31,0,0,0.65
+ 60-70,0,0,0,1.48,0,0,0
+ 72-82,0,1.27,0,0.36,4.44,0,0

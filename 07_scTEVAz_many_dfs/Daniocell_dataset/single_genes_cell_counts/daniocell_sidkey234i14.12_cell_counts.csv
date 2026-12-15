@@ -1,3 +1,4 @@
-stage,eye,melanocytes,neural
- 36-46,0,0.81,0.81
-108-118,0.77,0,0
+stage,exocrine_pancreas,eye,melanocytes,neural,otic
+ 36-46,0,0,0.78,0.78,0
+ 72-82,0,0,0,0,0.95
+108-118,0.74,0.74,0,0,0

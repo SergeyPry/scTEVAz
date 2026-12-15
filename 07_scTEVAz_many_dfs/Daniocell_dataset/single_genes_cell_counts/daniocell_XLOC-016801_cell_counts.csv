@@ -1,5 +1,6 @@
-stage,epidermis,erythrocytes,mesenchyme,muscle,spinal_cord
- 14-21,1,1,1,4,0
- 24-34,0,0,0,0.82,5.75
- 96-106,0,0,1.09,0,0
-108-118,0,0,0.77,0,0
+stage,epidermis,erythrocytes,glial,melanocytes,mesenchyme,muscle,paraxial_mesoderm,somites,spinal_cord
+ 14-21,3.88,0.97,0,0,0.97,10.68,0.97,1.94,0
+ 24-34,2.39,0,0.8,0.8,0.8,1.59,0,2.39,7.97
+ 84-94,0,0,0,1.03,0,0,0,0,0
+ 96-106,0,0,0,0,1.06,0,0,0,0
+108-118,0,0,0,0,0.74,0,0,0,0

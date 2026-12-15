@@ -1,6 +1,7 @@
-stage,epidermis,mesenchyme,neural,paraxial_mesoderm,periderm
-  5-6,0,0,6.13,0,0
-  7-9,0,0,0,2.63,0
- 48-58,0,0,0,0,0.57
- 84-94,0,1.06,0,0,0
-120,1.96,0,0,0,0
+stage,endoderm,epidermis,ionocyte,mesenchyme,neural,paraxial_mesoderm,periderm
+  5-6,0,0,0,0,5.95,0,0
+  7-9,2.55,0,0,0,2.55,2.55,0
+ 24-34,0,0,0.8,0,0,0,0
+ 48-58,0,0,0,0,0,0,0.56
+ 84-94,0,0,0,1.03,0,0,0
+120,0,1.9,0,0,0,0,0

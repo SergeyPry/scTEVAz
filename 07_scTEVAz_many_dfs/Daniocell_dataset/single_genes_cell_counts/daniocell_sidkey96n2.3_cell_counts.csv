@@ -1,3 +1,4 @@
-stage,epidermis,mesenchyme
- 24-34,0,0.82
- 96-106,1.09,1.09
+stage,epidermis,mesenchyme,pronephros
+ 24-34,0,0.8,0
+ 60-70,0,0,0.95
+ 96-106,1.06,1.06,0

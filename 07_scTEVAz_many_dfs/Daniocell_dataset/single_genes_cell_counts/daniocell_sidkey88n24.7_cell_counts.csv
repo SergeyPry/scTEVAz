@@ -1,5 +1,6 @@
-stage,epidermis,liver,neural,xanthophores
- 24-34,0,0.82,0,0
- 72-82,1.96,0,0,0
-108-118,0,0,0,0.77
-120,0,0,1.96,0
+stage,epidermis,fin_mesenchyme,liver,mesenchyme,neural,xanthophores
+ 14-21,0,0,0,0.97,0,0
+ 24-34,0,0,0.8,0,0,0
+ 72-82,1.91,0.95,0,0,0,0
+108-118,0.74,0,0,0,0,0.74
+120,0,0,0,0,1.9,0

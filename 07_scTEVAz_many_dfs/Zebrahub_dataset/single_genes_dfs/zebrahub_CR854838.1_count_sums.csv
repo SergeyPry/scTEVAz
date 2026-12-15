@@ -1,3 +1,4 @@
-stage,mesenchyme
-5dpf,0.86
-10dpf,0.61
+stage,mesenchyme,paraxial_mesoderm
+3dpf,0,0.16
+5dpf,1.02,0
+10dpf,0.61,0

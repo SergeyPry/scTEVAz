@@ -1,3 +1,4 @@
-stage,eye,immune,periderm,vasculature
- 96-106,1.06,0,0.59,0
-108-118,0,0.48,0,0.81
+stage,eye,immune,melanocytes,periderm,vasculature
+ 48-58,0,0,0.21,0,0
+ 96-106,1.06,0,0,0.59,0
+108-118,0,0.48,0,0,0.81

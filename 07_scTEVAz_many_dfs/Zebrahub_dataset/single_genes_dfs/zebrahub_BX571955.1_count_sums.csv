@@ -1,7 +1,7 @@
-stage,hematopoietic_system
-14hpf,2.25
-16hpf,60.99
-19hpf,4.33
-24hpf,10.31
-5dpf,0.67
-10dpf,0.79
+stage,central_nervous_system,hematopoietic_system
+14hpf,0,2.25
+16hpf,0.86,80.38
+19hpf,0,6.55
+24hpf,0,14.56
+5dpf,0,0.67
+10dpf,0,0.79
